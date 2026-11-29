@@ -14,7 +14,14 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(BASE, "output")
 os.makedirs(OUT, exist_ok=True)
 CACHE_FILE = os.path.join(BASE, "geo_cache.json")
-PROXY = "http://198.19.0.1:3128"
+# Egress proxy: optional. The sandbox needs its proxy (via env), GitHub
+# Actions needs NONE -- the old hardcoded 198.19.0.1:3128 only exists in
+# the sandbox, and in Actions every curl through it timed out after 30s,
+# so the first Actions run fetched 0 sources / 0 nodes. FETCH_PROXY wins,
+# then the standard env proxy, else direct (curl without -x).
+PROXY = (os.environ.get("FETCH_PROXY", "").strip()
+         or os.environ.get("https_proxy", "").strip()
+         or os.environ.get("HTTPS_PROXY", "").strip())
 SAMPLE_N = 999999  # full run: probe every deduped node, not just the first 60
 TCP_TIMEOUT = 3
 TCP_WORKERS = 50
@@ -48,9 +55,11 @@ def raw_url(o, r, b, p):
 
 def curl_get(url, timeout=30):
     try:
-        cp = subprocess.run(
-            ["curl", "-sS", "-L", "--max-time", str(timeout), "-x", PROXY, url],
-            capture_output=True, timeout=timeout + 10)
+        cmd = ["curl", "-sS", "-L", "--max-time", str(timeout)]
+        if PROXY:
+            cmd += ["-x", PROXY]
+        cmd += [url]
+        cp = subprocess.run(cmd, capture_output=True, timeout=timeout + 10)
         if cp.returncode != 0:
             return None, f"curl exit {cp.returncode}: {cp.stderr.decode(errors='ignore')[:200]}"
         return cp.stdout, None
@@ -385,10 +394,11 @@ def curl_probe(node):
     scheme = "https" if port in TLS_PORTS else "http"
     url = f"{scheme}://{host}:{port}/"
     try:
-        cp = subprocess.run(
-            ["curl", "-sk", "-x", PROXY, "--max-time", "5",
-             "-o", "/dev/null", "-w", "%{http_code} %{time_total}", url],
-            capture_output=True, timeout=10)
+        cmd = ["curl", "-sk"]
+        if PROXY:
+            cmd += ["-x", PROXY]
+        cmd += ["--max-time", "5", "-o", "/dev/null", "-w", "%{http_code} %{time_total}", url]
+        cp = subprocess.run(cmd, capture_output=True, timeout=10)
         out = cp.stdout.decode().strip().split()
         code = out[0] if out else "000"
         total = float(out[1]) if len(out) > 1 else 0.0
