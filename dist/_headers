@@ -1,0 +1,5 @@
+/sub/*
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: no-cache, no-store, must-revalidate
+/output/*
+  Cache-Control: no-cache, no-store, must-revalidate
