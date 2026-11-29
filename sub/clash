@@ -4,7 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国-US-120
+- name: 🇺🇸 美国-US-193
   type: vless
   server: 216.106.185.158
   port: 443
@@ -12,7 +12,27 @@ proxies:
   tls: true
   servername: kuruish.org
   network: tcp
-- name: 🇰🇷 韩国-KR-01
+- name: 🇭🇰 香港-HK-01
+  type: vless
+  server: kuruish.org
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  tls: true
+  servername: kuruish.org
+  network: tcp
+- name: 🇰🇷 韩国-KR-02
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  tls: false
+  servername: 152.69.226.63
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国-KR-03
   type: vmess
   server: 132.145.80.230
   port: 80
@@ -26,44 +46,6 @@ proxies:
     path: /cctv13.m3u8
     headers:
       Host: 132.145.80.230
-- name: 🇰🇷 韩国-KR-03
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  tls: false
-  servername: 152.69.226.63
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
-- name: 🇳🇱 荷兰-NL-05
-  type: vless
-  server: 163.172.214.188
-  port: 80
-  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
-  tls: false
-  servername: 163.172.214.188
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: 163.172.214.188
-- name: 🇭🇰 香港-HK-01
-  type: vmess
-  server: 47.244.120.197
-  port: 36703
-  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: 47.244.120.197
-  network: ws
-  ws-opts:
-    path: /arki
-    headers:
-      Host: 47.244.120.197
 - name: 🇮🇳 印度-IN-02
   type: vless
   server: 13.140.56.100
@@ -76,21 +58,21 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
-- name: 🇭🇰 香港-HK-10
+- name: 🇮🇳 印度-IN-03
   type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  server: 152.67.8.205
+  port: 80
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
   alterId: 0
   cipher: auto
   tls: false
-  servername: 156.245.232.239
+  servername: 152.67.8.205
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: 156.245.232.239
-- name: 🇮🇳 印度-IN-05
+      Host: 152.67.8.205
+- name: 🇮🇳 印度-IN-04
   type: vless
   server: xray-ikmqcro3-rapid-river-6.cloady.io
   port: 443
@@ -102,44 +84,17 @@ proxies:
     path: /c54a815e676d9acc
     headers:
       Host: xray-ikmqcro3-rapid-river-6.cloady.io
-- name: 🇮🇳 印度-IN-06
-  type: vless
-  server: xray-dmr3b3hy-calm-maple-7.cloady.io
-  port: 443
-  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
-  tls: true
-  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
-  network: ws
-  ws-opts:
-    path: /0175469f14317d82
-    headers:
-      Host: xray-dmr3b3hy-calm-maple-7.cloady.io
-- name: 🇮🇩 印尼-ID-01
-  type: vless
-  server: id1vpn.jagoanip.my.id
-  port: 443
-  uuid: c3d91e48-6d7c-406d-aea3-b99c575dcd80
-  tls: true
-  servername: id1vpn.jagoanip.my.id
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: id1vpn.jagoanip.my.id
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇺🇸 美国-US-120
-  - 🇰🇷 韩国-KR-01
-  - 🇰🇷 韩国-KR-03
-  - 🇳🇱 荷兰-NL-05
+  - 🇺🇸 美国-US-193
   - 🇭🇰 香港-HK-01
+  - 🇰🇷 韩国-KR-02
+  - 🇰🇷 韩国-KR-03
   - 🇮🇳 印度-IN-02
-  - 🇭🇰 香港-HK-10
-  - 🇮🇳 印度-IN-05
-  - 🇮🇳 印度-IN-06
-  - 🇮🇩 印尼-ID-01
+  - 🇮🇳 印度-IN-03
+  - 🇮🇳 印度-IN-04
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -154,15 +109,12 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇺🇸 美国-US-120
-  - 🇰🇷 韩国-KR-01
-  - 🇰🇷 韩国-KR-03
-  - 🇳🇱 荷兰-NL-05
+  - 🇺🇸 美国-US-193
   - 🇭🇰 香港-HK-01
+  - 🇰🇷 韩国-KR-02
+  - 🇰🇷 韩国-KR-03
   - 🇮🇳 印度-IN-02
-  - 🇭🇰 香港-HK-10
-  - 🇮🇳 印度-IN-05
-  - 🇮🇳 印度-IN-06
-  - 🇮🇩 印尼-ID-01
+  - 🇮🇳 印度-IN-03
+  - 🇮🇳 印度-IN-04
 rules:
 - MATCH,PROXY
