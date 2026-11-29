@@ -1,0 +1,10 @@
+mahdibland/V2RayAggregator:sub/sub_merge.txt OK via jsDelivr: bytes=1102952 lines=4413 parsed=4332 format=plain
+mahdibland/V2RayAggregator:sub/sub_merge_yaml.yml OK via jsDelivr: bytes=1011414 yaml_lines=4460 parsed=4376 format=yaml protos=Counter({'ss': 1884, 'vmess': 1762, 'trojan': 730})
+lanzm/MetaFetch:list.txt OK via jsDelivr: bytes=45531 lines=246 parsed=244 format=plain
+lanzm/MetaFetch:list.b64 OK via jsDelivr: bytes=60492 lines=245 parsed=244 format=plain
+anaer/Sub:clash.yaml OK via jsDelivr: bytes=593532 yaml_lines=29242 parsed=2095 format=yaml protos=Counter({'vmess': 910, 'vless': 852, 'trojan': 332, 'ss': 1})
+chengaopan/AutoMergePublicNodes:list.yml OK via jsDelivr: bytes=427182 yaml_lines=9430 parsed=111 format=yaml protos=Counter({'ss': 71, 'trojan': 26, 'vmess': 14})
+peasoft/NoMoreWalls:list.yml OK via jsDelivr: bytes=424218 yaml_lines=9307 parsed=100 format=yaml protos=Counter({'ss': 71, 'vmess': 15, 'trojan': 14})
+zhangkaiitugithub/passcro:speednodes.yaml OK via jsDelivr: bytes=25010 yaml_lines=608 parsed=5 format=yaml protos=Counter({'ss': 4, 'vless': 1})
+ripaojiedian/freenode:sub OK via jsDelivr: bytes=6112 lines=19 parsed=15 format=plain
+ripaojiedian/freenode:clash OK via jsDelivr: bytes=194906 yaml_lines=3823 parsed=15 format=yaml protos=Counter({'vless': 13, 'ss': 2})
