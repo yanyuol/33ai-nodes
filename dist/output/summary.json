@@ -1,37 +1,37 @@
 {
-  "updated": "2026-11-29 05:11:46 UTC",
-  "total": 11562,
-  "deduped": 5573,
-  "sample": 5573,
-  "ok": 538,
-  "rate": 9.7,
+  "updated": "2026-11-29 07:53:41 UTC",
+  "total": 11581,
+  "deduped": 5609,
+  "sample": 5609,
+  "ok": 959,
+  "rate": 17.1,
   "proto": {
-    "vmess": 4101,
-    "vless": 1427,
-    "trojan": 1891,
-    "ss": 4143
+    "vless": 1463,
+    "trojan": 1876,
+    "vmess": 4102,
+    "ss": 4140
   },
   "sources": {
     "free18/v2ray:v.txt": {
       "ok": true,
-      "lines": 344,
-      "parsed": 265,
+      "lines": 357,
+      "parsed": 276,
       "via": "jsDelivr",
-      "bytes": 124349
+      "bytes": 130869
     },
     "Pawdroid/Free-servers:sub": {
       "ok": true,
-      "lines": 12,
-      "parsed": 10,
+      "lines": 15,
+      "parsed": 14,
       "via": "jsDelivr",
-      "bytes": 3176
+      "bytes": 4712
     },
     "ermaozi/get_subscribe:subscribe/v2ray.txt": {
       "ok": true,
-      "lines": 432,
-      "parsed": 310,
+      "lines": 431,
+      "parsed": 314,
       "via": "jsDelivr",
-      "bytes": 79932
+      "bytes": 77395
     },
     "mahdibland/V2RayAggregator:sub/sub_merge.txt": {
       "ok": true,
@@ -103,7 +103,7 @@
       "format": "yaml"
     }
   },
-  "probe": "curl-http-via-proxy (strict, lower bound)",
+  "probe": "sing-box real proxy: google.com + youtube.com via node",
   "controls": {
     "1.1.1.1:443": {
       "ok": true,
@@ -111,9 +111,12 @@
     },
     "203.0.113.99:443": {
       "ok": false,
-      "error": "curl_exit_52_http_000"
+      "error": "curl_exit_28_http_000"
     }
   },
   "unvalidated_fallback": false,
-  "sub_nodes": 538
+  "sub_nodes": 15,
+  "real_tested": 959,
+  "real_ok": 15,
+  "real_rate": 1.6
 }
