@@ -1,0 +1,7 @@
+[fetch] free18/v2ray:v.txt via jsDelivr: 124349 bytes, 344 lines, parsed 265
+[fetch] Pawdroid/Free-servers:sub via jsDelivr: 3176 bytes, 12 lines, parsed 10
+[fetch] ermaozi/get_subscribe:subscribe/v2ray.txt via jsDelivr: 79932 bytes, 432 lines, parsed 310
+[dedupe] total=585 deduped=404 proto={'vmess': 49, 'vless': 401, 'trojan': 38, 'ss': 97}
+[tcp] sample=60 ok=60 rate=100.0% fails={}
+[tcp] country_ok={'US': 3, 'FR': 3, 'KZ': 1, 'IN': 2, 'NL': 3, 'MD': 1, 'CY': 1, 'ZA': 1, 'JP': 3, 'CA': 7, 'DE': 2, 'XX': 27, 'HK': 1, 'KR': 1, 'TW': 1, 'RS': 1, 'GB': 1, 'DO': 1}
+[done] ok=60/60 clash_yaml=True out=/home/hatch/workspace/free-nodes/output
