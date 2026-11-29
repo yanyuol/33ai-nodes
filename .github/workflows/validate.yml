@@ -1,14 +1,13 @@
-# 33ai.top 每小时：抓取 -> HTTP 初筛 -> sing-box 真代理验证 -> 部署到 Pages
+# 33ai.top：抓取 -> HTTP 初筛 -> sing-box 真代理验证 -> 提交回仓库
 #
 # 真代理验证 = 用每个节点当代理去拉 google.com + youtube.com，两个都
 # 返回 200 才保留。只能在 GitHub Actions 跑：本机沙箱出口会接管任意
 # 公网 TCP，测出来的全是假的。
 #
-# 需要在 GitHub 仓库里配两个 Secrets（见 README_ACTIONS.md）：
-#   CLOUDFLARE_API_TOKEN     - Cloudflare API Token，权限 Account / Cloudflare Pages / Edit
-#   CLOUDFLARE_ACCOUNT_ID    - d1d5ad38d5ab88d46f5b3cb491bce896
-# 没配 Secrets 时部署那步会失败，但前面的抓取和验证仍会跑，结果见日志。
-name: 33ai hourly validate + deploy
+# 本工作流不直接部署到 Pages：验证完把结果提交回仓库，Muse 那边的
+# 定时任务从仓库拉验证过的名单，再用存库 Cloudflare Token 直传部署。
+# 这样不需要在 GitHub Secrets 里放 Cloudflare Token。
+name: 33ai validate (every 2h)
 
 on:
   schedule:
@@ -22,7 +21,7 @@ concurrency:
   cancel-in-progress: false
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   validate-and-deploy:
@@ -70,45 +69,11 @@ jobs:
           cp sub/v2ray sub/v2ray.txt sub/clash sub/clash.yaml dist/sub/
           ls -l dist dist/output dist/sub
 
-      - name: Change check - deploy only if the node set actually changed
-        id: check
+      - name: Commit validated list back to repo
         run: |
-          python3 - << 'PY'
-          import json, urllib.request
-          def ident(p):
-              try:
-                  return {(n.get("protocol",""), n.get("host",""), int(n.get("port") or 0)) for n in json.load(open(p))}
-              except Exception:
-                  return set()
-          local = ident("output/nodes.json")
-          try:
-              with urllib.request.urlopen(urllib.request.Request("https://33ai.top/output/nodes.json", headers={"User-Agent": "Mozilla/5.0"}), timeout=20) as r:
-                  live = {(n.get("protocol",""), n.get("host",""), int(n.get("port") or 0)) for n in json.loads(r.read())}
-          except Exception as e:
-              print(f"live fetch failed ({e}), deploying to be safe")
-              live = set()
-          changed = len(local - live) + len(live - local)
-          rate = changed / max(len(live), 1)
-          deploy = (not live) or rate >= 0.05 or abs(len(local) - len(live)) >= 10
-          print(f"local {len(local)} live {len(live)} change {rate:.1%} deploy={deploy}")
-          with open("deploy_flag.txt", "w") as f:
-              f.write("true" if deploy else "false")
-          PY
-          echo "deploy=$(cat deploy_flag.txt)" >> "$GITHUB_OUTPUT"
-
-      - name: Deploy to Cloudflare Pages
-        if: steps.check.outputs.deploy == 'true'
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: npx -y wrangler@4 pages deploy dist --project-name 33ai --commit-dirty=true
-
-      - name: Verify live site
-        if: steps.check.outputs.deploy == 'true'
-        run: |
-          sleep 10
-          curl -sf -o /dev/null https://33ai.top/
-          LIVE=$(curl -s https://33ai.top/output/nodes.json | python3 -c "import sys,json; print(len(json.load(sys.stdin)))")
-          LOCAL=$(python3 -c "import json; print(len(json.load(open('output/nodes.json'))))")
-          echo "live nodes: $LIVE, local kept: $LOCAL"
-          test "$LIVE" = "$LOCAL"
+          git config user.name "33ai-bot"
+          git config user.email "33ai-bot@users.noreply.github.com"
+          git add output/nodes.json output/summary.json output/real_validation.json sub/v2ray sub/v2ray.txt sub/clash sub/clash.yaml dist/output/nodes.json dist/output/summary.json dist/output/real_validation.json dist/sub/v2ray dist/sub/v2ray.txt dist/sub/clash dist/sub/clash.yaml
+          KEPT=$(python3 -c "import json; print(len(json.load(open('output/nodes.json'))))")
+          git diff --cached --quiet && echo "no changes to commit" || git commit -m "validated list: $KEPT nodes $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push origin main
