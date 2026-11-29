@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费节点聚合 | 33ai.top</title>
+<meta name="description" content="每小时从 GitHub 公开聚合源抓取免费节点，去重、按国家重命名、TCP 探测后生成订阅。通用 v2ray 与 Clash 双订阅。">
+<style>
+  :root{--bg:#0b0f14;--card:#12181f;--line:#1f2937;--text:#e5e7eb;--muted:#9ca3af;--accent:#22c55e;--accent2:#38bdf8}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6}
+  .wrap{max-width:960px;margin:0 auto;padding:24px 16px 64px}
+  header h1{font-size:26px;margin:8px 0 4px}
+  header p{color:var(--muted);margin:0 0 20px}
+  .badge{display:inline-block;font-size:12px;color:var(--accent);border:1px solid #14532d;background:#052e16;border-radius:999px;padding:2px 10px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .card h2{margin:0 0 4px;font-size:17px}
+  .card .sub{color:var(--muted);font-size:13px;margin:0 0 12px}
+  .url{word-break:break-all;background:#0b0f14;border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-family:ui-monospace,Menlo,monospace;font-size:13px;color:var(--accent2)}
+  .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+  button,.btn{cursor:pointer;border:1px solid var(--line);background:#1f2937;color:var(--text);border-radius:8px;padding:8px 14px;font-size:14px;text-decoration:none;display:inline-block}
+  button.primary{background:var(--accent);border-color:var(--accent);color:#052e16;font-weight:700}
+  .qr{margin-top:12px;border:1px dashed var(--line);border-radius:10px;padding:18px;text-align:center;color:var(--muted);font-size:13px}
+  .stats{display:flex;gap:16px;flex-wrap:wrap;margin:20px 0;color:var(--muted);font-size:14px}
+  .stats b{color:var(--text);font-size:18px}
+  .toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+  .toolbar input,.toolbar select{background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:8px;padding:8px 10px;font-size:14px}
+  .toolbar input{flex:1;min-width:180px}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+  th{color:var(--muted);font-weight:600}
+  .ok{color:var(--accent)} .bad{color:#f87171}
+  footer{margin-top:32px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:16px}
+  footer b{color:var(--text)}
+  .note{font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="badge">每小时更新 · GitHub 公开源聚合</span>
+    <h1>免费节点聚合</h1>
+    <p>从公开聚合源抓取免费节点，去重、按国家重命名、探测后生成订阅。只做聚合，不运营任何节点。</p>
+  </header>
+
+  <div class="grid">
+    <section class="card">
+      <h2>通用订阅 · v2ray</h2>
+      <p class="sub">v2rayN / v2rayNG / Shadowrocket 小火箭 / sing-box</p>
+      <div class="url" id="url-v2ray">https://33ai.top/sub/v2ray</div>
+      <div class="row">
+        <button class="primary" onclick="copyText('https://33ai.top/sub/v2ray',this)">复制订阅地址</button>
+        <a class="btn" href="https://33ai.top/sub/v2ray" target="_blank" rel="noopener">打开查看</a>
+      </div>
+      <div class="qr"><img src="qr-v2ray.png" alt="通用订阅二维码" width="180" height="180" style="display:block;margin:0 auto;border-radius:8px;background:#fff;padding:6px"><br><span class="note">扫码导入通用订阅</span></div>
+    </section>
+    <section class="card">
+      <h2>Clash 订阅 · 小猫咪</h2>
+      <p class="sub">Clash Verge / Mihomo Party / Clash Meta for Android</p>
+      <div class="url" id="url-clash">https://33ai.top/sub/clash</div>
+      <div class="row">
+        <button class="primary" onclick="copyText('https://33ai.top/sub/clash',this)">复制订阅地址</button>
+        <a class="btn" href="clash://install-config?url=https%3A%2F%2F33ai.top%2Fsub%2Fclash">一键导入 Clash</a>
+      </div>
+      <div class="qr"><img src="qr-clash.png" alt="Clash订阅二维码" width="180" height="180" style="display:block;margin:0 auto;border-radius:8px;background:#fff;padding:6px"><br><span class="note">扫码导入 Clash 订阅</span></div>
+    </section>
+  </div>
+
+  <div class="stats" id="stats">
+    <span>更新时间 <b id="st-updated">加载中…</b></span>
+    <span>抓取总数 <b id="st-total">–</b></span>
+    <span>去重后 <b id="st-deduped">–</b></span>
+    <span>验证样本 <b id="st-sample">–</b></span>
+    <span>探测通过 <b id="st-ok">–</b></span>
+    <span>通过率 <b id="st-rate">–</b></span>
+    <span>订阅节点 <b id="st-sub">–</b></span>
+  </div>
+  <p class="note" id="st-warn"></p>
+  <p class="note">订阅文件由定时任务每小时重建，客户端点“更新订阅”即可拉到最新节点，不用重新导入。探测方法与局限见站内实测报告（TEST_REPORT.md）。</p>
+
+  <h2>节点列表</h2>
+  <div class="toolbar">
+    <input id="q" type="search" placeholder="搜索国家 / 名字 / host…" oninput="render()">
+    <select id="f-country" onchange="render()"><option value="">全部国家</option></select>
+    <select id="f-proto" onchange="render()">
+      <option value="">全部协议</option><option>vmess</option><option>vless</option><option>trojan</option><option>ss</option>
+    </select>
+    <select id="f-ok" onchange="render()">
+      <option value="">全部状态</option><option value="ok">仅探测通过</option>
+    </select>
+  </div>
+  <div style="overflow-x:auto">
+  <table>
+    <thead><tr><th>节点</th><th>国家</th><th>协议</th><th>延迟</th><th>状态</th></tr></thead>
+    <tbody id="tbody"><tr><td colspan="5">加载中…</td></tr></tbody>
+  </table>
+  </div>
+  <p class="note" id="count"></p>
+
+  <footer>
+    <b>免责声明：</b>本站只聚合互联网上公开分享的免费节点链接，不搭建、不运营、不存储任何节点，不经手你的流量。节点是谁在运营、会不会记录流量，无法查证——<b>不要在免费节点上登录网银、支付、主邮箱、公司账号或任何重要账号</b>，只建议临时应急浏览。节点随时失效、晚高峰拥挤是常态，不适合当主力线路。使用即表示你已知晓以上风险，并遵守当地法律法规。
+  </footer>
+</div>
+<script>
+let NODES = [];
+function copyText(t, btn){
+  navigator.clipboard.writeText(t).then(()=>{ const o = btn.textContent; btn.textContent = '已复制 ✓'; setTimeout(()=>btn.textContent = o, 1500); });
+}
+async function load(){
+  try{
+    const s = await (await fetch('output/summary.json')).json();
+    document.getElementById('st-updated').textContent = s.updated || '–';
+    document.getElementById('st-total').textContent = s.total;
+    document.getElementById('st-deduped').textContent = s.deduped;
+    document.getElementById('st-sample').textContent = s.sample;
+    document.getElementById('st-ok').textContent = s.ok;
+    document.getElementById('st-rate').textContent = s.rate + '%';
+    document.getElementById('st-sub').textContent = s.sub_nodes;
+    if(s.unvalidated_fallback){ document.getElementById('st-warn').textContent = '注意：本机沙箱网络无法做真实 TCP 验证（出口会接管任意 TCP），本次订阅为未验证的重命名样本，真实验证需在 GitHub Actions 等真实网络环境跑 sing-box / Mihomo 握手，详见 TEST_REPORT.md。'; }
+    if(s.probe){ document.getElementById('st-warn').textContent += ' 探测方法：' + s.probe + '。'; }
+  }catch(e){ document.getElementById('st-updated').textContent = ' summary 加载失败'; }
+  try{
+    const all = await (await fetch('output/nodes.json')).json();
+    NODES = all.filter(n => n.ok !== false);
+    const cs = [...new Set(NODES.map(n=>n.countryCode))].sort();
+    const sel = document.getElementById('f-country');
+    cs.forEach(c=>{ const o=document.createElement('option'); o.value=c; o.textContent=c; sel.appendChild(o); });
+    render();
+  }catch(e){ document.getElementById('tbody').innerHTML = '<tr><td colspan="5">节点列表加载失败：' + e + '</td></tr>'; }
+}
+function render(){
+  const q = (document.getElementById('q').value||'').toLowerCase();
+  const fc = document.getElementById('f-country').value;
+  const fp = document.getElementById('f-proto').value;
+  const fo = document.getElementById('f-ok').value;
+  const rows = NODES.filter(n=>{
+    if(fc && n.countryCode!==fc) return false;
+    if(fp && n.protocol!==fp) return false;
+    if(fo==='ok' && n.ok!==true) return false;
+    if(fo==='fail' && n.ok!==false) return false;
+    if(q && !(n.name+' '+n.country+' '+n.host).toLowerCase().includes(q)) return false;
+    return true;
+  });
+  document.getElementById('count').textContent = '共 ' + rows.length + ' 条（仅展示探测通过的节点）';
+  document.getElementById('tbody').innerHTML = rows.map(n=>
+    '<tr><td>'+n.name+'</td><td>'+n.country+' ('+n.countryCode+')</td><td>'+n.protocol+'</td><td>'+(n.latency_ms==null?'–':n.latency_ms+' ms')+'</td><td class="'+(n.ok===true?'ok':n.ok===null?'':'bad')+'">'+(n.ok===true?'通过':n.ok===null?'未验证':'未通过')+'</td></tr>'
+  ).join('') || '<tr><td colspan="5">没有匹配的节点</td></tr>';
+}
+load();
+</script>
+</body>
+</html>
