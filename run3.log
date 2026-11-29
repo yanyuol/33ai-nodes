@@ -1,0 +1,9 @@
+[fetch] free18/v2ray:v.txt via jsDelivr: 124349 bytes, 344 lines, parsed 265
+[fetch] Pawdroid/Free-servers:sub via jsDelivr: 3176 bytes, 12 lines, parsed 10
+[fetch] ermaozi/get_subscribe:subscribe/v2ray.txt via jsDelivr: 79932 bytes, 432 lines, parsed 310
+[dedupe] total=585 deduped=404 proto={'vmess': 49, 'vless': 401, 'trojan': 38, 'ss': 97}
+[probe-calibration] controls={'1.1.1.1:443': {'ok': True, 'latency_ms': 445.7, 'error': ''}, '203.0.113.99:443': {'ok': False, 'latency_ms': None, 'error': 'curl_exit_52_http_000'}} (expect 1.1.1.1 ok, 203.0.113.99 fail)
+[tcp] sample=60 ok=27 rate=45.0% fails={'curl_exit_52_http_000': 30, 'curl_exit_28_http_000': 3}
+[tcp] country_ok={'JP': 2, 'US': 1, 'NL': 1, 'DE': 1, 'GB': 1, 'XX': 17, 'FR': 1, 'KZ': 1, 'IN': 1, 'KR': 1}
+[pages] sub/v2ray + sub/clash (+ .txt/.yaml copies) written, 27 nodes
+[done] ok=27/60 clash_yaml=True out=/home/hatch/workspace/free-nodes/output
