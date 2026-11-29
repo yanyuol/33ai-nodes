@@ -2,7 +2,17 @@
 """33ai.top Cloudflare Pages direct-upload deploy, no wrangler, no Node.
 
 Usage:
-  python3 deploy_pages.py [--dist DIR] [--dry-run]
+  python3 deploy_pages.py [--dist DIR] [--dry-run] [--force]
+
+Change gate (saves Pages deployments: free tier is 500/month):
+  Before uploading, the script fetches the live nodes.json from
+  https://33ai.top/output/nodes.json and compares the node identity set
+  (protocol://host:port) with the local dist/output/nodes.json. It deploys
+  only when the set changed by >= 5% or the count moved by >= 10 nodes, or
+  when --force is given. Identical / near-identical lists skip the deploy
+  entirely, so an hourly refresh that finds the same pool costs 0
+  deployments. index.html / QR images are part of the same deploy, so a
+  change to them alone is NOT detected here -- use --force for those.
 
 Auth: the stored vault credential `custom.cloudflare` is applied through
 dynamic_credentials as a surrogate (same pattern as
@@ -120,11 +130,60 @@ def _multipart(fields, files):
     return bytes(body), f"multipart/form-data; boundary={boundary}"
 
 
-def deploy(dist_dir, dry_run=False):
+def node_identity_set(path):
+    """Set of protocol://host:port for a nodes.json file; empty set if unreadable."""
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            nodes = json.load(f)
+        return {(n.get("protocol", ""), n.get("host", ""), int(n.get("port") or 0)) for n in nodes}
+    except Exception:
+        return set()
+
+
+def change_gate(dist_dir, force=False):
+    """Return (should_deploy, reason). Compares local vs live node sets."""
+    local_path = os.path.join(dist_dir, "output", "nodes.json")
+    local = node_identity_set(local_path)
+    if not local:
+        return True, "local nodes.json empty/unreadable, deploying to be safe"
+    if force:
+        return True, "--force given"
+    try:
+        # Use curl: urllib's default User-Agent gets a 403 from Cloudflare
+        # on this domain, while curl (with the sandbox proxy env) returns 200.
+        import subprocess
+        raw = subprocess.run(
+            ["curl", "-s", "-m", "20", "https://33ai.top/output/nodes.json"],
+            capture_output=True, timeout=30, check=False,
+        ).stdout
+        live = {(n.get("protocol", ""), n.get("host", ""), int(n.get("port") or 0))
+                for n in json.loads(raw.decode("utf-8"))}
+    except Exception as e:
+        return True, f"could not fetch live nodes.json ({e}), deploying to be safe"
+    if not live:
+        return True, "live nodes.json empty, deploying to be safe"
+    added = local - live
+    removed = live - local
+    changed = len(added) + len(removed)
+    rate = changed / max(len(live), 1)
+    count_diff = abs(len(local) - len(live))
+    reason = (f"local {len(local)} nodes, live {len(live)}, "
+              f"+{len(added)} -{len(removed)} (change {rate:.1%}, count diff {count_diff})")
+    if rate >= 0.05 or count_diff >= 10:
+        return True, reason
+    return False, reason + " -> below 5% / 10-node threshold, skipping deploy"
+
+
+def deploy(dist_dir, dry_run=False, force=False):
     dist_dir = os.path.abspath(dist_dir)
     assets = collect_assets(dist_dir)
     if not assets:
         raise RuntimeError(f"no uploadable files found under {dist_dir}")
+    if not dry_run:
+        should, reason = change_gate(dist_dir, force=force)
+        print(f"change gate: {reason}")
+        if not should:
+            return {"ok": True, "skipped": True, "reason": reason, "file_count": len(assets)}
     manifest = {"/" + rel: h for rel, (h, _, _) in assets.items()}
     hashes = [h for h, _, _ in assets.values()]
     print(f"files: {len(assets)}, manifest entries: {len(manifest)}")
@@ -252,13 +311,16 @@ def deploy(dist_dir, dry_run=False):
 def main():
     dist_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dist")
     dry_run = False
+    force = False
     args = sys.argv[1:]
     if "--dist" in args:
         dist_dir = args[args.index("--dist") + 1]
     if "--dry-run" in args:
         dry_run = True
+    if "--force" in args:
+        force = True
     try:
-        result = deploy(dist_dir, dry_run=dry_run)
+        result = deploy(dist_dir, dry_run=dry_run, force=force)
     except Exception as e:
         print(f"DEPLOY FAILED: {e}", file=sys.stderr)
         raise SystemExit(1)
