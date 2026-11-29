@@ -1,0 +1,19 @@
+[fetch] free18/v2ray:v.txt via jsDelivr: 124349 bytes, 344 lines, parsed 265
+[fetch] Pawdroid/Free-servers:sub via jsDelivr: 3176 bytes, 12 lines, parsed 10
+[fetch] ermaozi/get_subscribe:subscribe/v2ray.txt via jsDelivr: 79932 bytes, 432 lines, parsed 310
+[fetch] mahdibland/V2RayAggregator:sub/sub_merge.txt via jsDelivr: 1102952 bytes, 4413 lines, parsed 4332
+[fetch] mahdibland/V2RayAggregator:sub/sub_merge_yaml.yml via jsDelivr: 1011414 bytes, yaml proxies parsed 4376
+[fetch] lanzm/MetaFetch:list.txt via jsDelivr: 45531 bytes, 246 lines, parsed 244
+[fetch] anaer/Sub:clash.yaml via jsDelivr: 489431 bytes, yaml proxies parsed 1795
+[fetch] chengaopan/AutoMergePublicNodes:list.yml via jsDelivr: 422804 bytes, yaml proxies parsed 95
+[fetch] peasoft/NoMoreWalls:list.yml via jsDelivr: 424218 bytes, yaml proxies parsed 100
+[fetch] zhangkaiitugithub/passcro:speednodes.yaml via jsDelivr: 25010 bytes, yaml proxies parsed 5
+[fetch] ripaojiedian/freenode:sub via jsDelivr: 6112 bytes, 19 lines, parsed 15
+[fetch] ripaojiedian/freenode:clash via jsDelivr: 194906 bytes, yaml proxies parsed 15
+[dedupe] total=11562 deduped=5573 proto={'vmess': 4101, 'vless': 1427, 'trojan': 1891, 'ss': 4143}
+[probe-calibration] controls={'1.1.1.1:443': {'ok': True, 'latency_ms': 290.2, 'error': ''}, '203.0.113.99:443': {'ok': False, 'latency_ms': None, 'error': 'curl_exit_52_http_000'}} (expect 1.1.1.1 ok, 203.0.113.99 fail)
+[geo] targets=538 source={'geoip': 237, 'orig_name': 246, 'unknown': 55}
+[tcp] sample=5573 ok=538 rate=9.7% fails={'curl_exit_52_http_000': 1027, 'curl_exit_28_http_000': 4006, 'curl_exit_3_http_000': 1, 'curl_exit_7_http_000': 1}
+[tcp] country_ok={'CA': 165, 'CY': 38, 'US': 161, 'XX': 55, 'DE': 24, 'IT': 1, 'FR': 14, 'SG': 11, 'GB': 5, 'SE': 3, 'CN': 2, 'CR': 1, 'NL': 6, 'CZ': 6, 'VN': 3, 'AU': 7, 'DK': 1, 'HK': 5, 'IR': 5, 'AE': 3, 'FI': 2, 'LT': 1, 'TH': 1, 'IE': 1, 'JP': 3, 'PL': 3, 'RU': 2, 'KR': 1, 'BY': 2, 'EE': 1, 'IN': 2, 'ES': 1, 'KZ': 2}
+[pages] sub/v2ray + sub/clash (+ .txt/.yaml copies) written, 538 nodes
+[done] ok=538/5573 clash_yaml=True out=/home/hatch/workspace/free-nodes/output
