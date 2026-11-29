@@ -1,0 +1,84 @@
+# 33ai.top 每小时：抓取 -> HTTP 初筛 -> sing-box 真代理验证 -> 部署到 Pages
+#
+# 真代理验证 = 用每个节点当代理去拉 google.com + youtube.com，两个都
+# 返回 200 才保留。只能在 GitHub Actions 跑：本机沙箱出口会接管任意
+# 公网 TCP，测出来的全是假的。
+#
+# 需要在 GitHub 仓库里配两个 Secrets（见 README_ACTIONS.md）：
+#   CLOUDFLARE_API_TOKEN     - Cloudflare API Token，权限 Account / Cloudflare Pages / Edit
+#   CLOUDFLARE_ACCOUNT_ID    - d1d5ad38d5ab88d46f5b3cb491bce896
+# 没配 Secrets 时部署那步会失败，但前面的抓取和验证仍会跑，结果见日志。
+name: 33ai hourly validate + deploy
+
+on:
+  schedule:
+    - cron: "0 * * * *"  # 每小时整点（UTC）
+  workflow_dispatch:     # 手动触发
+
+concurrency:
+  group: 33ai-validate
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  validate-and-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: pip install pyyaml
+
+      - name: Fetch + HTTP screen (fetch_nodes.py)
+        run: python3 fetch_nodes.py
+
+      - name: Install sing-box (latest release)
+        run: |
+          TAG=$(curl -s https://api.github.com/repos/SagerNet/sing-box/releases/latest | python3 -c "import sys,json; print(json.load(sys.stdin)['tag_name'])")
+          echo "sing-box $TAG"
+          curl -sL -o sing-box.tar.gz "https://github.com/SagerNet/sing-box/releases/download/${TAG}/sing-box-${TAG#v}-linux-amd64.tar.gz"
+          tar xzf sing-box.tar.gz
+          mv sing-box-*/sing-box ./sing-box
+          ./sing-box version
+
+      - name: Real proxy validation (validate_real.py)
+        env:
+          SING_BOX: ${{ github.workspace }}/sing-box
+        run: python3 validate_real.py --workers 20
+
+      - name: Sanity check - do not deploy an empty list
+        run: |
+          python3 -c "
+          import json
+          n = json.load(open('output/nodes.json'))
+          print('kept nodes:', len(n))
+          assert len(n) > 0, 'real validation kept 0 nodes - refusing to deploy an empty site'
+          "
+
+      - name: Sync to dist/
+        run: |
+          cp output/nodes.json output/summary.json output/real_validation.json dist/output/
+          cp sub/v2ray sub/v2ray.txt sub/clash sub/clash.yaml dist/sub/
+          ls -l dist dist/output dist/sub
+
+      - name: Deploy to Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx -y wrangler@4 pages deploy dist --project-name 33ai --commit-dirty=true
+
+      - name: Verify live site
+        run: |
+          sleep 10
+          curl -sf -o /dev/null https://33ai.top/
+          LIVE=$(curl -s https://33ai.top/output/nodes.json | python3 -c "import sys,json; print(len(json.load(sys.stdin)))")
+          LOCAL=$(python3 -c "import json; print(len(json.load(open('output/nodes.json'))))")
+          echo "live nodes: $LIVE, local kept: $LOCAL"
+          test "$LIVE" = "$LOCAL"
