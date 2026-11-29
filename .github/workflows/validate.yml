@@ -11,7 +11,7 @@ name: 33ai validate (every 2h)
 
 on:
   schedule:
-    - cron: "0 */2 * * *"  # 每 2 小时整点（UTC）。Pages 免费档每月 500 次部署，
+    - cron: "17 */2 * * *"  # 每 2 小时 17 分（UTC）。Pages 免费档每月 500 次部署，
                            # 每小时部署一个月 720 次会触顶；每 2 小时 360 次 + 下面的
                            # 变化检测（无变化不部署），稳稳在免费额度内。
   workflow_dispatch:     # 手动触发
