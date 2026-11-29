@@ -1,0 +1,119 @@
+{
+  "updated": "2026-11-29 05:11:46 UTC",
+  "total": 11562,
+  "deduped": 5573,
+  "sample": 5573,
+  "ok": 538,
+  "rate": 9.7,
+  "proto": {
+    "vmess": 4101,
+    "vless": 1427,
+    "trojan": 1891,
+    "ss": 4143
+  },
+  "sources": {
+    "free18/v2ray:v.txt": {
+      "ok": true,
+      "lines": 344,
+      "parsed": 265,
+      "via": "jsDelivr",
+      "bytes": 124349
+    },
+    "Pawdroid/Free-servers:sub": {
+      "ok": true,
+      "lines": 12,
+      "parsed": 10,
+      "via": "jsDelivr",
+      "bytes": 3176
+    },
+    "ermaozi/get_subscribe:subscribe/v2ray.txt": {
+      "ok": true,
+      "lines": 432,
+      "parsed": 310,
+      "via": "jsDelivr",
+      "bytes": 79932
+    },
+    "mahdibland/V2RayAggregator:sub/sub_merge.txt": {
+      "ok": true,
+      "lines": 4413,
+      "parsed": 4332,
+      "via": "jsDelivr",
+      "bytes": 1102952
+    },
+    "mahdibland/V2RayAggregator:sub/sub_merge_yaml.yml": {
+      "ok": true,
+      "lines": 4460,
+      "parsed": 4376,
+      "via": "jsDelivr",
+      "bytes": 1011414,
+      "format": "yaml"
+    },
+    "lanzm/MetaFetch:list.txt": {
+      "ok": true,
+      "lines": 246,
+      "parsed": 244,
+      "via": "jsDelivr",
+      "bytes": 45531
+    },
+    "anaer/Sub:clash.yaml": {
+      "ok": true,
+      "lines": 23969,
+      "parsed": 1795,
+      "via": "jsDelivr",
+      "bytes": 489431,
+      "format": "yaml"
+    },
+    "chengaopan/AutoMergePublicNodes:list.yml": {
+      "ok": true,
+      "lines": 9248,
+      "parsed": 95,
+      "via": "jsDelivr",
+      "bytes": 422804,
+      "format": "yaml"
+    },
+    "peasoft/NoMoreWalls:list.yml": {
+      "ok": true,
+      "lines": 9307,
+      "parsed": 100,
+      "via": "jsDelivr",
+      "bytes": 424218,
+      "format": "yaml"
+    },
+    "zhangkaiitugithub/passcro:speednodes.yaml": {
+      "ok": true,
+      "lines": 608,
+      "parsed": 5,
+      "via": "jsDelivr",
+      "bytes": 25010,
+      "format": "yaml"
+    },
+    "ripaojiedian/freenode:sub": {
+      "ok": true,
+      "lines": 19,
+      "parsed": 15,
+      "via": "jsDelivr",
+      "bytes": 6112
+    },
+    "ripaojiedian/freenode:clash": {
+      "ok": true,
+      "lines": 3823,
+      "parsed": 15,
+      "via": "jsDelivr",
+      "bytes": 194906,
+      "format": "yaml"
+    }
+  },
+  "probe": "curl-http-via-proxy (strict, lower bound)",
+  "controls": {
+    "1.1.1.1:443": {
+      "ok": true,
+      "error": ""
+    },
+    "203.0.113.99:443": {
+      "ok": false,
+      "error": "curl_exit_52_http_000"
+    }
+  },
+  "unvalidated_fallback": false,
+  "sub_nodes": 538
+}
