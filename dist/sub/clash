@@ -4,7 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国-US-124
+- name: 🇺🇸 美国-US-128
   type: vless
   server: 141.193.213.21
   port: 8443
@@ -16,7 +16,41 @@ proxies:
     path: /free-server.techsonic.dev
     headers:
       Host: free-server.techsonic.dev
-- name: 🇳🇱 荷兰-NL-03
+- name: 🇺🇸 美国-US-159
+  type: vless
+  server: 216.106.185.158
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  tls: true
+  servername: kuruish.org
+  network: tcp
+- name: 🇰🇷 韩国-KR-01
+  type: vmess
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: 132.145.80.230
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: 132.145.80.230
+- name: 🇰🇷 韩国-KR-02
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  tls: false
+  servername: 152.69.226.63
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇳🇱 荷兰-NL-01
   type: vless
   server: 163.172.213.174
   port: 80
@@ -28,39 +62,43 @@ proxies:
     path: /vless/
     headers:
       Host: 163.172.213.174
-- name: 🇫🇷 法国-FR-10
+- name: 🇳🇱 荷兰-NL-02
   type: vless
-  server: ov-france1.09vpn.com
+  server: 163.172.214.188
   port: 80
-  uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
+  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
   tls: false
-  servername: ov-france1.09vpn.com
+  servername: 163.172.214.188
   network: ws
   ws-opts:
     path: /vless/
     headers:
-      Host: ov-france1.09vpn.com
-- name: 🇺🇸 美国-US-219
+      Host: 163.172.214.188
+- name: 🇸🇦 沙特阿拉伯-SA-01
   type: vless
-  server: 216.106.185.158
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  tls: true
-  servername: kuruish.org
-  network: tcp
-- name: 🇳🇱 荷兰-NL-06
-  type: vless
-  server: sc-thenetherlands2.09vpn.com
+  server: platform128.golnamakcert.top
   port: 80
-  uuid: e73df646-1f62-41bf-8c50-653497d603d0
+  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
   tls: false
-  servername: SC-TheNetherlands2.09vpn.com
+  servername: platform128.golnamakcert.top
   network: ws
   ws-opts:
-    path: /vless/
+    path: /platform128
     headers:
-      Host: sc-thenetherlands2.09vpn.com
-- name: 🇩🇪 德国-DE-11
+      Host: platform128.halalkhor.info
+- name: 🇮🇳 印度-IN-02
+  type: vless
+  server: 13.140.56.100
+  port: 14430
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  tls: false
+  servername: 13.140.56.100
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 13.140.56.100
+- name: 🇩🇪 德国-DE-33
   type: vmess
   server: avgobeat.org
   port: 443
@@ -74,63 +112,7 @@ proxies:
     path: /linkvws
     headers:
       Host: avgobeat.org
-- name: 🇷🇺 俄罗斯-RU-04
-  type: vless
-  server: 201.34.129.176
-  port: 443
-  uuid: e5a80650-1c87-42c8-b10b-688475d05b84
-  tls: true
-  servername: v3.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com
-  network: grpc
-- name: 🇳🇱 荷兰-NL-27
-  type: vless
-  server: 167.17.70.66
-  port: 443
-  uuid: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
-  tls: true
-  servername: fr-free.fastestrelay.com
-  network: ws
-  ws-opts:
-    path: /700gvl
-    headers:
-      Host: 167.17.70.66
-- name: 🇰🇷 韩国-KR-02
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  tls: false
-  servername: 152.69.226.63
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
-- name: 🇮🇳 印度-IN-03
-  type: vless
-  server: 13.140.56.100
-  port: 14430
-  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
-  tls: false
-  servername: 13.140.56.100
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 13.140.56.100
-- name: 🇸🇦 沙特阿拉伯-SA-01
-  type: vless
-  server: platform128.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  tls: false
-  servername: platform128.golnamakcert.top
-  network: ws
-  ws-opts:
-    path: /platform128
-    headers:
-      Host: platform128.halalkhor.info
-- name: 🇮🇳 印度-IN-05
+- name: 🇮🇳 印度-IN-04
   type: vless
   server: xray-ikmqcro3-rapid-river-6.cloady.io
   port: 443
@@ -142,34 +124,18 @@ proxies:
     path: /c54a815e676d9acc
     headers:
       Host: xray-ikmqcro3-rapid-river-6.cloady.io
-- name: 🇭🇰 香港-HK-10
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: 156.245.232.239
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 156.245.232.239
-- name: 🇨🇦 加拿大-CA-264
-  type: vmess
-  server: sg-vm.5577472.xyz
+- name: 🇮🇳 印度-IN-05
+  type: vless
+  server: xray-dmr3b3hy-calm-maple-7.cloady.io
   port: 443
-  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
-  alterId: 0
-  cipher: auto
+  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
   tls: true
-  servername: sg-vm.5577472.xyz
+  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
   network: ws
   ws-opts:
-    path: /vmess-argo
+    path: /0175469f14317d82
     headers:
-      Host: sg-vm.5577472.xyz
+      Host: xray-dmr3b3hy-calm-maple-7.cloady.io
 - name: 🇭🇰 香港-HK-11
   type: vmess
   server: bYWXdhIRqKJj8XAZ.v.3dns.vip
@@ -184,25 +150,37 @@ proxies:
     path: /ws-vmess
     headers:
       Host: bYWXdhIRqKJj8XAZ.v.3dns.vip
+- name: 🌐 未知-XX-25
+  type: vmess
+  server: sg-vm.5577472.xyz
+  port: 443
+  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: sg-vm.5577472.xyz
+  network: ws
+  ws-opts:
+    path: /vmess-argo
+    headers:
+      Host: sg-vm.5577472.xyz
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇺🇸 美国-US-124
-  - 🇳🇱 荷兰-NL-03
-  - 🇫🇷 法国-FR-10
-  - 🇺🇸 美国-US-219
-  - 🇳🇱 荷兰-NL-06
-  - 🇩🇪 德国-DE-11
-  - 🇷🇺 俄罗斯-RU-04
-  - 🇳🇱 荷兰-NL-27
+  - 🇺🇸 美国-US-128
+  - 🇺🇸 美国-US-159
+  - 🇰🇷 韩国-KR-01
   - 🇰🇷 韩国-KR-02
-  - 🇮🇳 印度-IN-03
+  - 🇳🇱 荷兰-NL-01
+  - 🇳🇱 荷兰-NL-02
   - 🇸🇦 沙特阿拉伯-SA-01
+  - 🇮🇳 印度-IN-02
+  - 🇩🇪 德国-DE-33
+  - 🇮🇳 印度-IN-04
   - 🇮🇳 印度-IN-05
-  - 🇭🇰 香港-HK-10
-  - 🇨🇦 加拿大-CA-264
   - 🇭🇰 香港-HK-11
+  - 🌐 未知-XX-25
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -217,20 +195,18 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇺🇸 美国-US-124
-  - 🇳🇱 荷兰-NL-03
-  - 🇫🇷 法国-FR-10
-  - 🇺🇸 美国-US-219
-  - 🇳🇱 荷兰-NL-06
-  - 🇩🇪 德国-DE-11
-  - 🇷🇺 俄罗斯-RU-04
-  - 🇳🇱 荷兰-NL-27
+  - 🇺🇸 美国-US-128
+  - 🇺🇸 美国-US-159
+  - 🇰🇷 韩国-KR-01
   - 🇰🇷 韩国-KR-02
-  - 🇮🇳 印度-IN-03
+  - 🇳🇱 荷兰-NL-01
+  - 🇳🇱 荷兰-NL-02
   - 🇸🇦 沙特阿拉伯-SA-01
+  - 🇮🇳 印度-IN-02
+  - 🇩🇪 德国-DE-33
+  - 🇮🇳 印度-IN-04
   - 🇮🇳 印度-IN-05
-  - 🇭🇰 香港-HK-10
-  - 🇨🇦 加拿大-CA-264
   - 🇭🇰 香港-HK-11
+  - 🌐 未知-XX-25
 rules:
 - MATCH,PROXY
