@@ -1,15 +1,15 @@
 {
-  "updated": "2026-11-30 09:57:20 UTC",
-  "total": 11845,
-  "deduped": 5273,
-  "sample": 5273,
-  "ok": 973,
-  "rate": 18.5,
+  "updated": "2026-11-30 11:49:57 UTC",
+  "total": 11832,
+  "deduped": 5296,
+  "sample": 5296,
+  "ok": 986,
+  "rate": 18.6,
   "proto": {
-    "vmess": 4481,
-    "vless": 1362,
-    "trojan": 1851,
-    "ss": 4151
+    "vmess": 4476,
+    "vless": 1350,
+    "trojan": 1856,
+    "ss": 4150
   },
   "sources": {
     "free18/v2ray:v.txt": {
@@ -28,10 +28,10 @@
     },
     "ermaozi/get_subscribe:subscribe/v2ray.txt": {
       "ok": true,
-      "lines": 444,
-      "parsed": 331,
+      "lines": 430,
+      "parsed": 318,
       "via": "jsDelivr",
-      "bytes": 79448
+      "bytes": 76149
     },
     "mahdibland/V2RayAggregator:sub/sub_merge.txt": {
       "ok": true,
@@ -115,8 +115,8 @@
     }
   },
   "unvalidated_fallback": false,
-  "sub_nodes": 14,
-  "real_tested": 973,
-  "real_ok": 14,
-  "real_rate": 1.4
+  "sub_nodes": 19,
+  "real_tested": 986,
+  "real_ok": 19,
+  "real_rate": 1.9
 }
