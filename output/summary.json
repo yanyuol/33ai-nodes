@@ -1,15 +1,15 @@
 {
-  "updated": "2026-11-30 21:58:05 UTC",
-  "total": 11884,
-  "deduped": 5312,
-  "sample": 5312,
-  "ok": 1013,
-  "rate": 19.1,
+  "updated": "2026-12-01 00:00:25 UTC",
+  "total": 11838,
+  "deduped": 5302,
+  "sample": 5302,
+  "ok": 1020,
+  "rate": 19.2,
   "proto": {
-    "vmess": 4542,
-    "vless": 1346,
-    "trojan": 1854,
-    "ss": 4142
+    "vmess": 4522,
+    "vless": 1331,
+    "trojan": 1852,
+    "ss": 4133
   },
   "sources": {
     "free18/v2ray:v.txt": {
@@ -42,18 +42,18 @@
     },
     "mahdibland/V2RayAggregator:sub/sub_merge_yaml.yml": {
       "ok": true,
-      "lines": 4466,
-      "parsed": 4371,
+      "lines": 4444,
+      "parsed": 4349,
       "via": "jsDelivr",
-      "bytes": 1011791,
+      "bytes": 1005147,
       "format": "yaml"
     },
     "lanzm/MetaFetch:list.txt": {
       "ok": true,
-      "lines": 202,
-      "parsed": 201,
+      "lines": 177,
+      "parsed": 177,
       "via": "jsDelivr",
-      "bytes": 36939
+      "bytes": 31809
     },
     "anaer/Sub:clash.yaml": {
       "ok": true,
@@ -115,8 +115,8 @@
     }
   },
   "unvalidated_fallback": false,
-  "sub_nodes": 15,
-  "real_tested": 1013,
-  "real_ok": 15,
-  "real_rate": 1.5
+  "sub_nodes": 25,
+  "real_tested": 1020,
+  "real_ok": 25,
+  "real_rate": 2.5
 }
