@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-01 03:59:18 UTC",
-  "total": 11860,
-  "deduped": 5291,
-  "sample": 5291,
+  "updated": "2026-12-01 05:59:24 UTC",
+  "total": 11853,
+  "deduped": 5284,
+  "sample": 5284,
   "ok": 1007,
-  "rate": 19.0,
+  "rate": 19.1,
   "proto": {
-    "vmess": 4539,
-    "vless": 1331,
-    "trojan": 1854,
-    "ss": 4136
+    "vmess": 4547,
+    "vless": 1324,
+    "trojan": 1844,
+    "ss": 4138
   },
   "sources": {
     "free18/v2ray:v.txt": {
@@ -57,10 +57,10 @@
     },
     "anaer/Sub:clash.yaml": {
       "ok": true,
-      "lines": 29559,
-      "parsed": 2117,
+      "lines": 29514,
+      "parsed": 2116,
       "via": "jsDelivr",
-      "bytes": 602089,
+      "bytes": 598904,
       "format": "yaml"
     },
     "chengaopan/AutoMergePublicNodes:list.yml": {
@@ -73,10 +73,10 @@
     },
     "peasoft/NoMoreWalls:list.yml": {
       "ok": true,
-      "lines": 9342,
-      "parsed": 99,
+      "lines": 9316,
+      "parsed": 93,
       "via": "jsDelivr",
-      "bytes": 424922,
+      "bytes": 423969,
       "format": "yaml"
     },
     "zhangkaiitugithub/passcro:speednodes.yaml": {
@@ -89,10 +89,10 @@
     },
     "ripaojiedian/freenode:sub": {
       "ok": true,
-      "lines": 19,
+      "lines": 20,
       "parsed": 16,
       "via": "jsDelivr",
-      "bytes": 6276
+      "bytes": 6488
     },
     "ripaojiedian/freenode:clash": {
       "ok": true,
@@ -115,8 +115,8 @@
     }
   },
   "unvalidated_fallback": false,
-  "sub_nodes": 18,
+  "sub_nodes": 13,
   "real_tested": 1007,
-  "real_ok": 18,
-  "real_rate": 1.8
+  "real_ok": 13,
+  "real_rate": 1.3
 }
