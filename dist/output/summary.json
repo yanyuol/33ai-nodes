@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-01 17:57:41 UTC",
-  "total": 11848,
-  "deduped": 5302,
-  "sample": 5302,
-  "ok": 1004,
-  "rate": 18.9,
+  "updated": "2026-12-01 19:59:04 UTC",
+  "total": 11852,
+  "deduped": 5369,
+  "sample": 5369,
+  "ok": 1035,
+  "rate": 19.3,
   "proto": {
-    "vmess": 4572,
-    "vless": 1327,
-    "trojan": 1811,
+    "vless": 1332,
+    "vmess": 4575,
+    "trojan": 1807,
     "ss": 4138
   },
   "sources": {
     "free18/v2ray:v.txt": {
       "ok": true,
-      "lines": 378,
-      "parsed": 248,
+      "lines": 341,
+      "parsed": 252,
       "via": "jsDelivr",
-      "bytes": 123901
+      "bytes": 111361
     },
     "Pawdroid/Free-servers:sub": {
       "ok": true,
@@ -116,7 +116,7 @@
   },
   "unvalidated_fallback": false,
   "sub_nodes": 18,
-  "real_tested": 1004,
+  "real_tested": 1035,
   "real_ok": 18,
-  "real_rate": 1.8
+  "real_rate": 1.7
 }
