@@ -4,33 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国-US-03
-  type: vmess
-  server: 129.146.77.248
-  port: 39495
-  uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: none
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: none
-- name: 🇧🇷 巴西-BR-08
-  type: vless
-  server: 188.114.96.9
-  port: 443
-  uuid: 2e305ebe-f6e6-4689-b32f-cd04ab5ff541
-  tls: true
-  servername: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
-  network: ws
-  ws-opts:
-    path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj
-    headers:
-      Host: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
-- name: 🇩🇪 德国-DE-02
+- name: 🇩🇪 德国-DE-03
   type: vmess
   server: avgobeat.org
   port: 443
@@ -44,26 +18,6 @@ proxies:
     path: /linkvws
     headers:
       Host: avgobeat.org
-- name: 🇺🇸 美国-US-210
-  type: vless
-  server: 216.106.185.158
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  tls: true
-  servername: kuruish.org
-  network: tcp
-- name: 🇫🇷 法国-FR-04
-  type: vless
-  server: 138.124.70.41
-  port: 14430
-  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
-  tls: false
-  servername: 138.124.70.41
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 138.124.70.41
 - name: 🇰🇷 韩国-KR-01
   type: vmess
   server: 132.145.80.230
@@ -78,59 +32,19 @@ proxies:
     path: /cctv13.m3u8
     headers:
       Host: 132.145.80.230
-- name: 🌐 未知-XX-20
+- name: 🇫🇷 法国-FR-05
   type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  server: 138.124.70.41
+  port: 14430
+  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
   tls: false
-  servername: 152.69.226.63
+  servername: 138.124.70.41
   network: ws
   ws-opts:
-    path: /
+    path: /vless
     headers:
-      Host: 152.69.226.63
-- name: 🇳🇱 荷兰-NL-07
-  type: vless
-  server: sc-thenetherlands2.09vpn.com
-  port: 80
-  uuid: e73df646-1f62-41bf-8c50-653497d603d0
-  tls: false
-  servername: SC-TheNetherlands2.09vpn.com
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: sc-thenetherlands2.09vpn.com
-- name: 🇭🇰 香港-HK-01
-  type: vmess
-  server: 47.244.120.197
-  port: 44867
-  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: 47.244.120.197
-  network: ws
-  ws-opts:
-    path: /arki
-    headers:
-      Host: 47.244.120.197
-- name: 🇭🇰 香港-HK-02
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: 156.245.232.239
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 156.245.232.239
-- name: 🇬🇧 英国-GB-07
+      Host: 138.124.70.41
+- name: 🇬🇧 英国-GB-06
   type: vless
   server: 5.178.109.174
   port: 14430
@@ -142,30 +56,18 @@ proxies:
     path: /vless
     headers:
       Host: 5.178.109.174
-- name: 🇧🇾 白俄罗斯-BY-01
+- name: 🇮🇳 印度-IN-02
   type: vless
-  server: 178.172.227.228
+  server: 13.140.56.100
   port: 14430
-  uuid: b6e5dc56-836f-48c1-9163-b0b0b43b647d
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
   tls: false
-  servername: 178.172.227.228
+  servername: 13.140.56.100
   network: ws
   ws-opts:
     path: /vless
     headers:
-      Host: 178.172.227.228
-- name: 🇧🇾 白俄罗斯-BY-03
-  type: vless
-  server: 95.128.71.79
-  port: 14430
-  uuid: 8cef7621-c6f0-486e-b51d-59c30c5b0b25
-  tls: false
-  servername: 95.128.71.79
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.128.71.79
+      Host: 13.140.56.100
 - name: 🇧🇷 巴西-BR-11
   type: vless
   server: 191.217.215.228
@@ -190,31 +92,45 @@ proxies:
     path: /platform128
     headers:
       Host: platform128.halalkhor.info
-- name: 🇮🇳 印度-IN-02
+- name: 🇧🇾 白俄罗斯-BY-02
   type: vless
-  server: 13.140.56.100
+  server: 178.172.227.228
   port: 14430
-  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  uuid: b6e5dc56-836f-48c1-9163-b0b0b43b647d
   tls: false
-  servername: 13.140.56.100
+  servername: 178.172.227.228
   network: ws
   ws-opts:
     path: /vless
     headers:
-      Host: 13.140.56.100
-- name: 🇬🇪 格鲁吉亚-GE-01
+      Host: 178.172.227.228
+- name: 🇧🇾 白俄罗斯-BY-03
   type: vless
-  server: 194.135.119.82
-  port: 2053
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  tls: true
-  servername: v4-77j.pages.dev
+  server: 95.128.71.79
+  port: 14430
+  uuid: 8cef7621-c6f0-486e-b51d-59c30c5b0b25
+  tls: false
+  servername: 95.128.71.79
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.128.71.79
+- name: 🇭🇰 香港-HK-09
+  type: vmess
+  server: 156.245.232.239
+  port: 35043
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: 156.245.232.239
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: v4-77j.pages.dev
-- name: 🇨🇦 加拿大-CA-227
+      Host: 156.245.232.239
+- name: 🇨🇦 加拿大-CA-198
   type: vless
   server: 167.17.70.66
   port: 443
@@ -226,28 +142,62 @@ proxies:
     path: /700gvl
     headers:
       Host: fr-free.fastestrelay.com
+- name: 🌐 未知-XX-76
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  tls: false
+  servername: 152.69.226.63
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇺🇸 美国-US-302
+  type: vless
+  server: 140.245.78.119
+  port: 8443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  servername: senflarelink-node-4ov84o.pages.dev
+  network: ws
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+- name: 🇮🇳 印度-IN-05
+  type: vmess
+  server: 152.67.8.205
+  port: 80
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: 152.67.8.205
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.67.8.205
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇺🇸 美国-US-03
-  - 🇧🇷 巴西-BR-08
-  - 🇩🇪 德国-DE-02
-  - 🇺🇸 美国-US-210
-  - 🇫🇷 法国-FR-04
+  - 🇩🇪 德国-DE-03
   - 🇰🇷 韩国-KR-01
-  - 🌐 未知-XX-20
-  - 🇳🇱 荷兰-NL-07
-  - 🇭🇰 香港-HK-01
-  - 🇭🇰 香港-HK-02
-  - 🇬🇧 英国-GB-07
-  - 🇧🇾 白俄罗斯-BY-01
-  - 🇧🇾 白俄罗斯-BY-03
+  - 🇫🇷 法国-FR-05
+  - 🇬🇧 英国-GB-06
+  - 🇮🇳 印度-IN-02
   - 🇧🇷 巴西-BR-11
   - 🇸🇦 沙特阿拉伯-SA-01
-  - 🇮🇳 印度-IN-02
-  - 🇬🇪 格鲁吉亚-GE-01
-  - 🇨🇦 加拿大-CA-227
+  - 🇧🇾 白俄罗斯-BY-02
+  - 🇧🇾 白俄罗斯-BY-03
+  - 🇭🇰 香港-HK-09
+  - 🇨🇦 加拿大-CA-198
+  - 🌐 未知-XX-76
+  - 🇺🇸 美国-US-302
+  - 🇮🇳 印度-IN-05
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -262,23 +212,19 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇺🇸 美国-US-03
-  - 🇧🇷 巴西-BR-08
-  - 🇩🇪 德国-DE-02
-  - 🇺🇸 美国-US-210
-  - 🇫🇷 法国-FR-04
+  - 🇩🇪 德国-DE-03
   - 🇰🇷 韩国-KR-01
-  - 🌐 未知-XX-20
-  - 🇳🇱 荷兰-NL-07
-  - 🇭🇰 香港-HK-01
-  - 🇭🇰 香港-HK-02
-  - 🇬🇧 英国-GB-07
-  - 🇧🇾 白俄罗斯-BY-01
-  - 🇧🇾 白俄罗斯-BY-03
+  - 🇫🇷 法国-FR-05
+  - 🇬🇧 英国-GB-06
+  - 🇮🇳 印度-IN-02
   - 🇧🇷 巴西-BR-11
   - 🇸🇦 沙特阿拉伯-SA-01
-  - 🇮🇳 印度-IN-02
-  - 🇬🇪 格鲁吉亚-GE-01
-  - 🇨🇦 加拿大-CA-227
+  - 🇧🇾 白俄罗斯-BY-02
+  - 🇧🇾 白俄罗斯-BY-03
+  - 🇭🇰 香港-HK-09
+  - 🇨🇦 加拿大-CA-198
+  - 🌐 未知-XX-76
+  - 🇺🇸 美国-US-302
+  - 🇮🇳 印度-IN-05
 rules:
 - MATCH,PROXY
