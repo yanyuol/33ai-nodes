@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-02 23:58:19 UTC",
-  "total": 11884,
-  "deduped": 5381,
-  "sample": 5381,
-  "ok": 1024,
-  "rate": 19.0,
+  "updated": "2026-12-03 01:57:43 UTC",
+  "total": 11889,
+  "deduped": 5402,
+  "sample": 5402,
+  "ok": 1047,
+  "rate": 19.4,
   "proto": {
-    "vless": 1376,
-    "vmess": 4568,
-    "trojan": 1795,
-    "ss": 4145
+    "vless": 1396,
+    "vmess": 4574,
+    "trojan": 1778,
+    "ss": 4141
   },
   "sources": {
     "free18/v2ray:v.txt": {
@@ -24,14 +24,14 @@
       "lines": 11,
       "parsed": 11,
       "via": "jsDelivr",
-      "bytes": 3308
+      "bytes": 3732
     },
     "ermaozi/get_subscribe:subscribe/v2ray.txt": {
       "ok": true,
-      "lines": 469,
-      "parsed": 337,
+      "lines": 507,
+      "parsed": 365,
       "via": "jsDelivr",
-      "bytes": 86095
+      "bytes": 90119
     },
     "mahdibland/V2RayAggregator:sub/sub_merge.txt": {
       "ok": true,
@@ -42,10 +42,10 @@
     },
     "mahdibland/V2RayAggregator:sub/sub_merge_yaml.yml": {
       "ok": true,
-      "lines": 4469,
-      "parsed": 4382,
+      "lines": 4457,
+      "parsed": 4359,
       "via": "jsDelivr",
-      "bytes": 1012761,
+      "bytes": 1010631,
       "format": "yaml"
     },
     "lanzm/MetaFetch:list.txt": {
@@ -116,7 +116,7 @@
   },
   "unvalidated_fallback": false,
   "sub_nodes": 26,
-  "real_tested": 1024,
+  "real_tested": 1047,
   "real_ok": 26,
   "real_rate": 2.5
 }
