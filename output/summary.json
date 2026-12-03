@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-03 03:57:51 UTC",
+  "updated": "2026-12-03 05:57:50 UTC",
   "total": 11910,
-  "deduped": 5415,
-  "sample": 5415,
-  "ok": 1050,
-  "rate": 19.4,
+  "deduped": 5423,
+  "sample": 5423,
+  "ok": 1048,
+  "rate": 19.3,
   "proto": {
     "vless": 1410,
     "vmess": 4568,
@@ -92,7 +92,7 @@
       "lines": 20,
       "parsed": 16,
       "via": "jsDelivr",
-      "bytes": 6488
+      "bytes": 6496
     },
     "ripaojiedian/freenode:clash": {
       "ok": true,
@@ -115,8 +115,8 @@
     }
   },
   "unvalidated_fallback": false,
-  "sub_nodes": 21,
-  "real_tested": 1050,
-  "real_ok": 21,
-  "real_rate": 2.0
+  "sub_nodes": 17,
+  "real_tested": 1048,
+  "real_ok": 17,
+  "real_rate": 1.6
 }
