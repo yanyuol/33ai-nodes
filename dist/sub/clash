@@ -4,30 +4,20 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇫🇷 法国-FR-03
-  type: vless
-  server: 138.124.70.41
-  port: 14430
-  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
-  tls: false
-  servername: 138.124.70.41
+- name: 🇺🇸 美国-US-264
+  type: vmess
+  server: 204.28.128.85
+  port: 443
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: avgobeat.org
   network: ws
   ws-opts:
-    path: /vless
+    path: /linkvws
     headers:
-      Host: 138.124.70.41
-- name: 🇰🇷 韩国-KR-01
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  tls: false
-  servername: 152.69.226.63
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
+      Host: avgobeat.org
 - name: 🇸🇪 瑞典-SE-10
   type: vless
   server: 5.178.109.174
@@ -40,19 +30,7 @@ proxies:
     path: /vless
     headers:
       Host: 5.178.109.174
-- name: 🇸🇦 沙特阿拉伯-SA-01
-  type: vless
-  server: platform128.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  tls: false
-  servername: platform128.golnamakcert.top
-  network: ws
-  ws-opts:
-    path: /platform128
-    headers:
-      Host: platform128.halalkhor.info
-- name: 🇩🇪 德国-DE-24
+- name: 🇩🇪 德国-DE-31
   type: vmess
   server: avgobeat.org
   port: 443
@@ -66,6 +44,68 @@ proxies:
     path: /linkvws
     headers:
       Host: avgobeat.org
+- name: 🇰🇷 韩国-KR-01
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  tls: false
+  servername: 152.69.226.63
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇳🇱 荷兰-NL-37
+  type: vless
+  server: 167.17.70.66
+  port: 443
+  uuid: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
+  tls: true
+  servername: fr-free.fastestrelay.com
+  network: ws
+  ws-opts:
+    path: /700gvl
+    headers:
+      Host: 167.17.70.66
+- name: 🇭🇰 香港-HK-03
+  type: vmess
+  server: 156.245.232.239
+  port: 35043
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: 156.245.232.239
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 156.245.232.239
+- name: 🇸🇦 沙特阿拉伯-SA-01
+  type: vless
+  server: platform128.golnamakcert.top
+  port: 80
+  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
+  tls: false
+  servername: platform128.golnamakcert.top
+  network: ws
+  ws-opts:
+    path: /platform128
+    headers:
+      Host: platform128.halalkhor.info
+- name: 🇧🇾 白俄罗斯-BY-02
+  type: vless
+  server: 178.172.227.228
+  port: 14430
+  uuid: b6e5dc56-836f-48c1-9163-b0b0b43b647d
+  tls: false
+  servername: 178.172.227.228
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 178.172.227.228
 - name: 🇮🇳 印度-IN-03
   type: vless
   server: 13.140.56.100
@@ -78,67 +118,7 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
-- name: 🇧🇾 白俄罗斯-BY-01
-  type: vless
-  server: 178.172.227.228
-  port: 14430
-  uuid: b6e5dc56-836f-48c1-9163-b0b0b43b647d
-  tls: false
-  servername: 178.172.227.228
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 178.172.227.228
-- name: 🇧🇾 白俄罗斯-BY-02
-  type: vless
-  server: 95.128.71.79
-  port: 14430
-  uuid: 8cef7621-c6f0-486e-b51d-59c30c5b0b25
-  tls: false
-  servername: 95.128.71.79
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.128.71.79
-- name: 🇳🇱 荷兰-NL-39
-  type: vless
-  server: 167.17.70.66
-  port: 443
-  uuid: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
-  tls: true
-  servername: fr-free.fastestrelay.com
-  network: ws
-  ws-opts:
-    path: /700gvl
-    headers:
-      Host: 167.17.70.66
-- name: 🇮🇳 印度-IN-06
-  type: vless
-  server: xray-dmr3b3hy-calm-maple-7.cloady.io
-  port: 443
-  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
-  tls: true
-  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
-  network: ws
-  ws-opts:
-    path: /0175469f14317d82
-    headers:
-      Host: xray-dmr3b3hy-calm-maple-7.cloady.io
-- name: 🇺🇸 美国-US-316
-  type: vless
-  server: saas.sin.fan
-  port: 2087
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  tls: true
-  servername: vp2.1145678.xyz
-  network: ws
-  ws-opts:
-    path: /out
-    headers:
-      Host: vp2.1145678.xyz
-- name: 🇭🇰 香港-HK-11
+- name: 🇭🇰 香港-HK-12
   type: vmess
   server: 47.244.120.197
   port: 23026
@@ -152,7 +132,71 @@ proxies:
     path: /arki
     headers:
       Host: 47.244.120.197
-- name: 🇮🇳 印度-IN-07
+- name: 🇭🇰 香港-HK-13
+  type: vmess
+  server: 47.244.120.197
+  port: 36703
+  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: 47.244.120.197
+  network: ws
+  ws-opts:
+    path: /arki
+    headers:
+      Host: 47.244.120.197
+- name: 🇧🇾 白俄罗斯-BY-03
+  type: vless
+  server: 95.128.71.79
+  port: 14430
+  uuid: 8cef7621-c6f0-486e-b51d-59c30c5b0b25
+  tls: false
+  servername: 95.128.71.79
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.128.71.79
+- name: 🇫🇷 法国-FR-24
+  type: vless
+  server: ov-france1.09vpn.com
+  port: 80
+  uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
+  tls: false
+  servername: ov-france1.09vpn.com
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: ov-france1.09vpn.com
+- name: 🇯🇵 日本-JP-23
+  type: vmess
+  server: 168.138.43.75
+  port: 80
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: 168.138.43.75
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: 168.138.43.75
+- name: 🇫🇷 法国-FR-26
+  type: vless
+  server: 138.124.70.41
+  port: 14430
+  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
+  tls: false
+  servername: 138.124.70.41
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 138.124.70.41
+- name: 🇮🇳 印度-IN-08
   type: vless
   server: xray-ikmqcro3-rapid-river-6.cloady.io
   port: 443
@@ -164,38 +208,26 @@ proxies:
     path: /c54a815e676d9acc
     headers:
       Host: xray-ikmqcro3-rapid-river-6.cloady.io
-- name: 🇭🇰 香港-HK-14
-  type: vmess
-  server: 47.244.120.197
-  port: 44867
-  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: 47.244.120.197
-  network: ws
-  ws-opts:
-    path: /arki
-    headers:
-      Host: 47.244.120.197
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇫🇷 法国-FR-03
-  - 🇰🇷 韩国-KR-01
+  - 🇺🇸 美国-US-264
   - 🇸🇪 瑞典-SE-10
+  - 🇩🇪 德国-DE-31
+  - 🇰🇷 韩国-KR-01
+  - 🇳🇱 荷兰-NL-37
+  - 🇭🇰 香港-HK-03
   - 🇸🇦 沙特阿拉伯-SA-01
-  - 🇩🇪 德国-DE-24
-  - 🇮🇳 印度-IN-03
-  - 🇧🇾 白俄罗斯-BY-01
   - 🇧🇾 白俄罗斯-BY-02
-  - 🇳🇱 荷兰-NL-39
-  - 🇮🇳 印度-IN-06
-  - 🇺🇸 美国-US-316
-  - 🇭🇰 香港-HK-11
-  - 🇮🇳 印度-IN-07
-  - 🇭🇰 香港-HK-14
+  - 🇮🇳 印度-IN-03
+  - 🇭🇰 香港-HK-12
+  - 🇭🇰 香港-HK-13
+  - 🇧🇾 白俄罗斯-BY-03
+  - 🇫🇷 法国-FR-24
+  - 🇯🇵 日本-JP-23
+  - 🇫🇷 法国-FR-26
+  - 🇮🇳 印度-IN-08
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -210,19 +242,21 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇫🇷 法国-FR-03
-  - 🇰🇷 韩国-KR-01
+  - 🇺🇸 美国-US-264
   - 🇸🇪 瑞典-SE-10
+  - 🇩🇪 德国-DE-31
+  - 🇰🇷 韩国-KR-01
+  - 🇳🇱 荷兰-NL-37
+  - 🇭🇰 香港-HK-03
   - 🇸🇦 沙特阿拉伯-SA-01
-  - 🇩🇪 德国-DE-24
-  - 🇮🇳 印度-IN-03
-  - 🇧🇾 白俄罗斯-BY-01
   - 🇧🇾 白俄罗斯-BY-02
-  - 🇳🇱 荷兰-NL-39
-  - 🇮🇳 印度-IN-06
-  - 🇺🇸 美国-US-316
-  - 🇭🇰 香港-HK-11
-  - 🇮🇳 印度-IN-07
-  - 🇭🇰 香港-HK-14
+  - 🇮🇳 印度-IN-03
+  - 🇭🇰 香港-HK-12
+  - 🇭🇰 香港-HK-13
+  - 🇧🇾 白俄罗斯-BY-03
+  - 🇫🇷 法国-FR-24
+  - 🇯🇵 日本-JP-23
+  - 🇫🇷 法国-FR-26
+  - 🇮🇳 印度-IN-08
 rules:
 - MATCH,PROXY
