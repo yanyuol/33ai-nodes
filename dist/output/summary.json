@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-04 03:59:46 UTC",
+  "updated": "2026-12-04 07:58:43 UTC",
   "total": 11791,
   "deduped": 5361,
   "sample": 5361,
-  "ok": 1038,
-  "rate": 19.4,
+  "ok": 1035,
+  "rate": 19.3,
   "proto": {
     "vless": 1383,
     "vmess": 4599,
@@ -115,8 +115,8 @@
     }
   },
   "unvalidated_fallback": false,
-  "sub_nodes": 25,
-  "real_tested": 1038,
-  "real_ok": 25,
-  "real_rate": 2.4
+  "sub_nodes": 18,
+  "real_tested": 1035,
+  "real_ok": 18,
+  "real_rate": 1.7
 }
