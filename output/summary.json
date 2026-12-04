@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-04 11:05:58 UTC",
-  "total": 11784,
-  "deduped": 5363,
-  "sample": 5363,
-  "ok": 1042,
-  "rate": 19.4,
+  "updated": "2026-12-04 14:00:58 UTC",
+  "total": 11803,
+  "deduped": 5424,
+  "sample": 5424,
+  "ok": 1062,
+  "rate": 19.6,
   "proto": {
-    "vless": 1380,
-    "vmess": 4600,
+    "vless": 1404,
+    "vmess": 4585,
     "trojan": 1773,
-    "ss": 4031
+    "ss": 4041
   },
   "sources": {
     "free18/v2ray:v.txt": {
       "ok": true,
-      "lines": 406,
-      "parsed": 312,
+      "lines": 420,
+      "parsed": 327,
       "via": "jsDelivr",
-      "bytes": 149589
+      "bytes": 145653
     },
     "Pawdroid/Free-servers:sub": {
       "ok": true,
       "lines": 10,
       "parsed": 10,
       "via": "jsDelivr",
-      "bytes": 3624
+      "bytes": 3972
     },
     "ermaozi/get_subscribe:subscribe/v2ray.txt": {
       "ok": true,
@@ -50,10 +50,10 @@
     },
     "lanzm/MetaFetch:list.txt": {
       "ok": true,
-      "lines": 104,
-      "parsed": 102,
+      "lines": 114,
+      "parsed": 113,
       "via": "jsDelivr",
-      "bytes": 28962
+      "bytes": 28917
     },
     "anaer/Sub:clash.yaml": {
       "ok": true,
@@ -73,10 +73,10 @@
     },
     "peasoft/NoMoreWalls:list.yml": {
       "ok": true,
-      "lines": 9283,
-      "parsed": 94,
+      "lines": 9233,
+      "parsed": 87,
       "via": "jsDelivr",
-      "bytes": 423082,
+      "bytes": 422517,
       "format": "yaml"
     },
     "zhangkaiitugithub/passcro:speednodes.yaml": {
@@ -116,7 +116,7 @@
   },
   "unvalidated_fallback": false,
   "sub_nodes": 16,
-  "real_tested": 1042,
+  "real_tested": 1062,
   "real_ok": 16,
   "real_rate": 1.5
 }
