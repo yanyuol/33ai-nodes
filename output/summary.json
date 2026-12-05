@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-05 07:57:53 UTC",
+  "updated": "2026-12-05 09:57:35 UTC",
   "total": 11870,
   "deduped": 5414,
   "sample": 5414,
-  "ok": 1077,
+  "ok": 1075,
   "rate": 19.9,
   "proto": {
     "vless": 1386,
@@ -115,8 +115,8 @@
     }
   },
   "unvalidated_fallback": false,
-  "sub_nodes": 19,
-  "real_tested": 1077,
-  "real_ok": 19,
-  "real_rate": 1.8
+  "sub_nodes": 26,
+  "real_tested": 1075,
+  "real_ok": 26,
+  "real_rate": 2.4
 }
