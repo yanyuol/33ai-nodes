@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-05 05:58:13 UTC",
-  "total": 11885,
-  "deduped": 5440,
-  "sample": 5440,
-  "ok": 1079,
-  "rate": 19.8,
+  "updated": "2026-12-05 07:57:53 UTC",
+  "total": 11870,
+  "deduped": 5414,
+  "sample": 5414,
+  "ok": 1077,
+  "rate": 19.9,
   "proto": {
-    "vless": 1399,
-    "vmess": 4627,
-    "trojan": 1778,
-    "ss": 4081
+    "vless": 1386,
+    "vmess": 4625,
+    "trojan": 1785,
+    "ss": 4074
   },
   "sources": {
     "free18/v2ray:v.txt": {
@@ -42,10 +42,10 @@
     },
     "mahdibland/V2RayAggregator:sub/sub_merge_yaml.yml": {
       "ok": true,
-      "lines": 4470,
-      "parsed": 4357,
+      "lines": 4442,
+      "parsed": 4359,
       "via": "jsDelivr",
-      "bytes": 1012765,
+      "bytes": 1008151,
       "format": "yaml"
     },
     "lanzm/MetaFetch:list.txt": {
@@ -57,26 +57,26 @@
     },
     "anaer/Sub:clash.yaml": {
       "ok": true,
-      "lines": 29546,
-      "parsed": 2124,
+      "lines": 29502,
+      "parsed": 2118,
       "via": "jsDelivr",
-      "bytes": 599250,
+      "bytes": 597409,
       "format": "yaml"
     },
     "chengaopan/AutoMergePublicNodes:list.yml": {
-      "ok": true,
-      "lines": 9445,
-      "parsed": 98,
-      "via": "jsDelivr",
-      "bytes": 426862,
-      "format": "yaml"
-    },
-    "peasoft/NoMoreWalls:list.yml": {
       "ok": true,
       "lines": 9464,
       "parsed": 98,
       "via": "jsDelivr",
       "bytes": 427214,
+      "format": "yaml"
+    },
+    "peasoft/NoMoreWalls:list.yml": {
+      "ok": true,
+      "lines": 9352,
+      "parsed": 91,
+      "via": "jsDelivr",
+      "bytes": 425317,
       "format": "yaml"
     },
     "zhangkaiitugithub/passcro:speednodes.yaml": {
@@ -89,17 +89,17 @@
     },
     "ripaojiedian/freenode:sub": {
       "ok": true,
-      "lines": 20,
-      "parsed": 16,
+      "lines": 23,
+      "parsed": 14,
       "via": "jsDelivr",
-      "bytes": 6496
+      "bytes": 6420
     },
     "ripaojiedian/freenode:clash": {
       "ok": true,
-      "lines": 3840,
-      "parsed": 16,
+      "lines": 3867,
+      "parsed": 14,
       "via": "jsDelivr",
-      "bytes": 195793,
+      "bytes": 197056,
       "format": "yaml"
     }
   },
@@ -115,8 +115,8 @@
     }
   },
   "unvalidated_fallback": false,
-  "sub_nodes": 22,
-  "real_tested": 1079,
-  "real_ok": 22,
-  "real_rate": 2.0
+  "sub_nodes": 19,
+  "real_tested": 1077,
+  "real_ok": 19,
+  "real_rate": 1.8
 }
