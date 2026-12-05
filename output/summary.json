@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-05 19:57:43 UTC",
-  "total": 11983,
-  "deduped": 5443,
-  "sample": 5443,
-  "ok": 1085,
-  "rate": 19.9,
+  "updated": "2026-12-05 21:57:09 UTC",
+  "total": 11848,
+  "deduped": 5331,
+  "sample": 5331,
+  "ok": 1018,
+  "rate": 19.1,
   "proto": {
-    "vless": 1362,
-    "vmess": 4617,
-    "trojan": 1921,
-    "ss": 4083
+    "vless": 1229,
+    "vmess": 4618,
+    "trojan": 1919,
+    "ss": 4082
   },
   "sources": {
     "free18/v2ray:v.txt": {
       "ok": true,
-      "lines": 420,
-      "parsed": 327,
+      "lines": 216,
+      "parsed": 183,
       "via": "jsDelivr",
-      "bytes": 145653
+      "bytes": 82521
     },
     "Pawdroid/Free-servers:sub": {
       "ok": true,
@@ -42,10 +42,10 @@
     },
     "mahdibland/V2RayAggregator:sub/sub_merge_yaml.yml": {
       "ok": true,
-      "lines": 4442,
-      "parsed": 4359,
+      "lines": 4487,
+      "parsed": 4368,
       "via": "jsDelivr",
-      "bytes": 1008151,
+      "bytes": 1017106,
       "format": "yaml"
     },
     "lanzm/MetaFetch:list.txt": {
@@ -115,8 +115,8 @@
     }
   },
   "unvalidated_fallback": false,
-  "sub_nodes": 18,
-  "real_tested": 1085,
-  "real_ok": 18,
-  "real_rate": 1.7
+  "sub_nodes": 20,
+  "real_tested": 1018,
+  "real_ok": 20,
+  "real_rate": 2.0
 }
