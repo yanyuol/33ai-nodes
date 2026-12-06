@@ -4,31 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国-US-25
-  type: vless
-  server: 104.18.37.228
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  tls: false
-  servername: 104.18.37.228
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇨🇦 加拿大-CA-60
-  type: vless
-  server: 104.16.148.244
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  tls: false
-  servername: 104.16.148.244
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇺🇸 美国-US-67
+- name: 🇺🇸 美国-US-27
   type: vless
   server: 8.6.112.86
   port: 8080
@@ -40,46 +16,30 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇨🇾 塞浦路斯-CY-38
-  type: vmess
-  server: 154.92.9.150
-  port: 80
-  uuid: dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: 154.92.9.150
-  network: ws
-  ws-opts:
-    path: /blue
-    headers:
-      Host: 154.92.9.150
-- name: 🇺🇸 美国-US-112
-  type: vmess
-  server: 141.193.213.20
-  port: 443
-  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: oplg1.zhujicn2.com
-  network: ws
-  ws-opts:
-    path: /5QNROSRV
-    headers:
-      Host: oplg1.zhujicn2.com
-- name: 🇲🇽 墨西哥-MX-01
+- name: 🇺🇸 美国-US-33
   type: vless
-  server: 38.213.228.141
-  port: 443
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  tls: true
-  servername: eeeccc.ttttlefjljl.xyz
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  servername: 104.18.37.228
   network: ws
   ws-opts:
-    path: /images
+    path: /
     headers:
-      Host: eeeccc.ttttlefjljl.xyz
+      Host: free.nadun.store
+- name: 🇫🇷 法国-FR-03
+  type: vless
+  server: 138.124.70.41
+  port: 14430
+  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
+  tls: false
+  servername: 138.124.70.41
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 138.124.70.41
 - name: 🇸🇪 瑞典-SE-03
   type: vless
   server: 5.178.109.174
@@ -93,17 +53,19 @@ proxies:
     headers:
       Host: 5.178.109.174
 - name: 🇰🇷 韩国-KR-01
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  type: vmess
+  server: 161.118.136.62
+  port: 23620
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  alterId: 0
+  cipher: auto
   tls: false
-  servername: 152.69.226.63
+  servername: 161.118.136.62
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: 152.69.226.63
+      Host: 161.118.136.62
 - name: 🇮🇳 印度-IN-01
   type: vless
   server: 13.140.56.100
@@ -116,6 +78,18 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
+- name: 🇰🇷 韩国-KR-03
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  tls: false
+  servername: 152.69.226.63
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
 - name: 🇧🇾 白俄罗斯-BY-01
   type: vless
   server: 178.172.227.228
@@ -128,18 +102,6 @@ proxies:
     path: /vless
     headers:
       Host: 178.172.227.228
-- name: 🇮🇳 印度-IN-05
-  type: vless
-  server: xray-ikmqcro3-rapid-river-6.cloady.io
-  port: 443
-  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
-  tls: true
-  servername: xray-ikmqcro3-rapid-river-6.cloady.io
-  network: ws
-  ws-opts:
-    path: /c54a815e676d9acc
-    headers:
-      Host: xray-ikmqcro3-rapid-river-6.cloady.io
 - name: 🇧🇾 白俄罗斯-BY-02
   type: vless
   server: 95.128.71.79
@@ -152,7 +114,21 @@ proxies:
     path: /vless
     headers:
       Host: 95.128.71.79
-- name: 🇮🇳 印度-IN-06
+- name: 🇭🇰 香港-HK-01
+  type: vmess
+  server: 156.245.232.239
+  port: 35043
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: 156.245.232.239
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 156.245.232.239
+- name: 🇮🇳 印度-IN-02
   type: vmess
   server: 152.67.8.205
   port: 80
@@ -166,51 +142,60 @@ proxies:
     path: /
     headers:
       Host: 152.67.8.205
-- name: 🇫🇷 法国-FR-20
+- name: 🇹🇭 泰国-TH-02
   type: vless
-  server: 138.124.70.41
-  port: 14430
-  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
-  tls: false
-  servername: 138.124.70.41
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 138.124.70.41
-- name: 🇰🇷 韩国-KR-18
-  type: vmess
-  server: 132.145.80.230
+  server: aisplay.ais.co.th
   port: 80
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  alterId: 0
-  cipher: auto
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
   tls: false
-  servername: kr02.a0a.xyz
+  servername: d18hybc8il36ui.cloudfront.net
   network: ws
   ws-opts:
-    path: /cctv13.m3u8
+    path: /zaya
     headers:
-      Host: kr02.a0a.xyz
+      Host: d18hybc8il36ui.cloudfront.net
+- name: 🇮🇳 印度-IN-05
+  type: vless
+  server: xray-dmr3b3hy-calm-maple-7.cloady.io
+  port: 443
+  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
+  tls: true
+  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
+  network: ws
+  ws-opts:
+    path: /0175469f14317d82
+    headers:
+      Host: xray-dmr3b3hy-calm-maple-7.cloady.io
+- name: 🇮🇳 印度-IN-06
+  type: vless
+  server: xray-ikmqcro3-rapid-river-6.cloady.io
+  port: 443
+  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
+  tls: true
+  servername: xray-ikmqcro3-rapid-river-6.cloady.io
+  network: ws
+  ws-opts:
+    path: /c54a815e676d9acc
+    headers:
+      Host: xray-ikmqcro3-rapid-river-6.cloady.io
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇺🇸 美国-US-25
-  - 🇨🇦 加拿大-CA-60
-  - 🇺🇸 美国-US-67
-  - 🇨🇾 塞浦路斯-CY-38
-  - 🇺🇸 美国-US-112
-  - 🇲🇽 墨西哥-MX-01
+  - 🇺🇸 美国-US-27
+  - 🇺🇸 美国-US-33
+  - 🇫🇷 法国-FR-03
   - 🇸🇪 瑞典-SE-03
   - 🇰🇷 韩国-KR-01
   - 🇮🇳 印度-IN-01
+  - 🇰🇷 韩国-KR-03
   - 🇧🇾 白俄罗斯-BY-01
-  - 🇮🇳 印度-IN-05
   - 🇧🇾 白俄罗斯-BY-02
+  - 🇭🇰 香港-HK-01
+  - 🇮🇳 印度-IN-02
+  - 🇹🇭 泰国-TH-02
+  - 🇮🇳 印度-IN-05
   - 🇮🇳 印度-IN-06
-  - 🇫🇷 法国-FR-20
-  - 🇰🇷 韩国-KR-18
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -225,20 +210,19 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇺🇸 美国-US-25
-  - 🇨🇦 加拿大-CA-60
-  - 🇺🇸 美国-US-67
-  - 🇨🇾 塞浦路斯-CY-38
-  - 🇺🇸 美国-US-112
-  - 🇲🇽 墨西哥-MX-01
+  - 🇺🇸 美国-US-27
+  - 🇺🇸 美国-US-33
+  - 🇫🇷 法国-FR-03
   - 🇸🇪 瑞典-SE-03
   - 🇰🇷 韩国-KR-01
   - 🇮🇳 印度-IN-01
+  - 🇰🇷 韩国-KR-03
   - 🇧🇾 白俄罗斯-BY-01
-  - 🇮🇳 印度-IN-05
   - 🇧🇾 白俄罗斯-BY-02
+  - 🇭🇰 香港-HK-01
+  - 🇮🇳 印度-IN-02
+  - 🇹🇭 泰国-TH-02
+  - 🇮🇳 印度-IN-05
   - 🇮🇳 印度-IN-06
-  - 🇫🇷 法国-FR-20
-  - 🇰🇷 韩国-KR-18
 rules:
 - MATCH,PROXY
