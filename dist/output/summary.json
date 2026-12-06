@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-05 21:57:09 UTC",
-  "total": 11848,
-  "deduped": 5331,
-  "sample": 5331,
-  "ok": 1018,
-  "rate": 19.1,
+  "updated": "2026-12-05 23:58:51 UTC",
+  "total": 11857,
+  "deduped": 5335,
+  "sample": 5335,
+  "ok": 1025,
+  "rate": 19.2,
   "proto": {
     "vless": 1229,
-    "vmess": 4618,
-    "trojan": 1919,
-    "ss": 4082
+    "vmess": 4620,
+    "trojan": 1922,
+    "ss": 4086
   },
   "sources": {
     "free18/v2ray:v.txt": {
@@ -73,10 +73,10 @@
     },
     "peasoft/NoMoreWalls:list.yml": {
       "ok": true,
-      "lines": 9965,
-      "parsed": 145,
+      "lines": 10085,
+      "parsed": 154,
       "via": "jsDelivr",
-      "bytes": 441043,
+      "bytes": 443648,
       "format": "yaml"
     },
     "zhangkaiitugithub/passcro:speednodes.yaml": {
@@ -115,8 +115,8 @@
     }
   },
   "unvalidated_fallback": false,
-  "sub_nodes": 20,
-  "real_tested": 1018,
-  "real_ok": 20,
-  "real_rate": 2.0
+  "sub_nodes": 30,
+  "real_tested": 1025,
+  "real_ok": 30,
+  "real_rate": 2.9
 }
