@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-06 05:58:42 UTC",
-  "total": 11864,
-  "deduped": 5350,
-  "sample": 5350,
+  "updated": "2026-12-06 11:58:25 UTC",
+  "total": 11837,
+  "deduped": 5358,
+  "sample": 5358,
   "ok": 1049,
   "rate": 19.6,
   "proto": {
     "vless": 1247,
-    "vmess": 4632,
-    "trojan": 1937,
-    "ss": 4048
+    "vmess": 4567,
+    "trojan": 1977,
+    "ss": 4046
   },
   "sources": {
     "free18/v2ray:v.txt": {
@@ -42,10 +42,10 @@
     },
     "mahdibland/V2RayAggregator:sub/sub_merge_yaml.yml": {
       "ok": true,
-      "lines": 4487,
-      "parsed": 4368,
+      "lines": 4417,
+      "parsed": 4336,
       "via": "jsDelivr",
-      "bytes": 1017106,
+      "bytes": 999621,
       "format": "yaml"
     },
     "lanzm/MetaFetch:list.txt": {
@@ -65,10 +65,10 @@
     },
     "chengaopan/AutoMergePublicNodes:list.yml": {
       "ok": true,
-      "lines": 9965,
-      "parsed": 145,
+      "lines": 10085,
+      "parsed": 154,
       "via": "jsDelivr",
-      "bytes": 441043,
+      "bytes": 443648,
       "format": "yaml"
     },
     "peasoft/NoMoreWalls:list.yml": {
@@ -89,17 +89,17 @@
     },
     "ripaojiedian/freenode:sub": {
       "ok": true,
-      "lines": 23,
-      "parsed": 14,
+      "lines": 22,
+      "parsed": 12,
       "via": "jsDelivr",
-      "bytes": 6420
+      "bytes": 6240
     },
     "ripaojiedian/freenode:clash": {
       "ok": true,
-      "lines": 3867,
-      "parsed": 14,
+      "lines": 3858,
+      "parsed": 12,
       "via": "jsDelivr",
-      "bytes": 197056,
+      "bytes": 196685,
       "format": "yaml"
     }
   },
@@ -115,8 +115,8 @@
     }
   },
   "unvalidated_fallback": false,
-  "sub_nodes": 27,
+  "sub_nodes": 16,
   "real_tested": 1049,
-  "real_ok": 27,
-  "real_rate": 2.6
+  "real_ok": 16,
+  "real_rate": 1.5
 }
