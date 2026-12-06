@@ -4,7 +4,19 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇦 加拿大-CA-20
+- name: 🇺🇸 美国-US-25
+  type: vless
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  servername: 104.18.37.228
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇨🇦 加拿大-CA-60
   type: vless
   server: 104.16.148.244
   port: 8080
@@ -16,7 +28,7 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇺🇸 美国-US-85
+- name: 🇺🇸 美国-US-67
   type: vless
   server: 8.6.112.86
   port: 8080
@@ -28,74 +40,58 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇺🇸 美国-US-177
+- name: 🇨🇾 塞浦路斯-CY-38
   type: vmess
-  server: 204.28.128.85
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: avgobeat.org
-  network: ws
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: avgobeat.org
-- name: 🇺🇸 美国-US-183
-  type: vmess
-  server: 172.232.173.175
-  port: 8881
-  uuid: afb659e0-ffab-471e-b682-696f8c5b3c47
+  server: 154.92.9.150
+  port: 80
+  uuid: dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3
   alterId: 0
   cipher: auto
   tls: false
-  servername: v53.emfast.top
+  servername: 154.92.9.150
   network: ws
   ws-opts:
-    path: /
+    path: /blue
     headers:
-      Host: v53.emfast.top
-- name: 🇨🇦 加拿大-CA-174
+      Host: 154.92.9.150
+- name: 🇺🇸 美国-US-112
   type: vmess
-  server: discord.com
+  server: 141.193.213.20
   port: 443
-  uuid: 824c58b1-65ba-4680-a609-663a000dbb92
+  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
   alterId: 0
   cipher: auto
   tls: true
-  servername: discord.com
+  servername: oplg1.zhujicn2.com
   network: ws
   ws-opts:
-    path: /wss13889
+    path: /5QNROSRV
     headers:
-      Host: discord.com
-- name: 🇺🇸 美国-US-205
+      Host: oplg1.zhujicn2.com
+- name: 🇲🇽 墨西哥-MX-01
   type: vless
-  server: 172.235.51.71
+  server: 38.213.228.141
   port: 443
-  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
-  tls: false
-  servername: itunes.apple.com
+  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  tls: true
+  servername: eeeccc.ttttlefjljl.xyz
   network: ws
   ws-opts:
-    path: /ws
+    path: /images
     headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 美国-US-248
-  type: vmess
-  server: v53.emfast.top
-  port: 8881
-  uuid: afb659e0-ffab-471e-b682-696f8c5b3c47
-  alterId: 0
-  cipher: auto
+      Host: eeeccc.ttttlefjljl.xyz
+- name: 🇸🇪 瑞典-SE-03
+  type: vless
+  server: 5.178.109.174
+  port: 14430
+  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
   tls: false
-  servername: v53.emfast.top
+  servername: 5.178.109.174
   network: ws
   ws-opts:
-    path: /
+    path: /vless
     headers:
-      Host: pull.free.video.10010.com
+      Host: 5.178.109.174
 - name: 🇰🇷 韩国-KR-01
   type: vless
   server: 152.69.226.63
@@ -108,56 +104,6 @@ proxies:
     path: /
     headers:
       Host: 152.69.226.63
-- name: 🇫🇷 法国-FR-04
-  type: vless
-  server: 138.124.70.41
-  port: 14430
-  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
-  tls: false
-  servername: 138.124.70.41
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 138.124.70.41
-- name: 🇭🇰 香港-HK-03
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: 156.245.232.239
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 156.245.232.239
-- name: 🇸🇪 瑞典-SE-04
-  type: vless
-  server: 5.178.109.174
-  port: 14430
-  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
-  tls: false
-  servername: 5.178.109.174
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 5.178.109.174
-- name: 🇧🇾 白俄罗斯-BY-01
-  type: vless
-  server: 95.128.71.79
-  port: 14430
-  uuid: 8cef7621-c6f0-486e-b51d-59c30c5b0b25
-  tls: false
-  servername: 95.128.71.79
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.128.71.79
 - name: 🇮🇳 印度-IN-01
   type: vless
   server: 13.140.56.100
@@ -170,19 +116,43 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
-- name: 🇺🇸 美国-US-301
+- name: 🇧🇾 白俄罗斯-BY-01
   type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 75af387f-99c5-47a8-9f1b-1eb9703a5707
+  server: 178.172.227.228
+  port: 14430
+  uuid: b6e5dc56-836f-48c1-9163-b0b0b43b647d
   tls: false
-  servername: aisplay.ais.co.th
+  servername: 178.172.227.228
   network: ws
   ws-opts:
-    path: /pro
+    path: /vless
     headers:
-      Host: d3ovxdam53bl8f.cloudfront.net
-- name: 🇮🇳 印度-IN-02
+      Host: 178.172.227.228
+- name: 🇮🇳 印度-IN-05
+  type: vless
+  server: xray-ikmqcro3-rapid-river-6.cloady.io
+  port: 443
+  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
+  tls: true
+  servername: xray-ikmqcro3-rapid-river-6.cloady.io
+  network: ws
+  ws-opts:
+    path: /c54a815e676d9acc
+    headers:
+      Host: xray-ikmqcro3-rapid-river-6.cloady.io
+- name: 🇧🇾 白俄罗斯-BY-02
+  type: vless
+  server: 95.128.71.79
+  port: 14430
+  uuid: 8cef7621-c6f0-486e-b51d-59c30c5b0b25
+  tls: false
+  servername: 95.128.71.79
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.128.71.79
+- name: 🇮🇳 印度-IN-06
   type: vmess
   server: 152.67.8.205
   port: 80
@@ -196,79 +166,51 @@ proxies:
     path: /
     headers:
       Host: 152.67.8.205
-- name: 🇧🇾 白俄罗斯-BY-02
+- name: 🇫🇷 法国-FR-20
   type: vless
-  server: 178.172.227.228
+  server: 138.124.70.41
   port: 14430
-  uuid: b6e5dc56-836f-48c1-9163-b0b0b43b647d
+  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
   tls: false
-  servername: 178.172.227.228
+  servername: 138.124.70.41
   network: ws
   ws-opts:
     path: /vless
     headers:
-      Host: 178.172.227.228
-- name: 🇯🇵 日本-JP-24
+      Host: 138.124.70.41
+- name: 🇰🇷 韩国-KR-18
   type: vmess
-  server: 172.111.146.64
+  server: 132.145.80.230
   port: 80
-  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
   alterId: 0
   cipher: auto
   tls: false
-  servername: 172.111.146.64
+  servername: kr02.a0a.xyz
   network: ws
   ws-opts:
-    path: /vmess/
+    path: /cctv13.m3u8
     headers:
-      Host: 172.111.146.64
-- name: 🇮🇳 印度-IN-05
-  type: vless
-  server: xray-ikmqcro3-rapid-river-6.cloady.io
-  port: 443
-  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
-  tls: true
-  servername: xray-ikmqcro3-rapid-river-6.cloady.io
-  network: ws
-  ws-opts:
-    path: /c54a815e676d9acc
-    headers:
-      Host: xray-ikmqcro3-rapid-river-6.cloady.io
-- name: 🇮🇳 印度-IN-06
-  type: vless
-  server: xray-dmr3b3hy-calm-maple-7.cloady.io
-  port: 443
-  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
-  tls: true
-  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
-  network: ws
-  ws-opts:
-    path: /0175469f14317d82
-    headers:
-      Host: xray-dmr3b3hy-calm-maple-7.cloady.io
+      Host: kr02.a0a.xyz
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇨🇦 加拿大-CA-20
-  - 🇺🇸 美国-US-85
-  - 🇺🇸 美国-US-177
-  - 🇺🇸 美国-US-183
-  - 🇨🇦 加拿大-CA-174
-  - 🇺🇸 美国-US-205
-  - 🇺🇸 美国-US-248
+  - 🇺🇸 美国-US-25
+  - 🇨🇦 加拿大-CA-60
+  - 🇺🇸 美国-US-67
+  - 🇨🇾 塞浦路斯-CY-38
+  - 🇺🇸 美国-US-112
+  - 🇲🇽 墨西哥-MX-01
+  - 🇸🇪 瑞典-SE-03
   - 🇰🇷 韩国-KR-01
-  - 🇫🇷 法国-FR-04
-  - 🇭🇰 香港-HK-03
-  - 🇸🇪 瑞典-SE-04
-  - 🇧🇾 白俄罗斯-BY-01
   - 🇮🇳 印度-IN-01
-  - 🇺🇸 美国-US-301
-  - 🇮🇳 印度-IN-02
-  - 🇧🇾 白俄罗斯-BY-02
-  - 🇯🇵 日本-JP-24
+  - 🇧🇾 白俄罗斯-BY-01
   - 🇮🇳 印度-IN-05
+  - 🇧🇾 白俄罗斯-BY-02
   - 🇮🇳 印度-IN-06
+  - 🇫🇷 法国-FR-20
+  - 🇰🇷 韩国-KR-18
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -283,24 +225,20 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇨🇦 加拿大-CA-20
-  - 🇺🇸 美国-US-85
-  - 🇺🇸 美国-US-177
-  - 🇺🇸 美国-US-183
-  - 🇨🇦 加拿大-CA-174
-  - 🇺🇸 美国-US-205
-  - 🇺🇸 美国-US-248
+  - 🇺🇸 美国-US-25
+  - 🇨🇦 加拿大-CA-60
+  - 🇺🇸 美国-US-67
+  - 🇨🇾 塞浦路斯-CY-38
+  - 🇺🇸 美国-US-112
+  - 🇲🇽 墨西哥-MX-01
+  - 🇸🇪 瑞典-SE-03
   - 🇰🇷 韩国-KR-01
-  - 🇫🇷 法国-FR-04
-  - 🇭🇰 香港-HK-03
-  - 🇸🇪 瑞典-SE-04
-  - 🇧🇾 白俄罗斯-BY-01
   - 🇮🇳 印度-IN-01
-  - 🇺🇸 美国-US-301
-  - 🇮🇳 印度-IN-02
-  - 🇧🇾 白俄罗斯-BY-02
-  - 🇯🇵 日本-JP-24
+  - 🇧🇾 白俄罗斯-BY-01
   - 🇮🇳 印度-IN-05
+  - 🇧🇾 白俄罗斯-BY-02
   - 🇮🇳 印度-IN-06
+  - 🇫🇷 法国-FR-20
+  - 🇰🇷 韩国-KR-18
 rules:
 - MATCH,PROXY
