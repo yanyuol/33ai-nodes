@@ -4,7 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国-US-23
+- name: 🇺🇸 美国-US-29
   type: vless
   server: 8.6.112.86
   port: 8080
@@ -16,81 +16,45 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇺🇸 美国-US-24
+- name: 🇺🇸 美国-US-88
   type: vless
-  server: 104.18.37.228
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  tls: false
-  servername: 104.18.37.228
+  server: 199.232.245.90
+  port: 443
+  uuid: d27a232b-de94-4204-9bae-b0c243c6b93c
+  tls: true
+  servername: default.ssl.fastly.net
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: free.nadun.store
-- name: 🇨🇦 加拿大-CA-139
-  type: vless
-  server: 104.16.148.244
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  tls: false
-  servername: 104.16.148.244
+      Host: newip.global.ssl.fastly.neT.
+- name: 🇨🇦 加拿大-CA-162
+  type: vmess
+  server: 188.114.96.2
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  alterId: 1
+  cipher: auto
+  tls: true
+  servername: ophelia.mom
   network: ws
   ws-opts:
-    path: /
+    path: linkvws
     headers:
-      Host: free.nadun.store
-- name: 🇺🇸 美国-US-249
+      Host: ophelia.mom
+- name: 🇸🇪 瑞典-SE-03
   type: vless
-  server: 152.228.162.19
-  port: 80
-  uuid: 5ce84688-f535-46ad-a512-37b17becf6ea
-  tls: false
-  servername: 152.228.162.19
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: akamaized.net
-- name: 🇫🇷 法国-FR-08
-  type: vless
-  server: sc-thenetherlands1.09vpn.com
-  port: 80
-  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
-  tls: false
-  servername: sc-thenetherlands1.09vpn.com
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: sc-thenetherlands1.09vpn.com
-- name: 🇧🇾 白俄罗斯-BY-01
-  type: vless
-  server: 178.172.227.228
+  server: 5.178.109.174
   port: 14430
-  uuid: b6e5dc56-836f-48c1-9163-b0b0b43b647d
+  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
   tls: false
-  servername: 178.172.227.228
+  servername: 5.178.109.174
   network: ws
   ws-opts:
     path: /vless
     headers:
-      Host: 178.172.227.228
-- name: 🇰🇷 韩国-KR-01
-  type: vmess
-  server: 161.118.136.62
-  port: 23620
-  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: 161.118.136.62
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 161.118.136.62
-- name: 🇰🇷 韩国-KR-03
+      Host: 5.178.109.174
+- name: 🇰🇷 韩国-KR-02
   type: vless
   server: 152.69.226.63
   port: 25555
@@ -102,18 +66,6 @@ proxies:
     path: /
     headers:
       Host: 152.69.226.63
-- name: 🇸🇬 新加坡-SG-02
-  type: vless
-  server: www.gov.se
-  port: 8080
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-  tls: false
-  servername: www.gov.se
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
 - name: 🇭🇰 香港-HK-04
   type: vmess
   server: 156.245.232.239
@@ -128,18 +80,6 @@ proxies:
     path: /
     headers:
       Host: 156.245.232.239
-- name: 🇧🇾 白俄罗斯-BY-02
-  type: vless
-  server: 95.128.71.79
-  port: 14430
-  uuid: 8cef7621-c6f0-486e-b51d-59c30c5b0b25
-  tls: false
-  servername: 95.128.71.79
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.128.71.79
 - name: 🇮🇳 印度-IN-03
   type: vless
   server: xray-ikmqcro3-rapid-river-6.cloady.io
@@ -176,65 +116,19 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
-- name: 🇫🇷 法国-FR-21
-  type: vless
-  server: 138.124.70.41
-  port: 14430
-  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
-  tls: false
-  servername: 138.124.70.41
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 138.124.70.41
-- name: 🇮🇳 印度-IN-06
-  type: vmess
-  server: 152.67.8.205
-  port: 80
-  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: 152.67.8.205
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.67.8.205
-- name: 🇸🇪 瑞典-SE-06
-  type: vless
-  server: 5.178.109.174
-  port: 14430
-  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
-  tls: false
-  servername: 5.178.109.174
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 5.178.109.174
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇺🇸 美国-US-23
-  - 🇺🇸 美国-US-24
-  - 🇨🇦 加拿大-CA-139
-  - 🇺🇸 美国-US-249
-  - 🇫🇷 法国-FR-08
-  - 🇧🇾 白俄罗斯-BY-01
-  - 🇰🇷 韩国-KR-01
-  - 🇰🇷 韩国-KR-03
-  - 🇸🇬 新加坡-SG-02
+  - 🇺🇸 美国-US-29
+  - 🇺🇸 美国-US-88
+  - 🇨🇦 加拿大-CA-162
+  - 🇸🇪 瑞典-SE-03
+  - 🇰🇷 韩国-KR-02
   - 🇭🇰 香港-HK-04
-  - 🇧🇾 白俄罗斯-BY-02
   - 🇮🇳 印度-IN-03
   - 🇮🇳 印度-IN-04
   - 🇮🇳 印度-IN-05
-  - 🇫🇷 法国-FR-21
-  - 🇮🇳 印度-IN-06
-  - 🇸🇪 瑞典-SE-06
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -249,22 +143,14 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇺🇸 美国-US-23
-  - 🇺🇸 美国-US-24
-  - 🇨🇦 加拿大-CA-139
-  - 🇺🇸 美国-US-249
-  - 🇫🇷 法国-FR-08
-  - 🇧🇾 白俄罗斯-BY-01
-  - 🇰🇷 韩国-KR-01
-  - 🇰🇷 韩国-KR-03
-  - 🇸🇬 新加坡-SG-02
+  - 🇺🇸 美国-US-29
+  - 🇺🇸 美国-US-88
+  - 🇨🇦 加拿大-CA-162
+  - 🇸🇪 瑞典-SE-03
+  - 🇰🇷 韩国-KR-02
   - 🇭🇰 香港-HK-04
-  - 🇧🇾 白俄罗斯-BY-02
   - 🇮🇳 印度-IN-03
   - 🇮🇳 印度-IN-04
   - 🇮🇳 印度-IN-05
-  - 🇫🇷 法国-FR-21
-  - 🇮🇳 印度-IN-06
-  - 🇸🇪 瑞典-SE-06
 rules:
 - MATCH,PROXY
