@@ -4,56 +4,62 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国-US-29
-  type: vless
-  server: 8.6.112.86
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  tls: false
-  servername: 8.6.112.86
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇺🇸 美国-US-88
-  type: vless
-  server: 199.232.245.90
-  port: 443
-  uuid: d27a232b-de94-4204-9bae-b0c243c6b93c
-  tls: true
-  servername: default.ssl.fastly.net
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: newip.global.ssl.fastly.neT.
-- name: 🇨🇦 加拿大-CA-162
+- name: 🇺🇸 美国-US-111
   type: vmess
-  server: 188.114.96.2
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  alterId: 1
+  server: 141.193.213.21
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
   cipher: auto
   tls: true
-  servername: ophelia.mom
+  servername: matrix.phonicsindia.mobi
   network: ws
   ws-opts:
-    path: linkvws
+    path: /
     headers:
-      Host: ophelia.mom
-- name: 🇸🇪 瑞典-SE-03
-  type: vless
-  server: 5.178.109.174
-  port: 14430
-  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-124
+  type: vmess
+  server: 141.193.213.20
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-231
+  type: vmess
+  server: 204.28.128.85
+  port: 443
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: avgobeat.org
+  network: ws
+  ws-opts:
+    path: /linkvws
+    headers:
+      Host: avgobeat.org
+- name: 🇺🇸 美国-US-248
+  type: vmess
+  server: v53.emfast.top
+  port: 8881
+  uuid: afb659e0-ffab-471e-b682-696f8c5b3c47
+  alterId: 0
+  cipher: auto
   tls: false
-  servername: 5.178.109.174
+  servername: pull.free.video.10010.com
   network: ws
   ws-opts:
-    path: /vless
+    path: /
     headers:
-      Host: 5.178.109.174
+      Host: pull.free.video.10010.com
 - name: 🇰🇷 韩国-KR-02
   type: vless
   server: 152.69.226.63
@@ -66,7 +72,19 @@ proxies:
     path: /
     headers:
       Host: 152.69.226.63
-- name: 🇭🇰 香港-HK-04
+- name: 🇹🇭 泰国-TH-01
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+  tls: false
+  servername: d18hybc8il36ui.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /zaya
+    headers:
+      Host: d18hybc8il36ui.cloudfront.net
+- name: 🇭🇰 香港-HK-01
   type: vmess
   server: 156.245.232.239
   port: 35043
@@ -80,31 +98,21 @@ proxies:
     path: /
     headers:
       Host: 156.245.232.239
-- name: 🇮🇳 印度-IN-03
-  type: vless
-  server: xray-ikmqcro3-rapid-river-6.cloady.io
+- name: 🇺🇸 美国-US-316
+  type: vmess
+  server: avgobeat.org
   port: 443
-  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: xray-ikmqcro3-rapid-river-6.cloady.io
+  servername: avgobeat.org
   network: ws
   ws-opts:
-    path: /c54a815e676d9acc
+    path: /linkvws
     headers:
-      Host: xray-ikmqcro3-rapid-river-6.cloady.io
-- name: 🇮🇳 印度-IN-04
-  type: vless
-  server: xray-dmr3b3hy-calm-maple-7.cloady.io
-  port: 443
-  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
-  tls: true
-  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
-  network: ws
-  ws-opts:
-    path: /0175469f14317d82
-    headers:
-      Host: xray-dmr3b3hy-calm-maple-7.cloady.io
-- name: 🇮🇳 印度-IN-05
+      Host: avgobeat.org
+- name: 🇮🇳 印度-IN-01
   type: vless
   server: 13.140.56.100
   port: 14430
@@ -116,17 +124,43 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
+- name: 🇮🇳 印度-IN-04
+  type: vless
+  server: xray-ikmqcro3-rapid-river-6.cloady.io
+  port: 443
+  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
+  tls: true
+  servername: xray-ikmqcro3-rapid-river-6.cloady.io
+  network: ws
+  ws-opts:
+    path: /c54a815e676d9acc
+    headers:
+      Host: xray-ikmqcro3-rapid-river-6.cloady.io
+- name: 🇮🇳 印度-IN-05
+  type: vless
+  server: xray-dmr3b3hy-calm-maple-7.cloady.io
+  port: 443
+  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
+  tls: true
+  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
+  network: ws
+  ws-opts:
+    path: /0175469f14317d82
+    headers:
+      Host: xray-dmr3b3hy-calm-maple-7.cloady.io
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇺🇸 美国-US-29
-  - 🇺🇸 美国-US-88
-  - 🇨🇦 加拿大-CA-162
-  - 🇸🇪 瑞典-SE-03
+  - 🇺🇸 美国-US-111
+  - 🇺🇸 美国-US-124
+  - 🇺🇸 美国-US-231
+  - 🇺🇸 美国-US-248
   - 🇰🇷 韩国-KR-02
-  - 🇭🇰 香港-HK-04
-  - 🇮🇳 印度-IN-03
+  - 🇹🇭 泰国-TH-01
+  - 🇭🇰 香港-HK-01
+  - 🇺🇸 美国-US-316
+  - 🇮🇳 印度-IN-01
   - 🇮🇳 印度-IN-04
   - 🇮🇳 印度-IN-05
   url: http://www.gstatic.com/generate_204
@@ -143,13 +177,15 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇺🇸 美国-US-29
-  - 🇺🇸 美国-US-88
-  - 🇨🇦 加拿大-CA-162
-  - 🇸🇪 瑞典-SE-03
+  - 🇺🇸 美国-US-111
+  - 🇺🇸 美国-US-124
+  - 🇺🇸 美国-US-231
+  - 🇺🇸 美国-US-248
   - 🇰🇷 韩国-KR-02
-  - 🇭🇰 香港-HK-04
-  - 🇮🇳 印度-IN-03
+  - 🇹🇭 泰国-TH-01
+  - 🇭🇰 香港-HK-01
+  - 🇺🇸 美国-US-316
+  - 🇮🇳 印度-IN-01
   - 🇮🇳 印度-IN-04
   - 🇮🇳 印度-IN-05
 rules:
