@@ -4,145 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国-US-12
-  type: vless
-  server: 8.6.112.86
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  tls: false
-  servername: 8.6.112.86
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇸🇬 新加坡-SG-01
-  type: vless
-  server: 104.26.13.31
-  port: 8080
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-  tls: false
-  servername: ip.sb
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-- name: 🇺🇸 美国-US-134
-  type: vless
-  server: 104.20.6.134
-  port: 2096
-  uuid: ad356e93-cc14-417d-9f4e-32376d03f5b7
-  tls: true
-  servername: newgen14.hozheen.ir
-  network: ws
-  ws-opts:
-    path: /ws?ed=2560
-    headers:
-      Host: newgen14.hozheen.ir
-- name: 🇺🇸 美国-US-138
-  type: vless
-  server: 8.6.112.0
-  port: 443
-  uuid: 2e52995e-daf9-55cf-8040-117616f60ef5
-  tls: true
-  servername: pl1.v2less.site
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: pl1.v2less.site
-- name: 🇧🇷 巴西-BR-09
-  type: vless
-  server: 188.114.97.6
-  port: 2087
-  uuid: 50414e45-4c5f-5a45-5553-6f51879c0594
-  tls: true
-  servername: levikoconfig.levikogjgfdd.ir
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: levikoconfig.levikogjgfdd.ir
-- name: 🇧🇷 巴西-BR-13
-  type: vless
-  server: 188.114.97.3
-  port: 2096
-  uuid: 50414e45-4c5f-5a45-5553-6f51879c0594
-  tls: true
-  servername: levikoconfig.levikogjgfdd.ir
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: levikoconfig.levikogjgfdd.ir
-- name: 🇺🇸 美国-US-157
-  type: vless
-  server: 104.20.0.89
-  port: 2053
-  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
-  tls: true
-  servername: farsnewsir.pages.dev
-  network: ws
-  ws-opts:
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: farsnewsir.pages.dev
-- name: 🇺🇸 美国-US-163
-  type: vmess
-  server: 141.193.213.20
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇳🇱 荷兰-NL-01
-  type: vless
-  server: 188.114.96.9
-  port: 443
-  uuid: 2e305ebe-f6e6-4689-b32f-cd04ab5ff541
-  tls: true
-  servername: IdB8ONMVbntuYT5t7t6cEJfw8vLrb.paGEs.DeV
-  network: ws
-  ws-opts:
-    path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrjfp=chrome
-    headers:
-      Host: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
-- name: 🇺🇸 美国-US-167
-  type: vmess
-  server: 141.193.213.21
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-176
-  type: vmess
-  server: 129.146.77.248
-  port: 39495
-  uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: 129.146.77.248
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: 129.146.77.248
-- name: 🇺🇸 美国-US-236
+- name: 🇺🇸 美国-US-01
   type: vmess
   server: 172.232.173.175
   port: 8881
@@ -156,31 +18,143 @@ proxies:
     path: /
     headers:
       Host: 172.232.173.175
-- name: 🇺🇸 美国-US-303
+- name: 🇸🇬 新加坡-SG-01
   type: vless
-  server: 104.168.145.98
-  port: 443
-  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
-  tls: true
-  servername: vip.freevpn.cloudns.biz
+  server: 104.26.13.31
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  tls: false
+  servername: ip.sb
   network: ws
   ws-opts:
-    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+    path: /
     headers:
-      Host: vip.freevpn.cloudns.biz
-- name: 🇺🇸 美国-US-306
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+- name: 🇺🇸 美国-US-53
   type: vless
-  server: 103.7.137.51
-  port: 443
-  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
-  tls: true
-  servername: vip.freevpn.cloudns.biz
+  server: 8.6.112.86
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  servername: 8.6.112.86
   network: ws
   ws-opts:
-    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+    path: /
     headers:
-      Host: vip.freevpn.cloudns.biz
-- name: 🇺🇸 美国-US-312
+      Host: free.nadun.store
+- name: 🇺🇸 美国-US-59
+  type: vless
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  servername: 104.18.37.228
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇺🇸 美国-US-95
+  type: vless
+  server: 104.16.171.121
+  port: 80
+  uuid: a3875c94-e968-404c-b62d-5a292d20e6d8
+  tls: true
+  servername: polished-limit-deb9-ppal03.latopi8673.workers.dev
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: polished-limit-deb9-ppal03.latopi8673.workers.dev
+- name: 🇧🇷 巴西-BR-04
+  type: vless
+  server: 188.114.97.3
+  port: 2096
+  uuid: 50414e45-4c5f-5a45-5553-6f51879c0594
+  tls: true
+  servername: levikoconfig.levikogjgfdd.ir
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: levikoconfig.levikogjgfdd.ir
+- name: 🇳🇱 荷兰-NL-01
+  type: vless
+  server: 188.114.96.9
+  port: 443
+  uuid: 2e305ebe-f6e6-4689-b32f-cd04ab5ff541
+  tls: true
+  servername: IdB8ONMVbntuYT5t7t6cEJfw8vLrb.paGEs.DeV
+  network: ws
+  ws-opts:
+    path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrjfp=chrome
+    headers:
+      Host: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
+- name: 🇺🇸 美国-US-131
+  type: vless
+  server: 8.6.112.0
+  port: 443
+  uuid: 2e52995e-daf9-55cf-8040-117616f60ef5
+  tls: true
+  servername: pl1.v2less.site
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: pl1.v2less.site
+- name: 🇺🇸 美国-US-140
+  type: vless
+  server: 104.17.70.206
+  port: 8443
+  uuid: 5f704d93-7e7f-45b5-81f5-08db4a946220
+  tls: true
+  servername: free.sahanwickramasinghe.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.sahanwickramasinghe.com
+- name: 🇧🇷 巴西-BR-12
+  type: vless
+  server: 188.114.97.6
+  port: 2087
+  uuid: 50414e45-4c5f-5a45-5553-6f51879c0594
+  tls: true
+  servername: levikoconfig.levikogjgfdd.ir
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: levikoconfig.levikogjgfdd.ir
+- name: 🇺🇸 美国-US-168
+  type: vmess
+  server: 141.193.213.20
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-178
+  type: vmess
+  server: 141.193.213.21
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-185
   type: vmess
   server: v53.emfast.top
   port: 8881
@@ -194,43 +168,21 @@ proxies:
     path: /
     headers:
       Host: pull.free.video.10010.com
-- name: 🇸🇬 新加坡-SG-02
-  type: vless
-  server: www.gov.se
-  port: 8080
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+- name: 🌐 未知-XX-36
+  type: vmess
+  server: 129.146.77.248
+  port: 39495
+  uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
+  alterId: 0
+  cipher: auto
   tls: false
-  servername: www.gov.se
+  servername: 129.146.77.248
   network: ws
   ws-opts:
-    path: /
+    path: /cctv13.m3u8
     headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-- name: 🇨🇦 加拿大-CA-174
-  type: vless
-  server: 51.161.11.51
-  port: 443
-  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
-  tls: true
-  servername: vip.freevpn.cloudns.biz
-  network: ws
-  ws-opts:
-    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
-    headers:
-      Host: vip.freevpn.cloudns.biz
-- name: 🌐 未知-XX-10
-  type: vless
-  server: content.plumstatic.com
-  port: 443
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  tls: true
-  servername: content.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: content.plumstatic.com
-- name: 🇺🇸 美国-US-321
+      Host: 129.146.77.248
+- name: 🇺🇸 美国-US-237
   type: vmess
   server: 192.9.250.241
   port: 443
@@ -244,126 +196,56 @@ proxies:
     path: /linkvws
     headers:
       Host: avgobeat.org
-- name: 🇺🇸 美国-US-329
-  type: vless
-  server: 103.11.76.196
+- name: 🇺🇸 美国-US-258
+  type: vmess
+  server: avgobeat.org
   port: 443
-  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: vip.freevpn.cloudns.biz
+  servername: avgobeat.org
   network: ws
   ws-opts:
-    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+    path: /linkvws
     headers:
-      Host: vip.freevpn.cloudns.biz
-- name: 🇳🇱 荷兰-NL-05
+      Host: avgobeat.org
+- name: 🌐 未知-XX-66
   type: vless
-  server: sc-thenetherlands1.09vpn.com
-  port: 80
-  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
-  tls: false
-  servername: sc-thenetherlands1.09vpn.com
+  server: content.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  tls: true
+  servername: content.plumstatic.com
   network: ws
   ws-opts:
-    path: /vless/
+    path: /ws
     headers:
-      Host: sc-thenetherlands1.09vpn.com
-- name: 🇳🇱 荷兰-NL-06
+      Host: content.plumstatic.com
+- name: 🇸🇬 新加坡-SG-02
   type: vless
-  server: sc-thenetherlands2.09vpn.com
-  port: 80
-  uuid: e73df646-1f62-41bf-8c50-653497d603d0
+  server: www.gov.se
+  port: 8080
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
   tls: false
-  servername: SC-TheNetherlands2.09vpn.com
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: sc-thenetherlands2.09vpn.com
-- name: 🇰🇷 韩国-KR-02
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  tls: false
-  servername: 152.69.226.63
+  servername: www.gov.se
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: 152.69.226.63
-- name: 🇳🇱 荷兰-NL-09
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+- name: 🇰🇷 韩国-KR-02
   type: vless
-  server: 107.189.17.141
-  port: 443
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+  server: 211.219.251.27
+  port: 18245
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
   tls: true
-  servername: app-base-njw3ky.pages.dev
+  servername: senflarelink-node-l0zzug.pages.dev
   network: ws
   ws-opts:
-    path: /ws?ip=107.189.17.141:443
+    path: /
     headers:
-      Host: app-base-njw3ky.pages.dev
-- name: 🇧🇷 巴西-BR-15
-  type: vless
-  server: 191.217.215.228
-  port: 2096
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  tls: true
-  servername: st3b6e5.rumedia-cdn.com
-  network: ws
-  ws-opts:
-    path: /cdn/v3/live
-    headers:
-      Host: st3b6e5.rumedia-cdn.com
-- name: 🇳🇱 荷兰-NL-18
-  type: vless
-  server: 107.189.22.25
-  port: 443
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-  tls: true
-  servername: app-base-njw3ky.pages.dev
-  network: ws
-  ws-opts:
-    path: /ws?ip=107.189.22.25:443fp=chrome
-    headers:
-      Host: app-base-njw3ky.pages.dev
-- name: 🇫🇷 法国-FR-26
-  type: vless
-  server: 84.247.132.145
-  port: 443
-  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
-  tls: true
-  servername: vip.freevpn.cloudns.biz
-  network: ws
-  ws-opts:
-    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
-    headers:
-      Host: vip.freevpn.cloudns.biz
-- name: 🌐 未知-XX-43
-  type: vless
-  server: 195.133.65.232
-  port: 443
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-  tls: true
-  servername: vp58.cc.cd
-  network: ws
-  ws-opts:
-    path: /Telegram🇨🇳+@VPNine1
-    headers:
-      Host: vp58.cc.cd
-- name: 🇳🇱 荷兰-NL-25
-  type: vless
-  server: 104.248.198.46
-  port: 443
-  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
-  tls: true
-  servername: vip.freevpn.cloudns.biz
-  network: ws
-  ws-opts:
-    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
-    headers:
-      Host: vip.freevpn.cloudns.biz
+      Host: senflarelink-node-l0zzug.pages.dev
 - name: 🇭🇰 香港-HK-01
   type: vmess
   server: 156.245.232.239
@@ -378,30 +260,68 @@ proxies:
     path: /
     headers:
       Host: 156.245.232.239
-- name: 🇸🇪 瑞典-SE-10
+- name: 🇰🇷 韩国-KR-04
   type: vless
-  server: 5.175.236.36
-  port: 443
-  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
-  tls: true
-  servername: vip.freevpn.cloudns.biz
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  tls: false
+  servername: 152.69.226.63
   network: ws
   ws-opts:
-    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+    path: /
     headers:
-      Host: vip.freevpn.cloudns.biz
-- name: 🇫🇮 芬兰-FI-05
+      Host: 152.69.226.63
+- name: 🇳🇱 荷兰-NL-05
   type: vless
-  server: 109.107.171.204
-  port: 443
-  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
-  tls: true
-  servername: vip.freevpn.cloudns.biz
+  server: sc-thenetherlands2.09vpn.com
+  port: 80
+  uuid: e73df646-1f62-41bf-8c50-653497d603d0
+  tls: false
+  servername: SC-TheNetherlands2.09vpn.com
   network: ws
   ws-opts:
-    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+    path: /vless/
     headers:
-      Host: vip.freevpn.cloudns.biz
+      Host: sc-thenetherlands2.09vpn.com
+- name: 🇮🇳 印度-IN-02
+  type: vless
+  server: 13.140.56.100
+  port: 14430
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  tls: false
+  servername: 13.140.56.100
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 13.140.56.100
+- name: 🇧🇷 巴西-BR-15
+  type: vless
+  server: 191.217.215.228
+  port: 2096
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  tls: true
+  servername: st3b6e5.rumedia-cdn.com
+  network: ws
+  ws-opts:
+    path: /cdn/v3/live
+    headers:
+      Host: st3b6e5.rumedia-cdn.com
+- name: 🇮🇳 印度-IN-03
+  type: vmess
+  server: 152.67.8.205
+  port: 80
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: 152.67.8.205
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.67.8.205
 - name: 🇰🇿 哈萨克斯坦-KZ-02
   type: vmess
   server: 3h-kazakhstan1.09vpn.com
@@ -416,93 +336,19 @@ proxies:
     path: /vmess/
     headers:
       Host: 3h-kazakhstan1.09vpn.com
-- name: 🇰🇷 韩国-KR-10
+- name: 🇮🇳 印度-IN-04
   type: vless
-  server: 152.70.253.44
+  server: wallweb-fae2.shipzo.tech
   port: 443
-  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
+  uuid: 6b08d5f8-26dc-4188-9367-08383530a4a2
   tls: true
-  servername: vip.freevpn.cloudns.biz
-  network: ws
-  ws-opts:
-    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
-    headers:
-      Host: vip.freevpn.cloudns.biz
-- name: 🇪🇪 爱沙尼亚-EE-05
-  type: vless
-  server: 45.12.28.202
-  port: 443
-  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
-  tls: true
-  servername: vip.freevpn.cloudns.biz
-  network: ws
-  ws-opts:
-    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
-    headers:
-      Host: vip.freevpn.cloudns.biz
-- name: 🇱🇻 拉脱维亚-LV-03
-  type: vless
-  server: 31.56.227.187
-  port: 443
-  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
-  tls: true
-  servername: vip.freevpn.cloudns.biz
-  network: ws
-  ws-opts:
-    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
-    headers:
-      Host: vip.freevpn.cloudns.biz
-- name: 🇮🇸 冰岛-IS-02
-  type: vless
-  server: 213.218.160.100
-  port: 443
-  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
-  tls: true
-  servername: vip.freevpn.cloudns.biz
-  network: ws
-  ws-opts:
-    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
-    headers:
-      Host: vip.freevpn.cloudns.biz
-- name: 🇮🇳 印度-IN-02
-  type: vmess
-  server: 152.67.8.205
-  port: 80
-  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: 152.67.8.205
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.67.8.205
-- name: 🇮🇳 印度-IN-03
-  type: vless
-  server: 13.140.56.100
-  port: 14430
-  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
-  tls: false
-  servername: 13.140.56.100
+  servername: wallweb-fae2.shipzo.tech
   network: ws
   ws-opts:
     path: /vless
     headers:
-      Host: 13.140.56.100
-- name: 🇮🇳 印度-IN-04
-  type: vless
-  server: 152.67.190.105
-  port: 443
-  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
-  tls: true
-  servername: vip.freevpn.cloudns.biz
-  network: ws
-  ws-opts:
-    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
-    headers:
-      Host: vip.freevpn.cloudns.biz
-- name: 🇮🇳 印度-IN-06
+      Host: wallweb-fae2.shipzo.tech
+- name: 🇮🇳 印度-IN-05
   type: vless
   server: wallweb-f078.shipzo.tech
   port: 443
@@ -514,18 +360,6 @@ proxies:
     path: /vless
     headers:
       Host: wallweb-f078.shipzo.tech
-- name: 🇮🇳 印度-IN-07
-  type: vless
-  server: xray-ikmqcro3-rapid-river-6.cloady.io
-  port: 443
-  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
-  tls: true
-  servername: xray-ikmqcro3-rapid-river-6.cloady.io
-  network: ws
-  ws-opts:
-    path: /c54a815e676d9acc
-    headers:
-      Host: xray-ikmqcro3-rapid-river-6.cloady.io
 - name: 🇮🇳 印度-IN-08
   type: vless
   server: xray-dmr3b3hy-calm-maple-7.cloady.io
@@ -540,79 +374,50 @@ proxies:
       Host: xray-dmr3b3hy-calm-maple-7.cloady.io
 - name: 🇮🇳 印度-IN-09
   type: vless
-  server: wallweb-fae2.shipzo.tech
+  server: xray-ikmqcro3-rapid-river-6.cloady.io
   port: 443
-  uuid: 6b08d5f8-26dc-4188-9367-08383530a4a2
+  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
   tls: true
-  servername: wallweb-fae2.shipzo.tech
+  servername: xray-ikmqcro3-rapid-river-6.cloady.io
   network: ws
   ws-opts:
-    path: /vless
+    path: /c54a815e676d9acc
     headers:
-      Host: wallweb-fae2.shipzo.tech
-- name: 🇭🇰 香港-HK-09
-  type: vmess
-  server: bywxdhirqkjj8xaz.v.3dns.vip
-  port: 443
-  uuid: 234a80412b4d44a3a8d8523cbfd58dc4
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
-  network: ws
-  ws-opts:
-    path: /ws-vmess
-    headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
+      Host: xray-ikmqcro3-rapid-river-6.cloady.io
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇺🇸 美国-US-12
+  - 🇺🇸 美国-US-01
   - 🇸🇬 新加坡-SG-01
-  - 🇺🇸 美国-US-134
-  - 🇺🇸 美国-US-138
-  - 🇧🇷 巴西-BR-09
-  - 🇧🇷 巴西-BR-13
-  - 🇺🇸 美国-US-157
-  - 🇺🇸 美国-US-163
+  - 🇺🇸 美国-US-53
+  - 🇺🇸 美国-US-59
+  - 🇺🇸 美国-US-95
+  - 🇧🇷 巴西-BR-04
   - 🇳🇱 荷兰-NL-01
-  - 🇺🇸 美国-US-167
-  - 🇺🇸 美国-US-176
-  - 🇺🇸 美国-US-236
-  - 🇺🇸 美国-US-303
-  - 🇺🇸 美国-US-306
-  - 🇺🇸 美国-US-312
+  - 🇺🇸 美国-US-131
+  - 🇺🇸 美国-US-140
+  - 🇧🇷 巴西-BR-12
+  - 🇺🇸 美国-US-168
+  - 🇺🇸 美国-US-178
+  - 🇺🇸 美国-US-185
+  - 🌐 未知-XX-36
+  - 🇺🇸 美国-US-237
+  - 🇺🇸 美国-US-258
+  - 🌐 未知-XX-66
   - 🇸🇬 新加坡-SG-02
-  - 🇨🇦 加拿大-CA-174
-  - 🌐 未知-XX-10
-  - 🇺🇸 美国-US-321
-  - 🇺🇸 美国-US-329
-  - 🇳🇱 荷兰-NL-05
-  - 🇳🇱 荷兰-NL-06
   - 🇰🇷 韩国-KR-02
-  - 🇳🇱 荷兰-NL-09
-  - 🇧🇷 巴西-BR-15
-  - 🇳🇱 荷兰-NL-18
-  - 🇫🇷 法国-FR-26
-  - 🌐 未知-XX-43
-  - 🇳🇱 荷兰-NL-25
   - 🇭🇰 香港-HK-01
-  - 🇸🇪 瑞典-SE-10
-  - 🇫🇮 芬兰-FI-05
-  - 🇰🇿 哈萨克斯坦-KZ-02
-  - 🇰🇷 韩国-KR-10
-  - 🇪🇪 爱沙尼亚-EE-05
-  - 🇱🇻 拉脱维亚-LV-03
-  - 🇮🇸 冰岛-IS-02
+  - 🇰🇷 韩国-KR-04
+  - 🇳🇱 荷兰-NL-05
   - 🇮🇳 印度-IN-02
+  - 🇧🇷 巴西-BR-15
   - 🇮🇳 印度-IN-03
+  - 🇰🇿 哈萨克斯坦-KZ-02
   - 🇮🇳 印度-IN-04
-  - 🇮🇳 印度-IN-06
-  - 🇮🇳 印度-IN-07
+  - 🇮🇳 印度-IN-05
   - 🇮🇳 印度-IN-08
   - 🇮🇳 印度-IN-09
-  - 🇭🇰 香港-HK-09
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -627,50 +432,35 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇺🇸 美国-US-12
+  - 🇺🇸 美国-US-01
   - 🇸🇬 新加坡-SG-01
-  - 🇺🇸 美国-US-134
-  - 🇺🇸 美国-US-138
-  - 🇧🇷 巴西-BR-09
-  - 🇧🇷 巴西-BR-13
-  - 🇺🇸 美国-US-157
-  - 🇺🇸 美国-US-163
+  - 🇺🇸 美国-US-53
+  - 🇺🇸 美国-US-59
+  - 🇺🇸 美国-US-95
+  - 🇧🇷 巴西-BR-04
   - 🇳🇱 荷兰-NL-01
-  - 🇺🇸 美国-US-167
-  - 🇺🇸 美国-US-176
-  - 🇺🇸 美国-US-236
-  - 🇺🇸 美国-US-303
-  - 🇺🇸 美国-US-306
-  - 🇺🇸 美国-US-312
+  - 🇺🇸 美国-US-131
+  - 🇺🇸 美国-US-140
+  - 🇧🇷 巴西-BR-12
+  - 🇺🇸 美国-US-168
+  - 🇺🇸 美国-US-178
+  - 🇺🇸 美国-US-185
+  - 🌐 未知-XX-36
+  - 🇺🇸 美国-US-237
+  - 🇺🇸 美国-US-258
+  - 🌐 未知-XX-66
   - 🇸🇬 新加坡-SG-02
-  - 🇨🇦 加拿大-CA-174
-  - 🌐 未知-XX-10
-  - 🇺🇸 美国-US-321
-  - 🇺🇸 美国-US-329
-  - 🇳🇱 荷兰-NL-05
-  - 🇳🇱 荷兰-NL-06
   - 🇰🇷 韩国-KR-02
-  - 🇳🇱 荷兰-NL-09
-  - 🇧🇷 巴西-BR-15
-  - 🇳🇱 荷兰-NL-18
-  - 🇫🇷 法国-FR-26
-  - 🌐 未知-XX-43
-  - 🇳🇱 荷兰-NL-25
   - 🇭🇰 香港-HK-01
-  - 🇸🇪 瑞典-SE-10
-  - 🇫🇮 芬兰-FI-05
-  - 🇰🇿 哈萨克斯坦-KZ-02
-  - 🇰🇷 韩国-KR-10
-  - 🇪🇪 爱沙尼亚-EE-05
-  - 🇱🇻 拉脱维亚-LV-03
-  - 🇮🇸 冰岛-IS-02
+  - 🇰🇷 韩国-KR-04
+  - 🇳🇱 荷兰-NL-05
   - 🇮🇳 印度-IN-02
+  - 🇧🇷 巴西-BR-15
   - 🇮🇳 印度-IN-03
+  - 🇰🇿 哈萨克斯坦-KZ-02
   - 🇮🇳 印度-IN-04
-  - 🇮🇳 印度-IN-06
-  - 🇮🇳 印度-IN-07
+  - 🇮🇳 印度-IN-05
   - 🇮🇳 印度-IN-08
   - 🇮🇳 印度-IN-09
-  - 🇭🇰 香港-HK-09
 rules:
 - MATCH,PROXY

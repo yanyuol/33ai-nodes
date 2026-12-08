@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-07 23:59:07 UTC",
-  "total": 12270,
-  "deduped": 5657,
-  "sample": 5657,
-  "ok": 1192,
-  "rate": 21.1,
+  "updated": "2026-12-08 01:58:06 UTC",
+  "total": 12277,
+  "deduped": 5661,
+  "sample": 5661,
+  "ok": 1189,
+  "rate": 21.0,
   "proto": {
-    "vless": 1595,
+    "vless": 1600,
     "vmess": 4732,
-    "trojan": 1879,
-    "ss": 4064
+    "trojan": 1882,
+    "ss": 4063
   },
   "sources": {
     "free18/v2ray:v.txt": {
@@ -21,10 +21,10 @@
     },
     "Pawdroid/Free-servers:sub": {
       "ok": true,
-      "lines": 11,
-      "parsed": 11,
+      "lines": 13,
+      "parsed": 13,
       "via": "jsDelivr",
-      "bytes": 3488
+      "bytes": 4008
     },
     "ermaozi/get_subscribe:subscribe/v2ray.txt": {
       "ok": true,
@@ -96,10 +96,10 @@
     },
     "ripaojiedian/freenode:clash": {
       "ok": true,
-      "lines": 3804,
-      "parsed": 5,
+      "lines": 3813,
+      "parsed": 10,
       "via": "jsDelivr",
-      "bytes": 192178,
+      "bytes": 193295,
       "format": "yaml"
     }
   },
@@ -115,8 +115,8 @@
     }
   },
   "unvalidated_fallback": false,
-  "sub_nodes": 45,
-  "real_tested": 1192,
-  "real_ok": 45,
-  "real_rate": 3.8
+  "sub_nodes": 30,
+  "real_tested": 1189,
+  "real_ok": 30,
+  "real_rate": 2.5
 }
