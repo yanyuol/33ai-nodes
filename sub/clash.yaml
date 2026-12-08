@@ -4,7 +4,19 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国-US-211
+- name: 🇺🇸 美国-US-180
+  type: vless
+  server: 104.20.0.89
+  port: 2053
+  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
+  tls: true
+  servername: farsnewsir.pages.dev
+  network: ws
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    headers:
+      Host: farsnewsir.pages.dev
+- name: 🇺🇸 美国-US-173
   type: vless
   server: 104.17.158.168
   port: 443
@@ -16,21 +28,7 @@ proxies:
     path: /
     headers:
       Host: senflarelink-node-7mofj4.pages.dev
-- name: 🇺🇸 美国-US-122
-  type: vmess
-  server: 141.193.213.20
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-153
+- name: 🇺🇸 美国-US-166
   type: vmess
   server: 141.193.213.21
   port: 8443
@@ -44,7 +42,7 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-148
+- name: 🇺🇸 美国-US-181
   type: vless
   server: 170.114.52.2
   port: 443
@@ -56,29 +54,29 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-296
+- name: 🇺🇸 美国-US-196
   type: vmess
-  server: news.zoom.us
+  server: chatgpt.com
   port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
   cipher: auto
   tls: true
-  servername: matrix.phonicsindia.mobi
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: /
+    path: /lMnsZUN4/
     headers:
-      Host: matrix.phonicsindia.mobi
+      Host: v2ray1.dozapp.xyz
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇺🇸 美国-US-211
-  - 🇺🇸 美国-US-122
-  - 🇺🇸 美国-US-153
-  - 🇺🇸 美国-US-148
-  - 🇺🇸 美国-US-296
+  - 🇺🇸 美国-US-180
+  - 🇺🇸 美国-US-173
+  - 🇺🇸 美国-US-166
+  - 🇺🇸 美国-US-181
+  - 🇺🇸 美国-US-196
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -93,10 +91,10 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇺🇸 美国-US-211
-  - 🇺🇸 美国-US-122
-  - 🇺🇸 美国-US-153
-  - 🇺🇸 美国-US-148
-  - 🇺🇸 美国-US-296
+  - 🇺🇸 美国-US-180
+  - 🇺🇸 美国-US-173
+  - 🇺🇸 美国-US-166
+  - 🇺🇸 美国-US-181
+  - 🇺🇸 美国-US-196
 rules:
 - MATCH,PROXY
