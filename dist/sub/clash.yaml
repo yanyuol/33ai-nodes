@@ -4,33 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国-US-35
-  type: vless
-  server: 104.18.37.228
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  tls: false
-  servername: 104.18.37.228
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇨🇦 加拿大-CA-139
-  type: vmess
-  server: 104.26.0.56
-  port: 2086
-  uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: ip14.freegradely.xyz
-  network: ws
-  ws-opts:
-    path: github.com/Alvin9999
-    headers:
-      Host: ip14.freegradely.xyz
-- name: 🇺🇸 美国-US-132
+- name: 🇺🇸 美国-US-77
   type: vless
   server: 8.6.112.0
   port: 443
@@ -42,7 +16,21 @@ proxies:
     path: /vless
     headers:
       Host: pl1.v2less.site
-- name: 🇺🇸 美国-US-164
+- name: 🇨🇦 加拿大-CA-154
+  type: vmess
+  server: 104.31.16.28
+  port: 80
+  uuid: 58fe1542-5290-40ad-815a-77707a81afe5
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: 104.31.16.28
+  network: ws
+  ws-opts:
+    path: /IOebhLMhl1CTbFHbL95myfRX2
+    headers:
+      Host: 104.31.16.28
+- name: 🇺🇸 美国-US-125
   type: vless
   server: 104.20.0.89
   port: 2053
@@ -54,7 +42,7 @@ proxies:
     path: /
     headers:
       Host: farsnewsir.pages.dev
-- name: 🇺🇸 美国-US-186
+- name: 🇺🇸 美国-US-162
   type: vmess
   server: 141.193.213.21
   port: 8443
@@ -68,9 +56,9 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-192
+- name: 🇺🇸 美国-US-228
   type: vmess
-  server: 141.193.213.20
+  server: news.zoom.us
   port: 8443
   uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
   alterId: 0
@@ -82,47 +70,7 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-193
-  type: vmess
-  server: v53.emfast.top
-  port: 8881
-  uuid: afb659e0-ffab-471e-b682-696f8c5b3c47
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: pull.free.video.10010.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: pull.free.video.10010.com
-- name: 🇺🇸 美国-US-228
-  type: vmess
-  server: 192.9.250.241
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: avgobeat.org
-  network: ws
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: avgobeat.org
-- name: 🇸🇬 新加坡-SG-02
-  type: vless
-  server: www.gov.se
-  port: 8080
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-  tls: false
-  servername: www.gov.se
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-- name: 🌐 未知-XX-63
+- name: 🇺🇸 美国-US-248
   type: vmess
   server: 169.197.141.159
   port: 443
@@ -136,7 +84,33 @@ proxies:
     path: /linkvws
     headers:
       Host: avgobeat.org
-- name: 🇺🇸 美国-US-293
+- name: 🇺🇸 美国-US-258
+  type: vless
+  server: 3h-unitedstates1.09vpn.com
+  port: 80
+  uuid: 18cf8db1-9f86-43f7-baa0-382efb7f2dfa
+  tls: false
+  servername: 3h-unitedstates1.09vpn.com
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: 3h-unitedstates1.09vpn.com
+- name: 🇺🇸 美国-US-306
+  type: vmess
+  server: 192.9.250.241
+  port: 443
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: avgobeat.org
+  network: ws
+  ws-opts:
+    path: /linkvws
+    headers:
+      Host: avgobeat.org
+- name: 🇺🇸 美国-US-327
   type: vmess
   server: avgobeat.org
   port: 443
@@ -150,32 +124,6 @@ proxies:
     path: /linkvws
     headers:
       Host: avgobeat.org
-- name: 🇰🇷 韩国-KR-01
-  type: vmess
-  server: 161.118.136.62
-  port: 23620
-  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: 161.118.136.62
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 161.118.136.62
-- name: 🇰🇷 韩国-KR-03
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  tls: false
-  servername: 152.69.226.63
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
 - name: 🇧🇷 巴西-BR-15
   type: vless
   server: 191.217.215.228
@@ -188,7 +136,19 @@ proxies:
     path: /cdn/v3/live
     headers:
       Host: st3b6e5.rumedia-cdn.com
-- name: 🇮🇳 印度-IN-03
+- name: 🇰🇷 韩国-KR-04
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  tls: false
+  servername: 152.69.226.63
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇮🇳 印度-IN-02
   type: vless
   server: 13.140.56.100
   port: 14430
@@ -200,19 +160,21 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
-- name: 🇮🇳 印度-IN-04
-  type: vless
-  server: wallweb-f078.shipzo.tech
-  port: 443
-  uuid: 781d1198-acd2-4aa9-a823-6452b469a330
-  tls: true
-  servername: wallweb-f078.shipzo.tech
+- name: 🇮🇳 印度-IN-03
+  type: vmess
+  server: 152.67.8.205
+  port: 80
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: 152.67.8.205
   network: ws
   ws-opts:
-    path: /vless
+    path: /
     headers:
-      Host: wallweb-f078.shipzo.tech
-- name: 🇮🇳 印度-IN-05
+      Host: 152.67.8.205
+- name: 🇮🇳 印度-IN-06
   type: vless
   server: wallweb-fae2.shipzo.tech
   port: 443
@@ -224,6 +186,32 @@ proxies:
     path: /vless
     headers:
       Host: wallweb-fae2.shipzo.tech
+- name: 🇮🇳 印度-IN-07
+  type: vless
+  server: wallweb-f078.shipzo.tech
+  port: 443
+  uuid: 781d1198-acd2-4aa9-a823-6452b469a330
+  tls: true
+  servername: wallweb-f078.shipzo.tech
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: wallweb-f078.shipzo.tech
+- name: 🇭🇰 香港-HK-08
+  type: vmess
+  server: 156.245.232.239
+  port: 35043
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: 156.245.232.239
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 156.245.232.239
 - name: 🇮🇳 印度-IN-08
   type: vless
   server: xray-ikmqcro3-rapid-river-6.cloady.io
@@ -248,44 +236,43 @@ proxies:
     path: /0175469f14317d82
     headers:
       Host: xray-dmr3b3hy-calm-maple-7.cloady.io
-- name: 🇭🇰 香港-HK-10
+- name: 🇰🇷 韩国-KR-15
   type: vmess
-  server: bywxdhirqkjj8xaz.v.3dns.vip
-  port: 443
-  uuid: 234a80412b4d44a3a8d8523cbfd58dc4
+  server: 161.118.136.62
+  port: 23620
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
   alterId: 0
   cipher: auto
-  tls: true
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  tls: false
+  servername: 161.118.136.62
   network: ws
   ws-opts:
-    path: /ws-vmess
+    path: /
     headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
+      Host: 161.118.136.62
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇺🇸 美国-US-35
-  - 🇨🇦 加拿大-CA-139
-  - 🇺🇸 美国-US-132
-  - 🇺🇸 美国-US-164
-  - 🇺🇸 美国-US-186
-  - 🇺🇸 美国-US-192
-  - 🇺🇸 美国-US-193
+  - 🇺🇸 美国-US-77
+  - 🇨🇦 加拿大-CA-154
+  - 🇺🇸 美国-US-125
+  - 🇺🇸 美国-US-162
   - 🇺🇸 美国-US-228
-  - 🇸🇬 新加坡-SG-02
-  - 🌐 未知-XX-63
-  - 🇺🇸 美国-US-293
-  - 🇰🇷 韩国-KR-01
-  - 🇰🇷 韩国-KR-03
+  - 🇺🇸 美国-US-248
+  - 🇺🇸 美国-US-258
+  - 🇺🇸 美国-US-306
+  - 🇺🇸 美国-US-327
   - 🇧🇷 巴西-BR-15
+  - 🇰🇷 韩国-KR-04
+  - 🇮🇳 印度-IN-02
   - 🇮🇳 印度-IN-03
-  - 🇮🇳 印度-IN-04
-  - 🇮🇳 印度-IN-05
+  - 🇮🇳 印度-IN-06
+  - 🇮🇳 印度-IN-07
+  - 🇭🇰 香港-HK-08
   - 🇮🇳 印度-IN-08
   - 🇮🇳 印度-IN-09
-  - 🇭🇰 香港-HK-10
+  - 🇰🇷 韩国-KR-15
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -300,25 +287,24 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇺🇸 美国-US-35
-  - 🇨🇦 加拿大-CA-139
-  - 🇺🇸 美国-US-132
-  - 🇺🇸 美国-US-164
-  - 🇺🇸 美国-US-186
-  - 🇺🇸 美国-US-192
-  - 🇺🇸 美国-US-193
+  - 🇺🇸 美国-US-77
+  - 🇨🇦 加拿大-CA-154
+  - 🇺🇸 美国-US-125
+  - 🇺🇸 美国-US-162
   - 🇺🇸 美国-US-228
-  - 🇸🇬 新加坡-SG-02
-  - 🌐 未知-XX-63
-  - 🇺🇸 美国-US-293
-  - 🇰🇷 韩国-KR-01
-  - 🇰🇷 韩国-KR-03
+  - 🇺🇸 美国-US-248
+  - 🇺🇸 美国-US-258
+  - 🇺🇸 美国-US-306
+  - 🇺🇸 美国-US-327
   - 🇧🇷 巴西-BR-15
+  - 🇰🇷 韩国-KR-04
+  - 🇮🇳 印度-IN-02
   - 🇮🇳 印度-IN-03
-  - 🇮🇳 印度-IN-04
-  - 🇮🇳 印度-IN-05
+  - 🇮🇳 印度-IN-06
+  - 🇮🇳 印度-IN-07
+  - 🇭🇰 香港-HK-08
   - 🇮🇳 印度-IN-08
   - 🇮🇳 印度-IN-09
-  - 🇭🇰 香港-HK-10
+  - 🇰🇷 韩国-KR-15
 rules:
 - MATCH,PROXY
