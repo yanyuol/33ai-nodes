@@ -4,19 +4,19 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国-US-156
+- name: 🇺🇸 美国-US-110
   type: vless
-  server: 104.20.0.89
-  port: 2053
-  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
+  server: 170.114.52.2
+  port: 443
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
   tls: true
-  servername: farsnewsir.pages.dev
+  servername: matrix.phonicsindia.mobi
   network: ws
   ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    path: /
     headers:
-      Host: farsnewsir.pages.dev
-- name: 🇺🇸 美国-US-147
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-189
   type: vmess
   server: 141.193.213.21
   port: 8443
@@ -30,9 +30,23 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-171
+- name: 🇺🇸 美国-US-155
   type: vmess
   server: 141.193.213.20
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-216
+  type: vmess
+  server: news.zoom.us
   port: 8443
   uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
   alterId: 0
@@ -48,9 +62,10 @@ proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇺🇸 美国-US-156
-  - 🇺🇸 美国-US-147
-  - 🇺🇸 美国-US-171
+  - 🇺🇸 美国-US-110
+  - 🇺🇸 美国-US-189
+  - 🇺🇸 美国-US-155
+  - 🇺🇸 美国-US-216
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -65,8 +80,9 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇺🇸 美国-US-156
-  - 🇺🇸 美国-US-147
-  - 🇺🇸 美国-US-171
+  - 🇺🇸 美国-US-110
+  - 🇺🇸 美国-US-189
+  - 🇺🇸 美国-US-155
+  - 🇺🇸 美国-US-216
 rules:
 - MATCH,PROXY
