@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-08 05:09:32 UTC",
-  "total": 12265,
+  "updated": "2026-12-08 05:57:56 UTC",
+  "total": 12270,
   "deduped": 5677,
   "sample": 5677,
-  "ok": 1190,
-  "rate": 21.0,
+  "ok": 1196,
+  "rate": 21.1,
   "proto": {
-    "vless": 1585,
+    "vless": 1589,
     "vmess": 4720,
-    "trojan": 1882,
+    "trojan": 1883,
     "ss": 4078
   },
   "sources": {
@@ -89,10 +89,10 @@
     },
     "ripaojiedian/freenode:sub": {
       "ok": true,
-      "lines": 16,
-      "parsed": 5,
+      "lines": 17,
+      "parsed": 10,
       "via": "jsDelivr",
-      "bytes": 4192
+      "bytes": 4984
     },
     "ripaojiedian/freenode:clash": {
       "ok": true,
@@ -115,8 +115,8 @@
     }
   },
   "unvalidated_fallback": false,
-  "sub_nodes": 24,
-  "real_tested": 1190,
-  "real_ok": 24,
-  "real_rate": 2.0
+  "sub_nodes": 20,
+  "real_tested": 1196,
+  "real_ok": 20,
+  "real_rate": 1.7
 }
