@@ -4,47 +4,19 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国-US-110
+- name: 🇺🇸 美国-US-119
   type: vless
-  server: 170.114.52.2
-  port: 443
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  server: 104.20.0.89
+  port: 2053
+  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
   tls: true
-  servername: matrix.phonicsindia.mobi
+  servername: farsnewsir.pages.dev
   network: ws
   ws-opts:
-    path: /
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-189
-  type: vmess
-  server: 141.193.213.21
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-155
-  type: vmess
-  server: 141.193.213.20
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-216
+      Host: farsnewsir.pages.dev
+- name: 🇺🇸 美国-US-257
   type: vmess
   server: news.zoom.us
   port: 8443
@@ -58,14 +30,85 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-152
+  type: vless
+  server: 170.114.52.2
+  port: 443
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-106
+  type: vmess
+  server: 141.193.213.20
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-179
+  type: vmess
+  server: 141.193.213.21
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-212
+  type: vmess
+  server: chatgpt.com
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🇨🇦 加拿大-CA-123
+  type: vmess
+  server: 172.67.216.97
+  port: 2095
+  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: 172.67.216.97
+  network: ws
+  ws-opts:
+    path: /hgcefomn
+    headers:
+      Host: 172.67.216.97
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇺🇸 美国-US-110
-  - 🇺🇸 美国-US-189
-  - 🇺🇸 美国-US-155
-  - 🇺🇸 美国-US-216
+  - 🇺🇸 美国-US-119
+  - 🇺🇸 美国-US-257
+  - 🇺🇸 美国-US-152
+  - 🇺🇸 美国-US-106
+  - 🇺🇸 美国-US-179
+  - 🇺🇸 美国-US-212
+  - 🇨🇦 加拿大-CA-123
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -80,9 +123,12 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇺🇸 美国-US-110
-  - 🇺🇸 美国-US-189
-  - 🇺🇸 美国-US-155
-  - 🇺🇸 美国-US-216
+  - 🇺🇸 美国-US-119
+  - 🇺🇸 美国-US-257
+  - 🇺🇸 美国-US-152
+  - 🇺🇸 美国-US-106
+  - 🇺🇸 美国-US-179
+  - 🇺🇸 美国-US-212
+  - 🇨🇦 加拿大-CA-123
 rules:
 - MATCH,PROXY
