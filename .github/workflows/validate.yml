@@ -1,8 +1,15 @@
-# 33ai.top：抓取 -> HTTP 初筛 -> sing-box 真代理验证 -> 提交回仓库
+# 33ai.top：抓取 -> HTTP 初筛 -> sing-box 真代理验证 -> 中国侧可达检查 -> 提交回仓库
 #
 # 真代理验证 = 用每个节点当代理去拉 google.com + youtube.com，两个都
 # 返回 200 才保留。只能在 GitHub Actions 跑：本机沙箱出口会接管任意
 # 公网 TCP，测出来的全是假的。
+#
+# 中国侧检查（china_check.py，2026-12-08 新增）：boss 在中国实测线上
+# 节点全部连不上——sing-box 只证明了“节点 -> Google/YouTube”通，
+# 没测“中国 -> 节点”。用 ping.pe 的 13 个中国大陆探针做 TCP 检查，
+# >= 2 个通才保留；端口不限 443（2053/8443 等只要中国侧通就留），
+# HK/TW/JP/SG/KR 只影响排序。注意 TCP 通 != VLESS 握手一定能过墙
+# （SNI 仍可能被 RST），最终以 boss 在自己电脑上的实测为准。
 #
 # 本工作流不直接部署到 Pages：验证完把结果提交回仓库，Muse 那边的
 # 定时任务从仓库拉验证过的名单，再用存库 Cloudflare Token 直传部署。
@@ -11,7 +18,7 @@ name: 33ai validate (every 2h)
 
 on:
   schedule:
-    - cron: "17 */2 * * *"  # 每 2 小时 17 分（UTC）。Pages 免费档每月 500 次部署，
+    - cron: "0 */2 * * *"  # 每 2 小时整点（UTC）。Pages 免费档每月 500 次部署，
                            # 每小时部署一个月 720 次会触顶；每 2 小时 360 次 + 下面的
                            # 变化检测（无变化不部署），稳稳在免费额度内。
   workflow_dispatch:     # 手动触发
@@ -54,6 +61,11 @@ jobs:
           SING_BOX: ${{ github.workspace }}/sing-box
         run: python3 validate_real.py --workers 20
 
+      - name: China reachability check (china_check.py)
+        # ping.pe 中国大陆 13 个探针 TCP 检查，>= 2 个通才保留；端口不限 443。
+        # 串行 + 重试（ping.pe 单客户端流有限制），约 15 个节点 5-10 分钟。
+        run: python3 china_check.py
+
       - name: Sanity check - do not deploy an empty list
         run: |
           python3 -c "
@@ -65,7 +77,7 @@ jobs:
 
       - name: Sync to dist/
         run: |
-          cp output/nodes.json output/summary.json output/real_validation.json dist/output/
+          cp output/nodes.json output/summary.json output/real_validation.json output/china_check.json dist/output/
           cp sub/v2ray sub/v2ray.txt sub/clash sub/clash.yaml dist/sub/
           ls -l dist dist/output dist/sub
 
@@ -73,7 +85,7 @@ jobs:
         run: |
           git config user.name "33ai-bot"
           git config user.email "33ai-bot@users.noreply.github.com"
-          git add output/nodes.json output/summary.json output/real_validation.json sub/v2ray sub/v2ray.txt sub/clash sub/clash.yaml dist/output/nodes.json dist/output/summary.json dist/output/real_validation.json dist/sub/v2ray dist/sub/v2ray.txt dist/sub/clash dist/sub/clash.yaml
+          git add output/nodes.json output/summary.json output/real_validation.json output/china_check.json sub/v2ray sub/v2ray.txt sub/clash sub/clash.yaml dist/output/nodes.json dist/output/summary.json dist/output/real_validation.json dist/output/china_check.json dist/sub/v2ray dist/sub/v2ray.txt dist/sub/clash dist/sub/clash.yaml
           KEPT=$(python3 -c "import json; print(len(json.load(open('output/nodes.json'))))")
           git diff --cached --quiet && echo "no changes to commit" || git commit -m "validated list: $KEPT nodes $(date -u +%Y-%m-%dT%H:%M:%SZ)"
           git push origin main
