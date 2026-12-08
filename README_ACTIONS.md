@@ -16,42 +16,30 @@
 跑，拨号阶段就是假的，测出来的通过率没有任何意义。GitHub Actions
 的 runner 有真实网络，sing-box 才能真正握手、真正拉外国网站。
 
-## 需要 boss 动手的两件事（醒后做，共约 5 分钟）
+## 需要 boss 动手的两件事（2026-11-29 更新：都已做完）
+
+> **2026-11-29 更新：以下两件都已做完，不用再做了。**仓库已建（yanyuol/33ai-nodes），Actions 已跑通；而且工作流已改成“只验证 + 提交回仓库，不部署 Pages”，所以 **`CLOUDFLARE_API_TOKEN` Secret 已不再需要**，不用去 Cloudflare 后台新建 Token。部署由 Muse 定时任务从仓库拉验证名单后直传。
 
 ### 1. 建仓库并把代码推上去
 
-本机没有 GitHub 登录（`gh auth status` 未登录），推不了库。boss 在
-浏览器里做：
+~~本机没有 GitHub 登录（`gh auth status` 未登录），推不了库。~~已接通（账号 yanyuol），仓库 yanyuol/33ai-nodes 已建并推了全部文件。
 
-```bash
-gh auth login        # 按提示登录 GitHub（浏览器里完成）
-gh repo create 33ai-nodes --public --source=. --remote=origin --push
-```
+### 2. 在 GitHub 仓库里填 Secrets
 
-仓库名可以换，叫什么都行。推的内容就是 `~/workspace/free-nodes/` 整个
-目录（已包含 fetch_nodes.py、validate_real.py、.github/workflows/
-validate.yml、index.html、dist/ 等）。注意不要把任何 Token 写进仓库。
-
-### 2. 在 GitHub 仓库里填两个 Secrets
-
-仓库页面 → Settings → Secrets and variables → Actions → New repository secret：
-
-| Secret 名 | 值 | 说明 |
-|---|---|---|
-| `CLOUDFLARE_API_TOKEN` | 新建一个 Token | Cloudflare 后台 → My Profile → API Tokens → Create Token → Custom Token，权限 **Account → Cloudflare Pages → Edit**，只给这一个权限就够。**保险库里的 Token 导不出来**，必须在 Cloudflare 后台新建一个填进来，不要把旧 Token 贴到聊天里 |
-| `CLOUDFLARE_ACCOUNT_ID` | `d1d5ad38d5ab88d46f5b3cb491bce896` | Account ID 是公开标识符，不是密钥，直接贴这个值 |
+只需要 `CLOUDFLARE_ACCOUNT_ID`（已填，`d1d5ad38d5ab88d46f5b3cb491bce896`）。`CLOUDFLARE_API_TOKEN` 不再需要。
 
 ## 推上去之后会自动发生什么
 
 - `.github/workflows/validate.yml` 每小时整点跑一次，也可以手动点 Run workflow。
 - 每轮：`fetch_nodes.py` 重新抓 12 个源并全量初筛 → 下载最新 sing-box →
   `validate_real.py`（20 并发）逐个节点拉 google.com + youtube.com，
-  两个都 200 才保留 → 同步到 dist/ → `wrangler pages deploy` 推到
-  Pages → curl 验线上 nodes.json 条数和本地一致。
-- 一轮约 5–10 分钟（538 个节点，20 并发，每个节点两次 12 秒超时）。
-- 如果真验证一轮 0 个通过，工作流会主动失败、**不部署空站**，旧站继续
+  两个都 200 才保留 → **`china_check.py`（ping.pe 中国大陆 13 个探针
+  TCP 检查，≥2 个通才保留；端口不限 443）** → 同步到 dist/ →
+  提交回仓库（不部署 Pages；部署由 Muse 定时任务从仓库拉名单后直传）。
+- 一轮约 15–20 分钟（真验证约 10 分钟 + 中国侧检查约 5–10 分钟，串行）。
+- 如果真验证或中国侧检查一轮 0 个通过，工作流会主动失败、**不部署空站**，旧站继续
   在线；失败原因在 Actions 日志里，`output/real_validation.json` 有
-  逐节点的失败原因。
+  逐节点的失败原因，`output/china_check.json` 有逐节点中国探针明细。
 - 通过数预计会比 538 少：HTTP 初筛通过的不一定真能代理，ss 节点在
   初筛里几乎全灭（不讲 HTTP），但在真验证里 ss 是能正常代理的，
   所以真验证也可能把一部分初筛漏掉的节点捞回来——前提是它们在
@@ -63,10 +51,12 @@ validate.yml、index.html、dist/ 等）。注意不要把任何 Token 写进仓
 | 文件 | 作用 |
 |---|---|
 | `validate_real.py` | 真代理验证脚本：链接 → sing-box outbound → 逐个拉 Google/YouTube → 只保留通过的，重写 nodes.json / 订阅 / clash.yaml |
-| `.github/workflows/validate.yml` | 每小时 Actions 流程：抓取 → 装 sing-box → 真验证 → 部署 Pages → 验线上 |
+| `china_check.py` | 中国侧可达检查：ping.pe 13 个中国大陆探针 TCP 检查，≥2 个通才保留（端口不限 443）；追加 china_* 字段，写 output/china_check.json。TCP 通 ≠ VLESS 握手一定能过墙，最终以 boss 在中国自己电脑上的实测为准 |
+| `.github/workflows/validate.yml` | 每 2 小时 Actions 流程：抓取 → 装 sing-box → 真验证 → 中国侧检查 → 提交回仓库（不部署 Pages） |
 | `fetch_nodes.py` | 抓取 + HTTP 初筛（已在跑，每小时 Muse 定时任务也在用它） |
 | `deploy_pages.py` | 不用 wrangler 的 Pages 直传部署（存库 Token，Muse 定时任务用） |
 | `output/real_validation.json` | 真验证跑完才有：逐节点结果（google/youtube 状态码、延迟、出口 IP、失败原因） |
+| `output/china_check.json` | 中国侧检查跑完才有：逐节点 13 个中国大陆探针的 TCP 通断与延迟（2026-12-08 新增） |
 
 ## 本地能验什么、不能验什么
 
