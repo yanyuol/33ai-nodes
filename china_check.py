@@ -359,6 +359,7 @@ def main():
         summary["china_ok"] = len(kept_nodes)
         summary["china_rate"] = round(len(kept_nodes) / max(1, len(results)) * 100, 1)
         summary["china_min_probes"] = args.min_china_ok
+        summary["sub_nodes"] = len(kept_nodes)
         summary["china_probe"] = ("ping.pe TCP check from 13 mainland China probes; "
                                   "TCP pass != VLESS handshake pass (see china_check.json)")
         with open(summary_path, "w", encoding="utf-8") as f:
