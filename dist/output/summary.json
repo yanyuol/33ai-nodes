@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-08 23:58:47 UTC",
-  "total": 12154,
-  "deduped": 5634,
-  "sample": 5634,
-  "ok": 1182,
-  "rate": 21.0,
+  "updated": "2026-12-09 02:00:00 UTC",
+  "total": 12160,
+  "deduped": 5622,
+  "sample": 5622,
+  "ok": 1154,
+  "rate": 20.5,
   "proto": {
-    "vless": 1497,
-    "vmess": 4720,
-    "trojan": 1886,
-    "ss": 4051
+    "vless": 1517,
+    "vmess": 4734,
+    "trojan": 1860,
+    "ss": 4049
   },
   "sources": {
     "free18/v2ray:v.txt": {
       "ok": true,
-      "lines": 235,
-      "parsed": 193,
+      "lines": 247,
+      "parsed": 174,
       "via": "jsDelivr",
-      "bytes": 85197
+      "bytes": 87765
     },
     "Pawdroid/Free-servers:sub": {
       "ok": true,
       "lines": 11,
       "parsed": 11,
       "via": "jsDelivr",
-      "bytes": 2880
+      "bytes": 3688
     },
     "ermaozi/get_subscribe:subscribe/v2ray.txt": {
       "ok": true,
-      "lines": 388,
-      "parsed": 283,
+      "lines": 431,
+      "parsed": 308,
       "via": "jsDelivr",
-      "bytes": 71779
+      "bytes": 74107
     },
     "mahdibland/V2RayAggregator:sub/sub_merge.txt": {
       "ok": true,
@@ -115,13 +115,13 @@
     }
   },
   "unvalidated_fallback": false,
-  "sub_nodes": 19,
-  "real_tested": 1182,
-  "real_ok": 33,
-  "real_rate": 2.8,
-  "china_tested": 33,
-  "china_ok": 19,
-  "china_rate": 57.6,
+  "sub_nodes": 11,
+  "real_tested": 1154,
+  "real_ok": 22,
+  "real_rate": 1.9,
+  "china_tested": 22,
+  "china_ok": 11,
+  "china_rate": 50.0,
   "china_min_probes": 2,
   "china_probe": "ping.pe TCP check from 13 mainland China probes; TCP pass != VLESS handshake pass (see china_check.json)"
 }

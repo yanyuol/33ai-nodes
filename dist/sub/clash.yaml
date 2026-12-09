@@ -16,7 +16,7 @@ proxies:
     path: /
     headers:
       Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-- name: 🇸🇬 新加坡-SG-13
+- name: 🇸🇬 新加坡-SG-15
   type: vless
   server: www.gov.se
   port: 8080
@@ -28,31 +28,21 @@ proxies:
     path: /
     headers:
       Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-- name: 🇺🇸 美国-US-208
-  type: vless
-  server: www.hcaptcha.com
-  port: 80
-  uuid: 33ad0b97-01c5-48b0-8530-440b90e756aa
+- name: 🇺🇸 美国-US-115
+  type: vmess
+  server: 104.19.40.211
+  port: 8880
+  uuid: 57e0cb4d-eae5-48ec-8091-149dc2b309e0
+  alterId: 0
+  cipher: auto
   tls: false
-  servername: www.hcaptcha.com
+  servername: 104.19.40.211
   network: ws
   ws-opts:
-    path: /ZSwEHuFy9lC7zgDp
+    path: /d/65dd503.TG.WangCai2.WangCai_8:107690
     headers:
-      Host: worker3.faniw6556.workers.dev
-- name: 🇺🇸 美国-US-186
-  type: vless
-  server: 104.20.0.89
-  port: 2053
-  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
-  tls: true
-  servername: farsnewsir.pages.dev
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: farsnewsir.pages.dev
-- name: 🇧🇷 巴西-BR-10
+      Host: 104.19.40.211
+- name: 🇧🇷 巴西-BR-11
   type: vless
   server: 188.114.96.9
   port: 443
@@ -64,33 +54,19 @@ proxies:
     path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj
     headers:
       Host: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
-- name: 🇨🇦 加拿大-CA-137
-  type: vmess
-  server: 172.67.191.240
-  port: 80
-  uuid: 92eb32af-ec3c-40d4-ab83-c3df80af64af
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: 172.67.191.240
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 172.67.191.240
-- name: 🇧🇷 巴西-BR-04
+- name: 🇺🇸 美国-US-396
   type: vless
-  server: 188.114.97.6
+  server: mild-wolf.nyc.boxd.sh
   port: 443
-  uuid: 1043634e-8d9d-4736-83fa-f14ddc9d464c
+  uuid: c8cd6460-ca0d-4d73-875b-abf6e7cf436e
   tls: true
-  servername: dfsuporte.garena.com.ex33r.eu.cc
+  servername: mild-wolf.nyc.boxd.sh
   network: ws
   ws-opts:
-    path: /id-amz
+    path: /api
     headers:
-      Host: dfsuporte.garena.com.ex33r.eu.cc
-- name: 🇺🇸 美国-US-324
+      Host: mild-wolf.nyc.boxd.sh
+- name: 🇺🇸 美国-US-387
   type: vless
   server: tether.dev
   port: 443
@@ -102,47 +78,9 @@ proxies:
     path: /sync
     headers:
       Host: xtdp.akaram-5624-cba.workers.dev
-- name: 🇳🇱 荷兰-NL-10
-  type: vless
-  server: 107.189.17.141
-  port: 443
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-  tls: true
-  servername: app-base-njw3ky.pages.dev
-  network: ws
-  ws-opts:
-    path: /ws?ip=107.189.17.141:443
-    headers:
-      Host: app-base-njw3ky.pages.dev
-- name: 🇳🇱 荷兰-NL-04
-  type: vless
-  server: 107.189.22.25
-  port: 443
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-  tls: true
-  servername: app-base-njw3ky.pages.dev
-  network: ws
-  ws-opts:
-    path: /ws?ip=107.189.22.25:443fp=chrome
-    headers:
-      Host: app-base-njw3ky.pages.dev
-- name: 🇺🇸 美国-US-174
+- name: 🇺🇸 美国-US-176
   type: vmess
-  server: chatgpt.com
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 🇺🇸 美国-US-121
-  type: vmess
-  server: 141.193.213.21
+  server: 141.193.213.20
   port: 8443
   uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
   alterId: 0
@@ -154,7 +92,19 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-283
+- name: 🇺🇸 美国-US-148
+  type: vless
+  server: 170.114.52.2
+  port: 443
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-271
   type: vmess
   server: news.zoom.us
   port: 8443
@@ -168,63 +118,23 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-134
-  type: trojan
-  server: 104.18.152.77
-  port: 443
-  password: humanity
-  sni: www.ignitelimit.com
-- name: 🇺🇸 美国-US-109
-  type: vless
-  server: 104.18.37.228
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  tls: false
-  servername: 104.18.37.228
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇺🇸 美国-US-130
-  type: vless
-  server: 104.17.158.168
-  port: 443
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  tls: true
-  servername: senflarelink-node-7mofj4.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: senflarelink-node-7mofj4.pages.dev
-- name: 🇨🇿 捷克-CZ-03
-  type: vless
-  server: 195.133.65.232
-  port: 443
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-  tls: true
-  servername: vp58.cc.cd
-  network: ws
-  ws-opts:
-    path: /Telegram🇨🇳+@VPNine1
-    headers:
-      Host: vp58.cc.cd
-- name: 🇺🇸 美国-US-173
-  type: vless
-  server: 170.114.52.2
-  port: 443
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-150
+- name: 🇺🇸 美国-US-168
   type: vmess
-  server: 141.193.213.20
+  server: chatgpt.com
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🇺🇸 美国-US-174
+  type: vmess
+  server: 141.193.213.21
   port: 8443
   uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
   alterId: 0
@@ -241,24 +151,16 @@ proxy-groups:
   type: url-test
   proxies: &id001
   - 🇸🇬 新加坡-SG-01
-  - 🇸🇬 新加坡-SG-13
-  - 🇺🇸 美国-US-208
-  - 🇺🇸 美国-US-186
-  - 🇧🇷 巴西-BR-10
-  - 🇨🇦 加拿大-CA-137
-  - 🇧🇷 巴西-BR-04
-  - 🇺🇸 美国-US-324
-  - 🇳🇱 荷兰-NL-10
-  - 🇳🇱 荷兰-NL-04
+  - 🇸🇬 新加坡-SG-15
+  - 🇺🇸 美国-US-115
+  - 🇧🇷 巴西-BR-11
+  - 🇺🇸 美国-US-396
+  - 🇺🇸 美国-US-387
+  - 🇺🇸 美国-US-176
+  - 🇺🇸 美国-US-148
+  - 🇺🇸 美国-US-271
+  - 🇺🇸 美国-US-168
   - 🇺🇸 美国-US-174
-  - 🇺🇸 美国-US-121
-  - 🇺🇸 美国-US-283
-  - 🇺🇸 美国-US-134
-  - 🇺🇸 美国-US-109
-  - 🇺🇸 美国-US-130
-  - 🇨🇿 捷克-CZ-03
-  - 🇺🇸 美国-US-173
-  - 🇺🇸 美国-US-150
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -274,23 +176,15 @@ proxy-groups:
   - 故障转移
   - DIRECT
   - 🇸🇬 新加坡-SG-01
-  - 🇸🇬 新加坡-SG-13
-  - 🇺🇸 美国-US-208
-  - 🇺🇸 美国-US-186
-  - 🇧🇷 巴西-BR-10
-  - 🇨🇦 加拿大-CA-137
-  - 🇧🇷 巴西-BR-04
-  - 🇺🇸 美国-US-324
-  - 🇳🇱 荷兰-NL-10
-  - 🇳🇱 荷兰-NL-04
+  - 🇸🇬 新加坡-SG-15
+  - 🇺🇸 美国-US-115
+  - 🇧🇷 巴西-BR-11
+  - 🇺🇸 美国-US-396
+  - 🇺🇸 美国-US-387
+  - 🇺🇸 美国-US-176
+  - 🇺🇸 美国-US-148
+  - 🇺🇸 美国-US-271
+  - 🇺🇸 美国-US-168
   - 🇺🇸 美国-US-174
-  - 🇺🇸 美国-US-121
-  - 🇺🇸 美国-US-283
-  - 🇺🇸 美国-US-134
-  - 🇺🇸 美国-US-109
-  - 🇺🇸 美国-US-130
-  - 🇨🇿 捷克-CZ-03
-  - 🇺🇸 美国-US-173
-  - 🇺🇸 美国-US-150
 rules:
 - MATCH,PROXY
