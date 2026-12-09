@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-09 03:58:32 UTC",
-  "total": 12154,
-  "deduped": 5630,
-  "sample": 5630,
-  "ok": 1157,
+  "updated": "2026-12-09 05:57:48 UTC",
+  "total": 12135,
+  "deduped": 5624,
+  "sample": 5624,
+  "ok": 1161,
   "rate": 20.6,
   "proto": {
-    "vless": 1527,
-    "vmess": 4734,
-    "trojan": 1862,
-    "ss": 4031
+    "vless": 1476,
+    "vmess": 4731,
+    "trojan": 1877,
+    "ss": 4051
   },
   "sources": {
     "free18/v2ray:v.txt": {
@@ -24,14 +24,14 @@
       "lines": 11,
       "parsed": 11,
       "via": "jsDelivr",
-      "bytes": 3688
+      "bytes": 2880
     },
     "ermaozi/get_subscribe:subscribe/v2ray.txt": {
       "ok": true,
-      "lines": 431,
-      "parsed": 308,
+      "lines": 388,
+      "parsed": 283,
       "via": "jsDelivr",
-      "bytes": 74107
+      "bytes": 71779
     },
     "mahdibland/V2RayAggregator:sub/sub_merge.txt": {
       "ok": true,
@@ -50,10 +50,10 @@
     },
     "lanzm/MetaFetch:list.txt": {
       "ok": true,
-      "lines": 221,
-      "parsed": 217,
+      "lines": 227,
+      "parsed": 224,
       "via": "jsDelivr",
-      "bytes": 48759
+      "bytes": 48981
     },
     "anaer/Sub:clash.yaml": {
       "ok": true,
@@ -65,10 +65,10 @@
     },
     "chengaopan/AutoMergePublicNodes:list.yml": {
       "ok": true,
-      "lines": 9324,
-      "parsed": 91,
+      "lines": 9326,
+      "parsed": 90,
       "via": "jsDelivr",
-      "bytes": 426067,
+      "bytes": 425801,
       "format": "yaml"
     },
     "peasoft/NoMoreWalls:list.yml": {
@@ -115,13 +115,13 @@
     }
   },
   "unvalidated_fallback": false,
-  "sub_nodes": 16,
-  "real_tested": 1157,
-  "real_ok": 32,
-  "real_rate": 2.8,
-  "china_tested": 32,
-  "china_ok": 16,
-  "china_rate": 50.0,
+  "sub_nodes": 12,
+  "real_tested": 1161,
+  "real_ok": 27,
+  "real_rate": 2.3,
+  "china_tested": 27,
+  "china_ok": 12,
+  "china_rate": 44.4,
   "china_min_probes": 2,
   "china_probe": "ping.pe TCP check from 13 mainland China probes; TCP pass != VLESS handshake pass (see china_check.json)"
 }
