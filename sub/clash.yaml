@@ -4,7 +4,43 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国-US-119
+- name: 🇸🇬 新加坡-SG-01
+  type: vless
+  server: 104.26.13.31
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  tls: false
+  servername: ip.sb
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+- name: 🇸🇬 新加坡-SG-13
+  type: vless
+  server: www.gov.se
+  port: 8080
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  tls: false
+  servername: www.gov.se
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+- name: 🇺🇸 美国-US-208
+  type: vless
+  server: www.hcaptcha.com
+  port: 80
+  uuid: 33ad0b97-01c5-48b0-8530-440b90e756aa
+  tls: false
+  servername: www.hcaptcha.com
+  network: ws
+  ws-opts:
+    path: /ZSwEHuFy9lC7zgDp
+    headers:
+      Host: worker3.faniw6556.workers.dev
+- name: 🇺🇸 美国-US-186
   type: vless
   server: 104.20.0.89
   port: 2053
@@ -16,61 +52,81 @@ proxies:
     path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
       Host: farsnewsir.pages.dev
-- name: 🇺🇸 美国-US-257
-  type: vmess
-  server: news.zoom.us
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-152
+- name: 🇧🇷 巴西-BR-10
   type: vless
-  server: 170.114.52.2
+  server: 188.114.96.9
   port: 443
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  uuid: 2e305ebe-f6e6-4689-b32f-cd04ab5ff541
   tls: true
-  servername: matrix.phonicsindia.mobi
+  servername: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
   network: ws
   ws-opts:
-    path: /
+    path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj
     headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-106
+      Host: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
+- name: 🇨🇦 加拿大-CA-137
   type: vmess
-  server: 141.193.213.20
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  server: 172.67.191.240
+  port: 80
+  uuid: 92eb32af-ec3c-40d4-ab83-c3df80af64af
   alterId: 0
   cipher: auto
-  tls: true
-  servername: matrix.phonicsindia.mobi
+  tls: false
+  servername: 172.67.191.240
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-179
-  type: vmess
-  server: 141.193.213.21
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
+      Host: 172.67.191.240
+- name: 🇧🇷 巴西-BR-04
+  type: vless
+  server: 188.114.97.6
+  port: 443
+  uuid: 1043634e-8d9d-4736-83fa-f14ddc9d464c
   tls: true
-  servername: matrix.phonicsindia.mobi
+  servername: dfsuporte.garena.com.ex33r.eu.cc
   network: ws
   ws-opts:
-    path: /
+    path: /id-amz
     headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-212
+      Host: dfsuporte.garena.com.ex33r.eu.cc
+- name: 🇺🇸 美国-US-324
+  type: vless
+  server: tether.dev
+  port: 443
+  uuid: dd2525ab-e5b7-58c4-a9b4-511100000000
+  tls: true
+  servername: xtdp.akaram-5624-cba.workers.dev
+  network: ws
+  ws-opts:
+    path: /sync
+    headers:
+      Host: xtdp.akaram-5624-cba.workers.dev
+- name: 🇳🇱 荷兰-NL-10
+  type: vless
+  server: 107.189.17.141
+  port: 443
+  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+  tls: true
+  servername: app-base-njw3ky.pages.dev
+  network: ws
+  ws-opts:
+    path: /ws?ip=107.189.17.141:443
+    headers:
+      Host: app-base-njw3ky.pages.dev
+- name: 🇳🇱 荷兰-NL-04
+  type: vless
+  server: 107.189.22.25
+  port: 443
+  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+  tls: true
+  servername: app-base-njw3ky.pages.dev
+  network: ws
+  ws-opts:
+    path: /ws?ip=107.189.22.25:443fp=chrome
+    headers:
+      Host: app-base-njw3ky.pages.dev
+- name: 🇺🇸 美国-US-174
   type: vmess
   server: chatgpt.com
   port: 8443
@@ -84,31 +140,125 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: 🇨🇦 加拿大-CA-123
+- name: 🇺🇸 美国-US-121
   type: vmess
-  server: 172.67.216.97
-  port: 2095
-  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
+  server: 141.193.213.21
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
   alterId: 0
   cipher: auto
-  tls: false
-  servername: 172.67.216.97
+  tls: true
+  servername: matrix.phonicsindia.mobi
   network: ws
   ws-opts:
-    path: /hgcefomn
+    path: /
     headers:
-      Host: 172.67.216.97
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-283
+  type: vmess
+  server: news.zoom.us
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-134
+  type: trojan
+  server: 104.18.152.77
+  port: 443
+  password: humanity
+  sni: www.ignitelimit.com
+- name: 🇺🇸 美国-US-109
+  type: vless
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  servername: 104.18.37.228
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇺🇸 美国-US-130
+  type: vless
+  server: 104.17.158.168
+  port: 443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  servername: senflarelink-node-7mofj4.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-7mofj4.pages.dev
+- name: 🇨🇿 捷克-CZ-03
+  type: vless
+  server: 195.133.65.232
+  port: 443
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  tls: true
+  servername: vp58.cc.cd
+  network: ws
+  ws-opts:
+    path: /Telegram🇨🇳+@VPNine1
+    headers:
+      Host: vp58.cc.cd
+- name: 🇺🇸 美国-US-173
+  type: vless
+  server: 170.114.52.2
+  port: 443
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-150
+  type: vmess
+  server: 141.193.213.20
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇺🇸 美国-US-119
-  - 🇺🇸 美国-US-257
-  - 🇺🇸 美国-US-152
-  - 🇺🇸 美国-US-106
-  - 🇺🇸 美国-US-179
-  - 🇺🇸 美国-US-212
-  - 🇨🇦 加拿大-CA-123
+  - 🇸🇬 新加坡-SG-01
+  - 🇸🇬 新加坡-SG-13
+  - 🇺🇸 美国-US-208
+  - 🇺🇸 美国-US-186
+  - 🇧🇷 巴西-BR-10
+  - 🇨🇦 加拿大-CA-137
+  - 🇧🇷 巴西-BR-04
+  - 🇺🇸 美国-US-324
+  - 🇳🇱 荷兰-NL-10
+  - 🇳🇱 荷兰-NL-04
+  - 🇺🇸 美国-US-174
+  - 🇺🇸 美国-US-121
+  - 🇺🇸 美国-US-283
+  - 🇺🇸 美国-US-134
+  - 🇺🇸 美国-US-109
+  - 🇺🇸 美国-US-130
+  - 🇨🇿 捷克-CZ-03
+  - 🇺🇸 美国-US-173
+  - 🇺🇸 美国-US-150
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -123,12 +273,24 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇺🇸 美国-US-119
-  - 🇺🇸 美国-US-257
-  - 🇺🇸 美国-US-152
-  - 🇺🇸 美国-US-106
-  - 🇺🇸 美国-US-179
-  - 🇺🇸 美国-US-212
-  - 🇨🇦 加拿大-CA-123
+  - 🇸🇬 新加坡-SG-01
+  - 🇸🇬 新加坡-SG-13
+  - 🇺🇸 美国-US-208
+  - 🇺🇸 美国-US-186
+  - 🇧🇷 巴西-BR-10
+  - 🇨🇦 加拿大-CA-137
+  - 🇧🇷 巴西-BR-04
+  - 🇺🇸 美国-US-324
+  - 🇳🇱 荷兰-NL-10
+  - 🇳🇱 荷兰-NL-04
+  - 🇺🇸 美国-US-174
+  - 🇺🇸 美国-US-121
+  - 🇺🇸 美国-US-283
+  - 🇺🇸 美国-US-134
+  - 🇺🇸 美国-US-109
+  - 🇺🇸 美国-US-130
+  - 🇨🇿 捷克-CZ-03
+  - 🇺🇸 美国-US-173
+  - 🇺🇸 美国-US-150
 rules:
 - MATCH,PROXY

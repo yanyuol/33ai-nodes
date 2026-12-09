@@ -1,178 +1,178 @@
 {
-  "updated": "2026-12-08 22:14:37 UTC",
+  "updated": "2026-12-09 00:18:55 UTC",
   "method": "ping.pe TCP check, 13 mainland China probes",
   "min_china_ok": 2,
   "limit": "TCP connect only: a pass means the IP:port is reachable from China, NOT that a VLESS/VMess handshake will survive the firewall (SNI RST still possible). Final check is the user testing on their own machine in China.",
   "results": [
     {
-      "target": "141.193.213.20:8443",
+      "target": "104.26.13.31:8080",
       "china": {
         "CN_5": {
           "location": "China, Chengdu",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 178.56
+          "latency_ms": 243.05
         },
         "CN_10": {
           "location": "China, Chongqing",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 176.71
+          "latency_ms": 225.92
         },
         "CN_30": {
           "location": "China, Guangzhou",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 158.13
+          "latency_ms": 180.85
         },
         "CN_100": {
           "location": "China, Nanjing",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 176.3
+          "latency_ms": 182.34
         },
         "CN_102": {
           "location": "China, Jiangsu",
           "isp": "China Telecom",
           "ok": true,
-          "latency_ms": 145.78
+          "latency_ms": 194.91
         },
         "CN_104": {
           "location": "China, Jiangsu",
           "isp": "China Mobile",
           "ok": true,
-          "latency_ms": 248.69
+          "latency_ms": 186.04
         },
         "CN_105": {
           "location": "China, Jiangsu",
           "isp": "China Unicom",
           "ok": true,
-          "latency_ms": 187.0
+          "latency_ms": 206.3
         },
         "CN_112": {
           "location": "China, Lishui",
           "isp": "China Telecom",
           "ok": true,
-          "latency_ms": 144.58
+          "latency_ms": 218.86
         },
         "CN_113": {
           "location": "China, Lishui",
           "isp": "China Unicom",
           "ok": true,
-          "latency_ms": 191.54
+          "latency_ms": 184.79
         },
         "CN_115": {
           "location": "China, Lishui",
           "isp": "China Mobile",
           "ok": true,
-          "latency_ms": 212.87
+          "latency_ms": 184.22
         },
         "CN_160": {
           "location": "China, Qingdao",
           "isp": "Aliyun",
           "ok": true,
-          "latency_ms": 197.42
+          "latency_ms": 194.29
         },
         "CN_210": {
           "location": "China, Shanghai",
           "isp": "Aliyun",
           "ok": true,
-          "latency_ms": 169.33
+          "latency_ms": 162.44
         },
         "CN_930": {
           "location": "China, Shanghai",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 135.18
+          "latency_ms": 163.7
         }
       },
       "china_ok": 13,
       "china_total": 13,
-      "global_ok": 170,
+      "global_ok": 168,
       "global_total": 170,
       "index": 0,
-      "name": "🇺🇸 美国-US-106"
+      "name": "🇸🇬 新加坡-SG-01"
     },
     {
-      "target": "104.20.0.89:2053",
+      "target": "172.67.191.240:80",
       "china": {
         "CN_5": {
           "location": "China, Chengdu",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 233.58
+          "latency_ms": 200.26
         },
         "CN_10": {
           "location": "China, Chongqing",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 201.26
+          "latency_ms": 178.93
         },
         "CN_30": {
           "location": "China, Guangzhou",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 193.08
+          "latency_ms": 190.06
         },
         "CN_100": {
           "location": "China, Nanjing",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 194.2
+          "latency_ms": 205.77
         },
         "CN_102": {
           "location": "China, Jiangsu",
           "isp": "China Telecom",
           "ok": true,
-          "latency_ms": 193.52
+          "latency_ms": 215.88
         },
         "CN_104": {
           "location": "China, Jiangsu",
           "isp": "China Mobile",
           "ok": true,
-          "latency_ms": 188.74
+          "latency_ms": 190.1
         },
         "CN_105": {
           "location": "China, Jiangsu",
           "isp": "China Unicom",
           "ok": true,
-          "latency_ms": 192.1
+          "latency_ms": 194.64
         },
         "CN_112": {
           "location": "China, Lishui",
           "isp": "China Telecom",
           "ok": true,
-          "latency_ms": 199.14
+          "latency_ms": 225.21
         },
         "CN_113": {
           "location": "China, Lishui",
           "isp": "China Unicom",
           "ok": true,
-          "latency_ms": 185.06
+          "latency_ms": 173.91
         },
         "CN_115": {
           "location": "China, Lishui",
           "isp": "China Mobile",
           "ok": true,
-          "latency_ms": 199.34
+          "latency_ms": 188.23
         },
         "CN_160": {
           "location": "China, Qingdao",
           "isp": "Aliyun",
           "ok": true,
-          "latency_ms": 195.66
+          "latency_ms": 198.28
         },
         "CN_210": {
           "location": "China, Shanghai",
           "isp": "Aliyun",
           "ok": true,
-          "latency_ms": 198.7
+          "latency_ms": 217.99
         },
         "CN_930": {
           "location": "China, Shanghai",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 159.89
+          "latency_ms": 223.61
         }
       },
       "china_ok": 13,
@@ -180,88 +180,88 @@
       "global_ok": 170,
       "global_total": 170,
       "index": 1,
-      "name": "🇺🇸 美国-US-119"
+      "name": "🇨🇦 加拿大-CA-137"
     },
     {
-      "target": "170.114.52.2:443",
+      "target": "104.18.37.228:8080",
       "china": {
         "CN_5": {
           "location": "China, Chengdu",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 182.04
+          "latency_ms": 76.91
         },
         "CN_10": {
           "location": "China, Chongqing",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 187.05
+          "latency_ms": 66.61
         },
         "CN_30": {
           "location": "China, Guangzhou",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 156.39
+          "latency_ms": 47.64
         },
         "CN_100": {
           "location": "China, Nanjing",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 141.03
+          "latency_ms": 68.0
         },
         "CN_102": {
           "location": "China, Jiangsu",
           "isp": "China Telecom",
           "ok": true,
-          "latency_ms": 164.4
+          "latency_ms": 68.53
         },
         "CN_104": {
           "location": "China, Jiangsu",
           "isp": "China Mobile",
           "ok": true,
-          "latency_ms": 183.84
+          "latency_ms": 186.39
         },
         "CN_105": {
           "location": "China, Jiangsu",
           "isp": "China Unicom",
           "ok": true,
-          "latency_ms": 186.14
+          "latency_ms": 194.73
         },
         "CN_112": {
           "location": "China, Lishui",
           "isp": "China Telecom",
           "ok": true,
-          "latency_ms": 142.8
+          "latency_ms": 66.27
         },
         "CN_113": {
           "location": "China, Lishui",
           "isp": "China Unicom",
           "ok": true,
-          "latency_ms": 183.53
+          "latency_ms": 192.16
         },
         "CN_115": {
           "location": "China, Lishui",
           "isp": "China Mobile",
           "ok": true,
-          "latency_ms": 181.39
+          "latency_ms": 185.35
         },
         "CN_160": {
           "location": "China, Qingdao",
           "isp": "Aliyun",
           "ok": true,
-          "latency_ms": 190.28
+          "latency_ms": 179.79
         },
         "CN_210": {
           "location": "China, Shanghai",
           "isp": "Aliyun",
           "ok": true,
-          "latency_ms": 164.76
+          "latency_ms": 64.56
         },
         "CN_930": {
           "location": "China, Shanghai",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 135.23
+          "latency_ms": 60.6
         }
       },
       "china_ok": 13,
@@ -269,96 +269,96 @@
       "global_ok": 170,
       "global_total": 170,
       "index": 2,
-      "name": "🇺🇸 美国-US-152"
+      "name": "🇺🇸 美国-US-109"
     },
     {
-      "target": "172.67.216.97:2095",
+      "target": "188.114.97.6:443",
       "china": {
         "CN_5": {
           "location": "China, Chengdu",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 234.78
+          "latency_ms": 222.21
         },
         "CN_10": {
           "location": "China, Chongqing",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 220.12
+          "latency_ms": 179.09
         },
         "CN_30": {
           "location": "China, Guangzhou",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 171.86
+          "latency_ms": 184.08
         },
         "CN_100": {
           "location": "China, Nanjing",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 249.43
+          "latency_ms": 206.74
         },
         "CN_102": {
           "location": "China, Jiangsu",
           "isp": "China Telecom",
           "ok": true,
-          "latency_ms": 191.91
+          "latency_ms": 240.03
         },
         "CN_104": {
           "location": "China, Jiangsu",
           "isp": "China Mobile",
           "ok": true,
-          "latency_ms": 244.6
+          "latency_ms": 190.5
         },
         "CN_105": {
           "location": "China, Jiangsu",
           "isp": "China Unicom",
           "ok": true,
-          "latency_ms": 199.01
+          "latency_ms": 178.25
         },
         "CN_112": {
           "location": "China, Lishui",
           "isp": "China Telecom",
           "ok": true,
-          "latency_ms": 229.93
+          "latency_ms": 173.87
         },
         "CN_113": {
           "location": "China, Lishui",
           "isp": "China Unicom",
           "ok": true,
-          "latency_ms": 172.88
+          "latency_ms": 175.2
         },
         "CN_115": {
           "location": "China, Lishui",
           "isp": "China Mobile",
           "ok": true,
-          "latency_ms": 248.82
+          "latency_ms": 196.64
         },
         "CN_160": {
           "location": "China, Qingdao",
           "isp": "Aliyun",
           "ok": true,
-          "latency_ms": 200.84
+          "latency_ms": 200.19
         },
         "CN_210": {
           "location": "China, Shanghai",
           "isp": "Aliyun",
           "ok": true,
-          "latency_ms": 193.55
+          "latency_ms": 229.32
         },
         "CN_930": {
           "location": "China, Shanghai",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 220.8
+          "latency_ms": 236.31
         }
       },
       "china_ok": 13,
       "china_total": 13,
-      "global_ok": 170,
+      "global_ok": 169,
       "global_total": 170,
       "index": 3,
-      "name": "🇨🇦 加拿大-CA-123"
+      "name": "🇧🇷 巴西-BR-04"
     },
     {
       "target": "141.193.213.21:8443",
@@ -367,79 +367,79 @@
           "location": "China, Chengdu",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 205.91
+          "latency_ms": 311.26
         },
         "CN_10": {
           "location": "China, Chongqing",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 166.75
+          "latency_ms": 279.84
         },
         "CN_30": {
           "location": "China, Guangzhou",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 157.25
+          "latency_ms": 271.34
         },
         "CN_100": {
           "location": "China, Nanjing",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 162.77
+          "latency_ms": 1259.16
         },
         "CN_102": {
           "location": "China, Jiangsu",
           "isp": "China Telecom",
           "ok": true,
-          "latency_ms": 181.43
+          "latency_ms": 2285.21
         },
         "CN_104": {
           "location": "China, Jiangsu",
           "isp": "China Mobile",
           "ok": true,
-          "latency_ms": 160.4
+          "latency_ms": 163.59
         },
         "CN_105": {
           "location": "China, Jiangsu",
           "isp": "China Unicom",
           "ok": true,
-          "latency_ms": 184.29
+          "latency_ms": 184.99
         },
         "CN_112": {
           "location": "China, Lishui",
           "isp": "China Telecom",
           "ok": true,
-          "latency_ms": 143.59
+          "latency_ms": 256.3
         },
         "CN_113": {
           "location": "China, Lishui",
           "isp": "China Unicom",
           "ok": true,
-          "latency_ms": 171.76
+          "latency_ms": 184.4
         },
         "CN_115": {
           "location": "China, Lishui",
           "isp": "China Mobile",
           "ok": true,
-          "latency_ms": 248.51
+          "latency_ms": 250.49
         },
         "CN_160": {
           "location": "China, Qingdao",
           "isp": "Aliyun",
           "ok": true,
-          "latency_ms": 197.09
+          "latency_ms": 192.3
         },
         "CN_210": {
           "location": "China, Shanghai",
           "isp": "Aliyun",
           "ok": true,
-          "latency_ms": 165.89
+          "latency_ms": 166.0
         },
         "CN_930": {
           "location": "China, Shanghai",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 136.57
+          "latency_ms": 2310.12
         }
       },
       "china_ok": 13,
@@ -447,7 +447,452 @@
       "global_ok": 166,
       "global_total": 170,
       "index": 4,
-      "name": "🇺🇸 美国-US-179"
+      "name": "🇺🇸 美国-US-121"
+    },
+    {
+      "target": "104.17.158.168:443",
+      "china": {
+        "CN_10": {
+          "location": "China, Chongqing",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 323.48
+        },
+        "CN_30": {
+          "location": "China, Guangzhou",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 268.76
+        },
+        "CN_100": {
+          "location": "China, Nanjing",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 243.46
+        },
+        "CN_102": {
+          "location": "China, Jiangsu",
+          "isp": "China Telecom",
+          "ok": true,
+          "latency_ms": 294.58
+        },
+        "CN_104": {
+          "location": "China, Jiangsu",
+          "isp": "China Mobile",
+          "ok": true,
+          "latency_ms": 48.5
+        },
+        "CN_105": {
+          "location": "China, Jiangsu",
+          "isp": "China Unicom",
+          "ok": true,
+          "latency_ms": 190.3
+        },
+        "CN_112": {
+          "location": "China, Lishui",
+          "isp": "China Telecom",
+          "ok": true,
+          "latency_ms": 251.62
+        },
+        "CN_113": {
+          "location": "China, Lishui",
+          "isp": "China Unicom",
+          "ok": true,
+          "latency_ms": 141.59
+        },
+        "CN_115": {
+          "location": "China, Lishui",
+          "isp": "China Mobile",
+          "ok": true,
+          "latency_ms": 40.63
+        },
+        "CN_160": {
+          "location": "China, Qingdao",
+          "isp": "Aliyun",
+          "ok": true,
+          "latency_ms": 168.98
+        },
+        "CN_210": {
+          "location": "China, Shanghai",
+          "isp": "Aliyun",
+          "ok": true,
+          "latency_ms": 167.82
+        },
+        "CN_930": {
+          "location": "China, Shanghai",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 236.56
+        },
+        "CN_5": {
+          "location": "China, Chengdu",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        }
+      },
+      "china_ok": 12,
+      "china_total": 13,
+      "global_ok": 169,
+      "global_total": 170,
+      "index": 5,
+      "name": "🇺🇸 美国-US-130"
+    },
+    {
+      "target": "104.18.152.77:443",
+      "china": {
+        "CN_5": {
+          "location": "China, Chengdu",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 291.34
+        },
+        "CN_10": {
+          "location": "China, Chongqing",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 1258.35
+        },
+        "CN_30": {
+          "location": "China, Guangzhou",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 264.09
+        },
+        "CN_100": {
+          "location": "China, Nanjing",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 266.41
+        },
+        "CN_102": {
+          "location": "China, Jiangsu",
+          "isp": "China Telecom",
+          "ok": true,
+          "latency_ms": 261.29
+        },
+        "CN_104": {
+          "location": "China, Jiangsu",
+          "isp": "China Mobile",
+          "ok": true,
+          "latency_ms": 194.89
+        },
+        "CN_105": {
+          "location": "China, Jiangsu",
+          "isp": "China Unicom",
+          "ok": true,
+          "latency_ms": 194.74
+        },
+        "CN_112": {
+          "location": "China, Lishui",
+          "isp": "China Telecom",
+          "ok": true,
+          "latency_ms": 1287.95
+        },
+        "CN_113": {
+          "location": "China, Lishui",
+          "isp": "China Unicom",
+          "ok": true,
+          "latency_ms": 184.51
+        },
+        "CN_115": {
+          "location": "China, Lishui",
+          "isp": "China Mobile",
+          "ok": true,
+          "latency_ms": 200.81
+        },
+        "CN_160": {
+          "location": "China, Qingdao",
+          "isp": "Aliyun",
+          "ok": true,
+          "latency_ms": 189.46
+        },
+        "CN_210": {
+          "location": "China, Shanghai",
+          "isp": "Aliyun",
+          "ok": true,
+          "latency_ms": 168.09
+        },
+        "CN_930": {
+          "location": "China, Shanghai",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 245.02
+        }
+      },
+      "china_ok": 13,
+      "china_total": 13,
+      "global_ok": 170,
+      "global_total": 170,
+      "index": 6,
+      "name": "🇺🇸 美国-US-134"
+    },
+    {
+      "target": "141.193.213.20:8443",
+      "china": {
+        "CN_5": {
+          "location": "China, Chengdu",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 289.1
+        },
+        "CN_30": {
+          "location": "China, Guangzhou",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 265.25
+        },
+        "CN_100": {
+          "location": "China, Nanjing",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 1277.49
+        },
+        "CN_102": {
+          "location": "China, Jiangsu",
+          "isp": "China Telecom",
+          "ok": true,
+          "latency_ms": 250.71
+        },
+        "CN_104": {
+          "location": "China, Jiangsu",
+          "isp": "China Mobile",
+          "ok": true,
+          "latency_ms": 160.28
+        },
+        "CN_105": {
+          "location": "China, Jiangsu",
+          "isp": "China Unicom",
+          "ok": true,
+          "latency_ms": 184.72
+        },
+        "CN_112": {
+          "location": "China, Lishui",
+          "isp": "China Telecom",
+          "ok": true,
+          "latency_ms": 249.36
+        },
+        "CN_113": {
+          "location": "China, Lishui",
+          "isp": "China Unicom",
+          "ok": true,
+          "latency_ms": 193.45
+        },
+        "CN_115": {
+          "location": "China, Lishui",
+          "isp": "China Mobile",
+          "ok": true,
+          "latency_ms": 211.47
+        },
+        "CN_160": {
+          "location": "China, Qingdao",
+          "isp": "Aliyun",
+          "ok": true,
+          "latency_ms": 185.24
+        },
+        "CN_210": {
+          "location": "China, Shanghai",
+          "isp": "Aliyun",
+          "ok": true,
+          "latency_ms": 167.32
+        },
+        "CN_930": {
+          "location": "China, Shanghai",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 229.93
+        },
+        "CN_10": {
+          "location": "China, Chongqing",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        }
+      },
+      "china_ok": 12,
+      "china_total": 13,
+      "global_ok": 169,
+      "global_total": 170,
+      "index": 7,
+      "name": "🇺🇸 美国-US-150"
+    },
+    {
+      "target": "188.114.96.9:443",
+      "china": {
+        "CN_930": {
+          "location": "China, Shanghai",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 188.41
+        },
+        "CN_210": {
+          "location": "China, Shanghai",
+          "isp": "Aliyun",
+          "ok": true,
+          "latency_ms": 224.22
+        },
+        "CN_160": {
+          "location": "China, Qingdao",
+          "isp": "Aliyun",
+          "ok": true,
+          "latency_ms": 196.57
+        },
+        "CN_115": {
+          "location": "China, Lishui",
+          "isp": "China Mobile",
+          "ok": true,
+          "latency_ms": 185.63
+        },
+        "CN_113": {
+          "location": "China, Lishui",
+          "isp": "China Unicom",
+          "ok": true,
+          "latency_ms": 188.78
+        },
+        "CN_112": {
+          "location": "China, Lishui",
+          "isp": "China Telecom",
+          "ok": true,
+          "latency_ms": 193.3
+        },
+        "CN_105": {
+          "location": "China, Jiangsu",
+          "isp": "China Unicom",
+          "ok": true,
+          "latency_ms": 189.6
+        },
+        "CN_104": {
+          "location": "China, Jiangsu",
+          "isp": "China Mobile",
+          "ok": true,
+          "latency_ms": 189.84
+        },
+        "CN_102": {
+          "location": "China, Jiangsu",
+          "isp": "China Telecom",
+          "ok": true,
+          "latency_ms": 195.25
+        },
+        "CN_100": {
+          "location": "China, Nanjing",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 174.63
+        },
+        "CN_30": {
+          "location": "China, Guangzhou",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 197.69
+        },
+        "CN_10": {
+          "location": "China, Chongqing",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 216.66
+        },
+        "CN_5": {
+          "location": "China, Chengdu",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 268.51
+        }
+      },
+      "china_ok": 13,
+      "china_total": 13,
+      "global_ok": 170,
+      "global_total": 170,
+      "index": 8,
+      "name": "🇧🇷 巴西-BR-10"
+    },
+    {
+      "target": "170.114.52.2:443",
+      "china": {
+        "CN_930": {
+          "location": "China, Shanghai",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 255.31
+        },
+        "CN_210": {
+          "location": "China, Shanghai",
+          "isp": "Aliyun",
+          "ok": true,
+          "latency_ms": 166.91
+        },
+        "CN_160": {
+          "location": "China, Qingdao",
+          "isp": "Aliyun",
+          "ok": true,
+          "latency_ms": 187.43
+        },
+        "CN_115": {
+          "location": "China, Lishui",
+          "isp": "China Mobile",
+          "ok": true,
+          "latency_ms": 188.91
+        },
+        "CN_113": {
+          "location": "China, Lishui",
+          "isp": "China Unicom",
+          "ok": true,
+          "latency_ms": 184.11
+        },
+        "CN_112": {
+          "location": "China, Lishui",
+          "isp": "China Telecom",
+          "ok": true,
+          "latency_ms": 1255.13
+        },
+        "CN_105": {
+          "location": "China, Jiangsu",
+          "isp": "China Unicom",
+          "ok": true,
+          "latency_ms": 182.48
+        },
+        "CN_104": {
+          "location": "China, Jiangsu",
+          "isp": "China Mobile",
+          "ok": true,
+          "latency_ms": 186.34
+        },
+        "CN_102": {
+          "location": "China, Jiangsu",
+          "isp": "China Telecom",
+          "ok": true,
+          "latency_ms": 242.45
+        },
+        "CN_100": {
+          "location": "China, Nanjing",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 1288.96
+        },
+        "CN_30": {
+          "location": "China, Guangzhou",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 263.44
+        },
+        "CN_5": {
+          "location": "China, Chengdu",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 291.14
+        },
+        "CN_10": {
+          "location": "China, Chongqing",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        }
+      },
+      "china_ok": 12,
+      "china_total": 13,
+      "global_ok": 169,
+      "global_total": 170,
+      "index": 9,
+      "name": "🇺🇸 美国-US-173"
     },
     {
       "target": "chatgpt.com:8443",
@@ -456,87 +901,354 @@
           "location": "China, Chengdu",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 73.39
+          "latency_ms": 82.13
         },
         "CN_10": {
           "location": "China, Chongqing",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 84.78
+          "latency_ms": 74.71
         },
         "CN_30": {
           "location": "China, Guangzhou",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 51.34
+          "latency_ms": 44.0
         },
         "CN_100": {
           "location": "China, Nanjing",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 68.74
+          "latency_ms": 66.94
         },
         "CN_102": {
           "location": "China, Jiangsu",
           "isp": "China Telecom",
           "ok": true,
-          "latency_ms": 71.44
+          "latency_ms": 75.39
         },
         "CN_104": {
           "location": "China, Jiangsu",
           "isp": "China Mobile",
           "ok": true,
-          "latency_ms": 39.02
+          "latency_ms": 45.23
         },
         "CN_105": {
           "location": "China, Jiangsu",
           "isp": "China Unicom",
           "ok": true,
-          "latency_ms": 181.56
+          "latency_ms": 185.29
         },
         "CN_112": {
           "location": "China, Lishui",
           "isp": "China Telecom",
           "ok": true,
-          "latency_ms": 68.37
+          "latency_ms": 71.32
         },
         "CN_113": {
           "location": "China, Lishui",
           "isp": "China Unicom",
           "ok": true,
-          "latency_ms": 180.71
+          "latency_ms": 195.97
         },
         "CN_115": {
           "location": "China, Lishui",
           "isp": "China Mobile",
           "ok": true,
-          "latency_ms": 40.91
+          "latency_ms": 40.05
         },
         "CN_160": {
           "location": "China, Qingdao",
           "isp": "Aliyun",
           "ok": true,
-          "latency_ms": 184.73
+          "latency_ms": 198.61
         },
         "CN_210": {
           "location": "China, Shanghai",
           "isp": "Aliyun",
           "ok": true,
-          "latency_ms": 64.82
+          "latency_ms": 67.02
         },
         "CN_930": {
           "location": "China, Shanghai",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 60.64
+          "latency_ms": 60.78
         }
       },
       "china_ok": 13,
       "china_total": 13,
       "global_ok": 170,
       "global_total": 170,
-      "index": 5,
-      "name": "🇺🇸 美国-US-212"
+      "index": 10,
+      "name": "🇺🇸 美国-US-174"
+    },
+    {
+      "target": "104.20.0.89:2053",
+      "china": {
+        "CN_5": {
+          "location": "China, Chengdu",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 230.9
+        },
+        "CN_10": {
+          "location": "China, Chongqing",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 203.38
+        },
+        "CN_30": {
+          "location": "China, Guangzhou",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 179.87
+        },
+        "CN_100": {
+          "location": "China, Nanjing",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 184.34
+        },
+        "CN_102": {
+          "location": "China, Jiangsu",
+          "isp": "China Telecom",
+          "ok": true,
+          "latency_ms": 196.53
+        },
+        "CN_104": {
+          "location": "China, Jiangsu",
+          "isp": "China Mobile",
+          "ok": true,
+          "latency_ms": 201.25
+        },
+        "CN_105": {
+          "location": "China, Jiangsu",
+          "isp": "China Unicom",
+          "ok": true,
+          "latency_ms": 196.08
+        },
+        "CN_112": {
+          "location": "China, Lishui",
+          "isp": "China Telecom",
+          "ok": true,
+          "latency_ms": 204.26
+        },
+        "CN_113": {
+          "location": "China, Lishui",
+          "isp": "China Unicom",
+          "ok": true,
+          "latency_ms": 176.43
+        },
+        "CN_115": {
+          "location": "China, Lishui",
+          "isp": "China Mobile",
+          "ok": true,
+          "latency_ms": 197.76
+        },
+        "CN_160": {
+          "location": "China, Qingdao",
+          "isp": "Aliyun",
+          "ok": true,
+          "latency_ms": 186.75
+        },
+        "CN_210": {
+          "location": "China, Shanghai",
+          "isp": "Aliyun",
+          "ok": true,
+          "latency_ms": 185.52
+        },
+        "CN_930": {
+          "location": "China, Shanghai",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 217.35
+        }
+      },
+      "china_ok": 13,
+      "china_total": 13,
+      "global_ok": 170,
+      "global_total": 170,
+      "index": 11,
+      "name": "🇺🇸 美国-US-186"
+    },
+    {
+      "target": "www.hcaptcha.com:80",
+      "china": {
+        "CN_5": {
+          "location": "China, Chengdu",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 311.2
+        },
+        "CN_10": {
+          "location": "China, Chongqing",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 281.99
+        },
+        "CN_30": {
+          "location": "China, Guangzhou",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 1271.76
+        },
+        "CN_100": {
+          "location": "China, Nanjing",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 290.36
+        },
+        "CN_102": {
+          "location": "China, Jiangsu",
+          "isp": "China Telecom",
+          "ok": true,
+          "latency_ms": 289.51
+        },
+        "CN_104": {
+          "location": "China, Jiangsu",
+          "isp": "China Mobile",
+          "ok": true,
+          "latency_ms": 192.54
+        },
+        "CN_105": {
+          "location": "China, Jiangsu",
+          "isp": "China Unicom",
+          "ok": true,
+          "latency_ms": 187.19
+        },
+        "CN_112": {
+          "location": "China, Lishui",
+          "isp": "China Telecom",
+          "ok": true,
+          "latency_ms": 1309.53
+        },
+        "CN_113": {
+          "location": "China, Lishui",
+          "isp": "China Unicom",
+          "ok": true,
+          "latency_ms": 194.02
+        },
+        "CN_115": {
+          "location": "China, Lishui",
+          "isp": "China Mobile",
+          "ok": true,
+          "latency_ms": 185.07
+        },
+        "CN_160": {
+          "location": "China, Qingdao",
+          "isp": "Aliyun",
+          "ok": true,
+          "latency_ms": 190.88
+        },
+        "CN_210": {
+          "location": "China, Shanghai",
+          "isp": "Aliyun",
+          "ok": true,
+          "latency_ms": 158.39
+        },
+        "CN_930": {
+          "location": "China, Shanghai",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 246.17
+        }
+      },
+      "china_ok": 13,
+      "china_total": 13,
+      "global_ok": 170,
+      "global_total": 170,
+      "index": 12,
+      "name": "🇺🇸 美国-US-208"
+    },
+    {
+      "target": "204.28.128.85:443",
+      "china": {
+        "CN_10": {
+          "location": "China, Chongqing",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_100": {
+          "location": "China, Nanjing",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_102": {
+          "location": "China, Jiangsu",
+          "isp": "China Telecom",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_104": {
+          "location": "China, Jiangsu",
+          "isp": "China Mobile",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_105": {
+          "location": "China, Jiangsu",
+          "isp": "China Unicom",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_112": {
+          "location": "China, Lishui",
+          "isp": "China Telecom",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_113": {
+          "location": "China, Lishui",
+          "isp": "China Unicom",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_115": {
+          "location": "China, Lishui",
+          "isp": "China Mobile",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_160": {
+          "location": "China, Qingdao",
+          "isp": "Aliyun",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_210": {
+          "location": "China, Shanghai",
+          "isp": "Aliyun",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_930": {
+          "location": "China, Shanghai",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_5": {
+          "location": "China, Chengdu",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_30": {
+          "location": "China, Guangzhou",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        }
+      },
+      "china_ok": 0,
+      "china_total": 13,
+      "global_ok": 153,
+      "global_total": 170,
+      "index": 13,
+      "name": "🇺🇸 美国-US-228"
     },
     {
       "target": "news.zoom.us:8443",
@@ -545,90 +1257,90 @@
           "location": "China, Chengdu",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 204.51
+          "latency_ms": 294.16
         },
         "CN_10": {
           "location": "China, Chongqing",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 198.79
+          "latency_ms": 1327.53
         },
         "CN_30": {
           "location": "China, Guangzhou",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 155.81
+          "latency_ms": 1301.21
         },
         "CN_100": {
           "location": "China, Nanjing",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 141.38
+          "latency_ms": 271.76
         },
         "CN_102": {
           "location": "China, Jiangsu",
           "isp": "China Telecom",
           "ok": true,
-          "latency_ms": 162.89
+          "latency_ms": 289.75
         },
         "CN_104": {
           "location": "China, Jiangsu",
           "isp": "China Mobile",
           "ok": true,
-          "latency_ms": 200.09
+          "latency_ms": 209.77
         },
         "CN_105": {
           "location": "China, Jiangsu",
           "isp": "China Unicom",
           "ok": true,
-          "latency_ms": 182.51
+          "latency_ms": 186.4
         },
         "CN_112": {
           "location": "China, Lishui",
           "isp": "China Telecom",
           "ok": true,
-          "latency_ms": 140.62
+          "latency_ms": 257.34
         },
         "CN_113": {
           "location": "China, Lishui",
           "isp": "China Unicom",
           "ok": true,
-          "latency_ms": 186.04
+          "latency_ms": 188.26
         },
         "CN_115": {
           "location": "China, Lishui",
           "isp": "China Mobile",
           "ok": true,
-          "latency_ms": 241.53
+          "latency_ms": 203.7
         },
         "CN_160": {
           "location": "China, Qingdao",
           "isp": "Aliyun",
           "ok": true,
-          "latency_ms": 189.14
+          "latency_ms": 201.92
         },
         "CN_210": {
           "location": "China, Shanghai",
           "isp": "Aliyun",
           "ok": true,
-          "latency_ms": 166.73
+          "latency_ms": 165.52
         },
         "CN_930": {
           "location": "China, Shanghai",
           "isp": "Tencent",
           "ok": true,
-          "latency_ms": 135.3
+          "latency_ms": 244.76
         }
       },
       "china_ok": 13,
       "china_total": 13,
       "global_ok": 166,
       "global_total": 170,
-      "index": 6,
-      "name": "🇺🇸 美国-US-257"
+      "index": 14,
+      "name": "🇺🇸 美国-US-283"
     },
     {
-      "target": "169.197.141.159:443",
+      "target": "192.9.250.241:443",
       "china": {
         "CN_5": {
           "location": "China, Chengdu",
@@ -713,11 +1425,11 @@
       "china_total": 13,
       "global_ok": 155,
       "global_total": 170,
-      "index": 7,
-      "name": "🌐 未知-XX-09"
+      "index": 15,
+      "name": "🇺🇸 美国-US-288"
     },
     {
-      "target": "152.69.226.63:25555",
+      "target": "104.168.152.26:443",
       "china": {
         "CN_5": {
           "location": "China, Chengdu",
@@ -800,10 +1512,99 @@
       },
       "china_ok": 0,
       "china_total": 13,
-      "global_ok": 155,
+      "global_ok": 157,
       "global_total": 170,
-      "index": 8,
-      "name": "🇰🇷 韩国-KR-01"
+      "index": 16,
+      "name": "🇺🇸 美国-US-309"
+    },
+    {
+      "target": "tether.dev:443",
+      "china": {
+        "CN_5": {
+          "location": "China, Chengdu",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 199.86
+        },
+        "CN_10": {
+          "location": "China, Chongqing",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 221.69
+        },
+        "CN_30": {
+          "location": "China, Guangzhou",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 189.91
+        },
+        "CN_100": {
+          "location": "China, Nanjing",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 195.71
+        },
+        "CN_102": {
+          "location": "China, Jiangsu",
+          "isp": "China Telecom",
+          "ok": true,
+          "latency_ms": 169.39
+        },
+        "CN_104": {
+          "location": "China, Jiangsu",
+          "isp": "China Mobile",
+          "ok": true,
+          "latency_ms": 256.44
+        },
+        "CN_105": {
+          "location": "China, Jiangsu",
+          "isp": "China Unicom",
+          "ok": true,
+          "latency_ms": 207.36
+        },
+        "CN_112": {
+          "location": "China, Lishui",
+          "isp": "China Telecom",
+          "ok": true,
+          "latency_ms": 172.16
+        },
+        "CN_113": {
+          "location": "China, Lishui",
+          "isp": "China Unicom",
+          "ok": true,
+          "latency_ms": 183.65
+        },
+        "CN_115": {
+          "location": "China, Lishui",
+          "isp": "China Mobile",
+          "ok": true,
+          "latency_ms": 259.15
+        },
+        "CN_160": {
+          "location": "China, Qingdao",
+          "isp": "Aliyun",
+          "ok": true,
+          "latency_ms": 177.85
+        },
+        "CN_210": {
+          "location": "China, Shanghai",
+          "isp": "Aliyun",
+          "ok": true,
+          "latency_ms": 170.06
+        },
+        "CN_930": {
+          "location": "China, Shanghai",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 214.41
+        }
+      },
+      "china_ok": 13,
+      "china_total": 13,
+      "global_ok": 169,
+      "global_total": 170,
+      "index": 17,
+      "name": "🇺🇸 美国-US-324"
     },
     {
       "target": "51.68.34.78:20275",
@@ -891,97 +1692,8 @@
       "china_total": 13,
       "global_ok": 157,
       "global_total": 170,
-      "index": 9,
-      "name": "🇫🇷 法国-FR-07"
-    },
-    {
-      "target": "156.245.232.239:35043",
-      "china": {
-        "CN_5": {
-          "location": "China, Chengdu",
-          "isp": "Tencent",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_10": {
-          "location": "China, Chongqing",
-          "isp": "Tencent",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_30": {
-          "location": "China, Guangzhou",
-          "isp": "Tencent",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_100": {
-          "location": "China, Nanjing",
-          "isp": "Tencent",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_102": {
-          "location": "China, Jiangsu",
-          "isp": "China Telecom",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_104": {
-          "location": "China, Jiangsu",
-          "isp": "China Mobile",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_105": {
-          "location": "China, Jiangsu",
-          "isp": "China Unicom",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_112": {
-          "location": "China, Lishui",
-          "isp": "China Telecom",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_113": {
-          "location": "China, Lishui",
-          "isp": "China Unicom",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_115": {
-          "location": "China, Lishui",
-          "isp": "China Mobile",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_160": {
-          "location": "China, Qingdao",
-          "isp": "Aliyun",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_210": {
-          "location": "China, Shanghai",
-          "isp": "Aliyun",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_930": {
-          "location": "China, Shanghai",
-          "isp": "Tencent",
-          "ok": false,
-          "latency_ms": null
-        }
-      },
-      "china_ok": 0,
-      "china_total": 13,
-      "global_ok": 155,
-      "global_total": 170,
-      "index": 10,
-      "name": "🇭🇰 香港-HK-01"
+      "index": 18,
+      "name": "🇫🇷 法国-FR-08"
     },
     {
       "target": "45.144.234.157:14430",
@@ -1069,11 +1781,100 @@
       "china_total": 13,
       "global_ok": 153,
       "global_total": 170,
-      "index": 11,
+      "index": 19,
       "name": "🇫🇮 芬兰-FI-01"
     },
     {
-      "target": "152.67.8.205:80",
+      "target": "sc-thenetherlands1.09vpn.com:80",
+      "china": {
+        "CN_930": {
+          "location": "China, Shanghai",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_210": {
+          "location": "China, Shanghai",
+          "isp": "Aliyun",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_160": {
+          "location": "China, Qingdao",
+          "isp": "Aliyun",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_115": {
+          "location": "China, Lishui",
+          "isp": "China Mobile",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_113": {
+          "location": "China, Lishui",
+          "isp": "China Unicom",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_112": {
+          "location": "China, Lishui",
+          "isp": "China Telecom",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_105": {
+          "location": "China, Jiangsu",
+          "isp": "China Unicom",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_104": {
+          "location": "China, Jiangsu",
+          "isp": "China Mobile",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_102": {
+          "location": "China, Jiangsu",
+          "isp": "China Telecom",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_100": {
+          "location": "China, Nanjing",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_30": {
+          "location": "China, Guangzhou",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_10": {
+          "location": "China, Chongqing",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_5": {
+          "location": "China, Chengdu",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        }
+      },
+      "china_ok": 0,
+      "china_total": 13,
+      "global_ok": 156,
+      "global_total": 170,
+      "index": 20,
+      "name": "🇫🇷 法国-FR-14"
+    },
+    {
+      "target": "156.245.232.239:35043",
       "china": {
         "CN_5": {
           "location": "China, Chengdu",
@@ -1156,10 +1957,188 @@
       },
       "china_ok": 0,
       "china_total": 13,
-      "global_ok": 141,
+      "global_ok": 155,
       "global_total": 170,
-      "index": 12,
-      "name": "🇮🇳 印度-IN-02"
+      "index": 21,
+      "name": "🇭🇰 香港-HK-01"
+    },
+    {
+      "target": "107.189.22.25:443",
+      "china": {
+        "CN_5": {
+          "location": "China, Chengdu",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 284.63
+        },
+        "CN_10": {
+          "location": "China, Chongqing",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 244.7
+        },
+        "CN_30": {
+          "location": "China, Guangzhou",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 230.82
+        },
+        "CN_100": {
+          "location": "China, Nanjing",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 228.95
+        },
+        "CN_102": {
+          "location": "China, Jiangsu",
+          "isp": "China Telecom",
+          "ok": true,
+          "latency_ms": 224.17
+        },
+        "CN_104": {
+          "location": "China, Jiangsu",
+          "isp": "China Mobile",
+          "ok": true,
+          "latency_ms": 245.54
+        },
+        "CN_105": {
+          "location": "China, Jiangsu",
+          "isp": "China Unicom",
+          "ok": true,
+          "latency_ms": 265.74
+        },
+        "CN_112": {
+          "location": "China, Lishui",
+          "isp": "China Telecom",
+          "ok": true,
+          "latency_ms": 290.7
+        },
+        "CN_113": {
+          "location": "China, Lishui",
+          "isp": "China Unicom",
+          "ok": true,
+          "latency_ms": 356.65
+        },
+        "CN_115": {
+          "location": "China, Lishui",
+          "isp": "China Mobile",
+          "ok": true,
+          "latency_ms": 206.37
+        },
+        "CN_160": {
+          "location": "China, Qingdao",
+          "isp": "Aliyun",
+          "ok": true,
+          "latency_ms": 309.62
+        },
+        "CN_210": {
+          "location": "China, Shanghai",
+          "isp": "Aliyun",
+          "ok": true,
+          "latency_ms": 281.21
+        },
+        "CN_930": {
+          "location": "China, Shanghai",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 243.39
+        }
+      },
+      "china_ok": 13,
+      "china_total": 13,
+      "global_ok": 170,
+      "global_total": 170,
+      "index": 22,
+      "name": "🇳🇱 荷兰-NL-04"
+    },
+    {
+      "target": "152.69.226.63:25555",
+      "china": {
+        "CN_5": {
+          "location": "China, Chengdu",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_10": {
+          "location": "China, Chongqing",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_30": {
+          "location": "China, Guangzhou",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_100": {
+          "location": "China, Nanjing",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_102": {
+          "location": "China, Jiangsu",
+          "isp": "China Telecom",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_104": {
+          "location": "China, Jiangsu",
+          "isp": "China Mobile",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_105": {
+          "location": "China, Jiangsu",
+          "isp": "China Unicom",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_112": {
+          "location": "China, Lishui",
+          "isp": "China Telecom",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_113": {
+          "location": "China, Lishui",
+          "isp": "China Unicom",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_115": {
+          "location": "China, Lishui",
+          "isp": "China Mobile",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_160": {
+          "location": "China, Qingdao",
+          "isp": "Aliyun",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_210": {
+          "location": "China, Shanghai",
+          "isp": "Aliyun",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_930": {
+          "location": "China, Shanghai",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        }
+      },
+      "china_ok": 0,
+      "china_total": 13,
+      "global_ok": 155,
+      "global_total": 170,
+      "index": 23,
+      "name": "🇰🇷 韩国-KR-02"
     },
     {
       "target": "191.217.215.228:2096",
@@ -1245,10 +2224,366 @@
       },
       "china_ok": 0,
       "china_total": 13,
-      "global_ok": 154,
-      "global_total": 169,
-      "index": 13,
+      "global_ok": 155,
+      "global_total": 170,
+      "index": 24,
       "name": "🇧🇷 巴西-BR-13"
+    },
+    {
+      "target": "195.133.65.232:443",
+      "china": {
+        "CN_5": {
+          "location": "China, Chengdu",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 226.29
+        },
+        "CN_30": {
+          "location": "China, Guangzhou",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 190.62
+        },
+        "CN_100": {
+          "location": "China, Nanjing",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 157.72
+        },
+        "CN_102": {
+          "location": "China, Jiangsu",
+          "isp": "China Telecom",
+          "ok": true,
+          "latency_ms": 180.89
+        },
+        "CN_104": {
+          "location": "China, Jiangsu",
+          "isp": "China Mobile",
+          "ok": true,
+          "latency_ms": 218.32
+        },
+        "CN_105": {
+          "location": "China, Jiangsu",
+          "isp": "China Unicom",
+          "ok": true,
+          "latency_ms": 238.0
+        },
+        "CN_112": {
+          "location": "China, Lishui",
+          "isp": "China Telecom",
+          "ok": true,
+          "latency_ms": 195.88
+        },
+        "CN_113": {
+          "location": "China, Lishui",
+          "isp": "China Unicom",
+          "ok": true,
+          "latency_ms": 241.02
+        },
+        "CN_115": {
+          "location": "China, Lishui",
+          "isp": "China Mobile",
+          "ok": true,
+          "latency_ms": 266.92
+        },
+        "CN_160": {
+          "location": "China, Qingdao",
+          "isp": "Aliyun",
+          "ok": true,
+          "latency_ms": 160.71
+        },
+        "CN_210": {
+          "location": "China, Shanghai",
+          "isp": "Aliyun",
+          "ok": true,
+          "latency_ms": 175.1
+        },
+        "CN_930": {
+          "location": "China, Shanghai",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 198.25
+        },
+        "CN_10": {
+          "location": "China, Chongqing",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        }
+      },
+      "china_ok": 12,
+      "china_total": 13,
+      "global_ok": 169,
+      "global_total": 170,
+      "index": 25,
+      "name": "🇨🇿 捷克-CZ-03"
+    },
+    {
+      "target": "107.189.17.141:443",
+      "china": {
+        "CN_5": {
+          "location": "China, Chengdu",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 268.29
+        },
+        "CN_10": {
+          "location": "China, Chongqing",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 268.97
+        },
+        "CN_30": {
+          "location": "China, Guangzhou",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 242.54
+        },
+        "CN_100": {
+          "location": "China, Nanjing",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 211.93
+        },
+        "CN_102": {
+          "location": "China, Jiangsu",
+          "isp": "China Telecom",
+          "ok": true,
+          "latency_ms": 249.54
+        },
+        "CN_104": {
+          "location": "China, Jiangsu",
+          "isp": "China Mobile",
+          "ok": true,
+          "latency_ms": 250.45
+        },
+        "CN_105": {
+          "location": "China, Jiangsu",
+          "isp": "China Unicom",
+          "ok": true,
+          "latency_ms": 291.22
+        },
+        "CN_112": {
+          "location": "China, Lishui",
+          "isp": "China Telecom",
+          "ok": true,
+          "latency_ms": 269.6
+        },
+        "CN_113": {
+          "location": "China, Lishui",
+          "isp": "China Unicom",
+          "ok": true,
+          "latency_ms": 272.4
+        },
+        "CN_115": {
+          "location": "China, Lishui",
+          "isp": "China Mobile",
+          "ok": true,
+          "latency_ms": 250.78
+        },
+        "CN_160": {
+          "location": "China, Qingdao",
+          "isp": "Aliyun",
+          "ok": true,
+          "latency_ms": 360.26
+        },
+        "CN_210": {
+          "location": "China, Shanghai",
+          "isp": "Aliyun",
+          "ok": true,
+          "latency_ms": 281.91
+        },
+        "CN_930": {
+          "location": "China, Shanghai",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 243.62
+        }
+      },
+      "china_ok": 13,
+      "china_total": 13,
+      "global_ok": 170,
+      "global_total": 170,
+      "index": 26,
+      "name": "🇳🇱 荷兰-NL-10"
+    },
+    {
+      "target": "150.241.105.17:443",
+      "china": {
+        "CN_5": {
+          "location": "China, Chengdu",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_10": {
+          "location": "China, Chongqing",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_30": {
+          "location": "China, Guangzhou",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_100": {
+          "location": "China, Nanjing",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_102": {
+          "location": "China, Jiangsu",
+          "isp": "China Telecom",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_104": {
+          "location": "China, Jiangsu",
+          "isp": "China Mobile",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_105": {
+          "location": "China, Jiangsu",
+          "isp": "China Unicom",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_112": {
+          "location": "China, Lishui",
+          "isp": "China Telecom",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_113": {
+          "location": "China, Lishui",
+          "isp": "China Unicom",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_115": {
+          "location": "China, Lishui",
+          "isp": "China Mobile",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_160": {
+          "location": "China, Qingdao",
+          "isp": "Aliyun",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_210": {
+          "location": "China, Shanghai",
+          "isp": "Aliyun",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_930": {
+          "location": "China, Shanghai",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        }
+      },
+      "china_ok": 0,
+      "china_total": 13,
+      "global_ok": 123,
+      "global_total": 170,
+      "index": 27,
+      "name": "🇩🇪 德国-DE-42"
+    },
+    {
+      "target": "www.gov.se:8080",
+      "china": {
+        "CN_5": {
+          "location": "China, Chengdu",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 281.38
+        },
+        "CN_10": {
+          "location": "China, Chongqing",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 307.42
+        },
+        "CN_30": {
+          "location": "China, Guangzhou",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 262.91
+        },
+        "CN_100": {
+          "location": "China, Nanjing",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 1298.13
+        },
+        "CN_102": {
+          "location": "China, Jiangsu",
+          "isp": "China Telecom",
+          "ok": true,
+          "latency_ms": 291.51
+        },
+        "CN_104": {
+          "location": "China, Jiangsu",
+          "isp": "China Mobile",
+          "ok": true,
+          "latency_ms": 213.95
+        },
+        "CN_105": {
+          "location": "China, Jiangsu",
+          "isp": "China Unicom",
+          "ok": true,
+          "latency_ms": 185.83
+        },
+        "CN_112": {
+          "location": "China, Lishui",
+          "isp": "China Telecom",
+          "ok": true,
+          "latency_ms": 1295.47
+        },
+        "CN_113": {
+          "location": "China, Lishui",
+          "isp": "China Unicom",
+          "ok": true,
+          "latency_ms": 209.97
+        },
+        "CN_115": {
+          "location": "China, Lishui",
+          "isp": "China Mobile",
+          "ok": true,
+          "latency_ms": 259.03
+        },
+        "CN_160": {
+          "location": "China, Qingdao",
+          "isp": "Aliyun",
+          "ok": true,
+          "latency_ms": 192.18
+        },
+        "CN_210": {
+          "location": "China, Shanghai",
+          "isp": "Aliyun",
+          "ok": true,
+          "latency_ms": 166.38
+        },
+        "CN_930": {
+          "location": "China, Shanghai",
+          "isp": "Tencent",
+          "ok": true,
+          "latency_ms": 248.21
+        }
+      },
+      "china_ok": 13,
+      "china_total": 13,
+      "global_ok": 170,
+      "global_total": 170,
+      "index": 28,
+      "name": "🇸🇬 新加坡-SG-13"
     },
     {
       "target": "13.140.56.100:14430",
@@ -1322,8 +2657,8 @@
         "CN_210": {
           "location": "China, Shanghai",
           "isp": "Aliyun",
-          "ok": false,
-          "latency_ms": null
+          "ok": true,
+          "latency_ms": 3479.05
         },
         "CN_930": {
           "location": "China, Shanghai",
@@ -1332,15 +2667,104 @@
           "latency_ms": null
         }
       },
+      "china_ok": 1,
+      "china_total": 13,
+      "global_ok": 156,
+      "global_total": 170,
+      "index": 29,
+      "name": "🇮🇳 印度-IN-02"
+    },
+    {
+      "target": "152.67.8.205:80",
+      "china": {
+        "CN_930": {
+          "location": "China, Shanghai",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_210": {
+          "location": "China, Shanghai",
+          "isp": "Aliyun",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_160": {
+          "location": "China, Qingdao",
+          "isp": "Aliyun",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_115": {
+          "location": "China, Lishui",
+          "isp": "China Mobile",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_113": {
+          "location": "China, Lishui",
+          "isp": "China Unicom",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_112": {
+          "location": "China, Lishui",
+          "isp": "China Telecom",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_105": {
+          "location": "China, Jiangsu",
+          "isp": "China Unicom",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_104": {
+          "location": "China, Jiangsu",
+          "isp": "China Mobile",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_102": {
+          "location": "China, Jiangsu",
+          "isp": "China Telecom",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_100": {
+          "location": "China, Nanjing",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_30": {
+          "location": "China, Guangzhou",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_10": {
+          "location": "China, Chongqing",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        },
+        "CN_5": {
+          "location": "China, Chengdu",
+          "isp": "Tencent",
+          "ok": false,
+          "latency_ms": null
+        }
+      },
       "china_ok": 0,
       "china_total": 13,
-      "global_ok": 155,
+      "global_ok": 150,
       "global_total": 170,
-      "index": 14,
+      "index": 30,
       "name": "🇮🇳 印度-IN-03"
     },
     {
-      "target": "avgobeat.org:443",
+      "target": "xray-dmr3b3hy-calm-maple-7.cloady.io:443",
       "china": {
         "CN_5": {
           "location": "China, Chengdu",
@@ -1423,10 +2847,10 @@
       },
       "china_ok": 0,
       "china_total": 13,
-      "global_ok": 155,
-      "global_total": 170,
-      "index": 15,
-      "name": "🇨🇦 加拿大-CA-182"
+      "global_ok": 154,
+      "global_total": 169,
+      "index": 31,
+      "name": "🇮🇳 印度-IN-05"
     },
     {
       "target": "xray-ikmqcro3-rapid-river-6.cloady.io:443",
@@ -1514,186 +2938,8 @@
       "china_total": 13,
       "global_ok": 155,
       "global_total": 170,
-      "index": 16,
-      "name": "🇮🇳 印度-IN-06"
-    },
-    {
-      "target": "xray-dmr3b3hy-calm-maple-7.cloady.io:443",
-      "china": {
-        "CN_5": {
-          "location": "China, Chengdu",
-          "isp": "Tencent",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_10": {
-          "location": "China, Chongqing",
-          "isp": "Tencent",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_30": {
-          "location": "China, Guangzhou",
-          "isp": "Tencent",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_100": {
-          "location": "China, Nanjing",
-          "isp": "Tencent",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_102": {
-          "location": "China, Jiangsu",
-          "isp": "China Telecom",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_104": {
-          "location": "China, Jiangsu",
-          "isp": "China Mobile",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_105": {
-          "location": "China, Jiangsu",
-          "isp": "China Unicom",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_112": {
-          "location": "China, Lishui",
-          "isp": "China Telecom",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_113": {
-          "location": "China, Lishui",
-          "isp": "China Unicom",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_115": {
-          "location": "China, Lishui",
-          "isp": "China Mobile",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_160": {
-          "location": "China, Qingdao",
-          "isp": "Aliyun",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_210": {
-          "location": "China, Shanghai",
-          "isp": "Aliyun",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_930": {
-          "location": "China, Shanghai",
-          "isp": "Tencent",
-          "ok": false,
-          "latency_ms": null
-        }
-      },
-      "china_ok": 0,
-      "china_total": 13,
-      "global_ok": 155,
-      "global_total": 170,
-      "index": 17,
+      "index": 32,
       "name": "🇮🇳 印度-IN-07"
-    },
-    {
-      "target": "204.28.128.85:443",
-      "china": {
-        "CN_5": {
-          "location": "China, Chengdu",
-          "isp": "Tencent",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_10": {
-          "location": "China, Chongqing",
-          "isp": "Tencent",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_30": {
-          "location": "China, Guangzhou",
-          "isp": "Tencent",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_100": {
-          "location": "China, Nanjing",
-          "isp": "Tencent",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_102": {
-          "location": "China, Jiangsu",
-          "isp": "China Telecom",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_104": {
-          "location": "China, Jiangsu",
-          "isp": "China Mobile",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_105": {
-          "location": "China, Jiangsu",
-          "isp": "China Unicom",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_112": {
-          "location": "China, Lishui",
-          "isp": "China Telecom",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_113": {
-          "location": "China, Lishui",
-          "isp": "China Unicom",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_115": {
-          "location": "China, Lishui",
-          "isp": "China Mobile",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_160": {
-          "location": "China, Qingdao",
-          "isp": "Aliyun",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_210": {
-          "location": "China, Shanghai",
-          "isp": "Aliyun",
-          "ok": false,
-          "latency_ms": null
-        },
-        "CN_930": {
-          "location": "China, Shanghai",
-          "isp": "Tencent",
-          "ok": false,
-          "latency_ms": null
-        }
-      },
-      "china_ok": 0,
-      "china_total": 13,
-      "global_ok": 155,
-      "global_total": 170,
-      "index": 18,
-      "name": "🇺🇸 美国-US-456"
     }
   ]
 }

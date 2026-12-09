@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-08 21:58:44 UTC",
-  "total": 12134,
-  "deduped": 5610,
-  "sample": 5610,
-  "ok": 1178,
+  "updated": "2026-12-08 23:58:47 UTC",
+  "total": 12154,
+  "deduped": 5634,
+  "sample": 5634,
+  "ok": 1182,
   "rate": 21.0,
   "proto": {
-    "vless": 1469,
-    "vmess": 4715,
-    "trojan": 1889,
-    "ss": 4061
+    "vless": 1497,
+    "vmess": 4720,
+    "trojan": 1886,
+    "ss": 4051
   },
   "sources": {
     "free18/v2ray:v.txt": {
@@ -50,10 +50,10 @@
     },
     "lanzm/MetaFetch:list.txt": {
       "ok": true,
-      "lines": 209,
-      "parsed": 204,
+      "lines": 227,
+      "parsed": 224,
       "via": "jsDelivr",
-      "bytes": 42313
+      "bytes": 48981
     },
     "anaer/Sub:clash.yaml": {
       "ok": true,
@@ -115,13 +115,13 @@
     }
   },
   "unvalidated_fallback": false,
-  "sub_nodes": 7,
-  "real_tested": 1178,
-  "real_ok": 19,
-  "real_rate": 1.6,
-  "china_tested": 19,
-  "china_ok": 7,
-  "china_rate": 36.8,
+  "sub_nodes": 19,
+  "real_tested": 1182,
+  "real_ok": 33,
+  "real_rate": 2.8,
+  "china_tested": 33,
+  "china_ok": 19,
+  "china_rate": 57.6,
   "china_min_probes": 2,
   "china_probe": "ping.pe TCP check from 13 mainland China probes; TCP pass != VLESS handshake pass (see china_check.json)"
 }
