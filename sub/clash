@@ -4,7 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国-US-98
+- name: 🇺🇸 美国-US-91
   type: vmess
   server: 141.193.213.20
   port: 8443
@@ -18,7 +18,21 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-138
+- name: 🇺🇸 美国-US-79
+  type: vmess
+  server: 141.193.213.21
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-166
   type: vmess
   server: news.zoom.us
   port: 8443
@@ -32,12 +46,26 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-11
+  type: vless
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  servername: 104.18.37.228
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇺🇸 美国-US-98
-  - 🇺🇸 美国-US-138
+  - 🇺🇸 美国-US-91
+  - 🇺🇸 美国-US-79
+  - 🇺🇸 美国-US-166
+  - 🇺🇸 美国-US-11
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -52,7 +80,9 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇺🇸 美国-US-98
-  - 🇺🇸 美国-US-138
+  - 🇺🇸 美国-US-91
+  - 🇺🇸 美国-US-79
+  - 🇺🇸 美国-US-166
+  - 🇺🇸 美国-US-11
 rules:
 - MATCH,PROXY
