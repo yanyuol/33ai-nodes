@@ -16,7 +16,7 @@ proxies:
     path: /
     headers:
       Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-- name: 🇸🇬 新加坡-SG-15
+- name: 🇸🇬 新加坡-SG-03
   type: vless
   server: www.gov.se
   port: 8080
@@ -28,7 +28,21 @@ proxies:
     path: /
     headers:
       Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-- name: 🇺🇸 美国-US-115
+- name: 🇨🇾 塞浦路斯-CY-35
+  type: vmess
+  server: 154.92.9.115
+  port: 80
+  uuid: dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: 154.92.9.115
+  network: ws
+  ws-opts:
+    path: /blue
+    headers:
+      Host: 154.92.9.115
+- name: 🇺🇸 美国-US-99
   type: vmess
   server: 104.19.40.211
   port: 8880
@@ -42,7 +56,7 @@ proxies:
     path: /d/65dd503.TG.WangCai2.WangCai_8:107690
     headers:
       Host: 104.19.40.211
-- name: 🇧🇷 巴西-BR-11
+- name: 🇧🇷 巴西-BR-09
   type: vless
   server: 188.114.96.9
   port: 443
@@ -54,31 +68,31 @@ proxies:
     path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj
     headers:
       Host: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
-- name: 🇺🇸 美国-US-396
+- name: 🇨🇦 加拿大-CA-175
   type: vless
-  server: mild-wolf.nyc.boxd.sh
+  server: leviko-us4285.shopingggg.ir
   port: 443
-  uuid: c8cd6460-ca0d-4d73-875b-abf6e7cf436e
+  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
   tls: true
-  servername: mild-wolf.nyc.boxd.sh
+  servername: farsnewsir.pages.dev
   network: ws
   ws-opts:
-    path: /api
+    path: ?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
-      Host: mild-wolf.nyc.boxd.sh
-- name: 🇺🇸 美国-US-387
+      Host: farsnewsir.pages.dev
+- name: 🇺🇸 美国-US-28
   type: vless
-  server: tether.dev
-  port: 443
-  uuid: dd2525ab-e5b7-58c4-a9b4-511100000000
-  tls: true
-  servername: xtdp.akaram-5624-cba.workers.dev
+  server: 104.18.27.94
+  port: 8080
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  tls: false
+  servername: 104.18.27.94
   network: ws
   ws-opts:
-    path: /sync
+    path: /
     headers:
-      Host: xtdp.akaram-5624-cba.workers.dev
-- name: 🇺🇸 美国-US-176
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+- name: 🇺🇸 美国-US-173
   type: vmess
   server: 141.193.213.20
   port: 8443
@@ -92,47 +106,7 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-148
-  type: vless
-  server: 170.114.52.2
-  port: 443
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-271
-  type: vmess
-  server: news.zoom.us
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-168
-  type: vmess
-  server: chatgpt.com
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 🇺🇸 美国-US-174
+- name: 🇺🇸 美国-US-178
   type: vmess
   server: 141.193.213.21
   port: 8443
@@ -146,21 +120,110 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-146
+  type: vless
+  server: 170.114.52.2
+  port: 443
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-212
+  type: vmess
+  server: news.zoom.us
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-198
+  type: vless
+  server: 151.101.69.223
+  port: 443
+  uuid: 5f65c1ae-9e7a-48ea-8ecf-6822365cd177
+  tls: true
+  servername: apiv2.global.ssl.fastly.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: apiv2.global.ssl.fastly.net
+- name: 🇺🇸 美国-US-05
+  type: vless
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  servername: 104.18.37.228
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🌐 未知-XX-18
+  type: vless
+  server: 104.20.0.89
+  port: 2053
+  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
+  tls: true
+  servername: farsnewsir.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: farsnewsir.pages.dev
+- name: 🌐 未知-XX-26
+  type: vmess
+  server: chatgpt.com
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🇺🇸 美国-US-70
+  type: vless
+  server: 151.101.1.57
+  port: 80
+  uuid: InternetAzadRobot
+  tls: true
+  servername: 151.101.1.57
+  network: xhttp
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
   - 🇸🇬 新加坡-SG-01
-  - 🇸🇬 新加坡-SG-15
-  - 🇺🇸 美国-US-115
-  - 🇧🇷 巴西-BR-11
-  - 🇺🇸 美国-US-396
-  - 🇺🇸 美国-US-387
-  - 🇺🇸 美国-US-176
-  - 🇺🇸 美国-US-148
-  - 🇺🇸 美国-US-271
-  - 🇺🇸 美国-US-168
-  - 🇺🇸 美国-US-174
+  - 🇸🇬 新加坡-SG-03
+  - 🇨🇾 塞浦路斯-CY-35
+  - 🇺🇸 美国-US-99
+  - 🇧🇷 巴西-BR-09
+  - 🇨🇦 加拿大-CA-175
+  - 🇺🇸 美国-US-28
+  - 🇺🇸 美国-US-173
+  - 🇺🇸 美国-US-178
+  - 🇺🇸 美国-US-146
+  - 🇺🇸 美国-US-212
+  - 🇺🇸 美国-US-198
+  - 🇺🇸 美国-US-05
+  - 🌐 未知-XX-18
+  - 🌐 未知-XX-26
+  - 🇺🇸 美国-US-70
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -176,15 +239,20 @@ proxy-groups:
   - 故障转移
   - DIRECT
   - 🇸🇬 新加坡-SG-01
-  - 🇸🇬 新加坡-SG-15
-  - 🇺🇸 美国-US-115
-  - 🇧🇷 巴西-BR-11
-  - 🇺🇸 美国-US-396
-  - 🇺🇸 美国-US-387
-  - 🇺🇸 美国-US-176
-  - 🇺🇸 美国-US-148
-  - 🇺🇸 美国-US-271
-  - 🇺🇸 美国-US-168
-  - 🇺🇸 美国-US-174
+  - 🇸🇬 新加坡-SG-03
+  - 🇨🇾 塞浦路斯-CY-35
+  - 🇺🇸 美国-US-99
+  - 🇧🇷 巴西-BR-09
+  - 🇨🇦 加拿大-CA-175
+  - 🇺🇸 美国-US-28
+  - 🇺🇸 美国-US-173
+  - 🇺🇸 美国-US-178
+  - 🇺🇸 美国-US-146
+  - 🇺🇸 美国-US-212
+  - 🇺🇸 美国-US-198
+  - 🇺🇸 美国-US-05
+  - 🌐 未知-XX-18
+  - 🌐 未知-XX-26
+  - 🇺🇸 美国-US-70
 rules:
 - MATCH,PROXY
