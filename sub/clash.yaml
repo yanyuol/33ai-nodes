@@ -4,7 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国-US-166
+- name: 🇺🇸 美国-US-136
   type: vmess
   server: 141.193.213.21
   port: 8443
@@ -18,7 +18,7 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🌐 未知-XX-09
+- name: 🇺🇸 美国-US-147
   type: vmess
   server: 141.193.213.20
   port: 8443
@@ -32,19 +32,7 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-176
-  type: vless
-  server: 170.114.52.2
-  port: 443
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-192
+- name: 🌐 未知-XX-48
   type: vmess
   server: news.zoom.us
   port: 8443
@@ -58,29 +46,13 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🌐 未知-XX-58
-  type: vmess
-  server: chatgpt.com
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇺🇸 美国-US-166
-  - 🌐 未知-XX-09
-  - 🇺🇸 美国-US-176
-  - 🇺🇸 美国-US-192
-  - 🌐 未知-XX-58
+  - 🇺🇸 美国-US-136
+  - 🇺🇸 美国-US-147
+  - 🌐 未知-XX-48
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -95,10 +67,8 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇺🇸 美国-US-166
-  - 🌐 未知-XX-09
-  - 🇺🇸 美国-US-176
-  - 🇺🇸 美国-US-192
-  - 🌐 未知-XX-58
+  - 🇺🇸 美国-US-136
+  - 🇺🇸 美国-US-147
+  - 🌐 未知-XX-48
 rules:
 - MATCH,PROXY
