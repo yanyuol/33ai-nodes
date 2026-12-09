@@ -4,31 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇬 新加坡-SG-13
-  type: vless
-  server: www.gov.se
-  port: 8080
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-  tls: false
-  servername: www.gov.se
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-- name: 🇸🇬 新加坡-SG-01
-  type: vless
-  server: 104.26.13.31
-  port: 8080
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-  tls: false
-  servername: ip.sb
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-- name: 🇺🇸 美国-US-162
+- name: 🇺🇸 美国-US-139
   type: vless
   server: 104.20.0.89
   port: 2053
@@ -40,7 +16,7 @@ proxies:
     path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
       Host: farsnewsir.pages.dev
-- name: 🇺🇸 美国-US-135
+- name: 🇺🇸 美国-US-127
   type: vless
   server: 104.17.158.168
   port: 443
@@ -52,7 +28,7 @@ proxies:
     path: /
     headers:
       Host: senflarelink-node-7mofj4.pages.dev
-- name: 🇺🇸 美国-US-269
+- name: 🇺🇸 美国-US-282
   type: vmess
   server: news.zoom.us
   port: 8443
@@ -66,35 +42,7 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-188
-  type: vmess
-  server: 141.193.213.20
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-184
-  type: vmess
-  server: 141.193.213.21
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-203
+- name: 🇺🇸 美国-US-136
   type: vmess
   server: chatgpt.com
   port: 8443
@@ -108,49 +56,13 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: 🇺🇸 美国-US-36
-  type: vless
-  server: 104.18.37.228
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  tls: false
-  servername: 104.18.37.228
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇺🇸 美国-US-111
-  type: vless
-  server: 167.82.64.64
-  port: 443
-  uuid: cd07ae0d-f31d-4209-a0a4-d9d9cfcca1ad
-  tls: true
-  servername: copy_az_channel_NUFiLTER_7i.global.ssl.fastly.net.
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: copy_az_channel_NUFiLTER_7i.global.ssl.fastly.net.
-- name: 🇨🇦 加拿大-CA-158
+- name: 🇺🇸 美国-US-147
   type: vmess
-  server: 188.114.97.18
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  server: 141.193.213.21
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
   alterId: 0
   cipher: auto
-  tls: true
-  servername: odelia.autos
-  network: ws
-  ws-opts:
-    path: linkvws
-    headers:
-      Host: odelia.autos
-- name: 🇺🇸 美国-US-175
-  type: vless
-  server: 170.114.52.2
-  port: 443
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
   tls: true
   servername: matrix.phonicsindia.mobi
   network: ws
@@ -162,18 +74,11 @@ proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇸🇬 新加坡-SG-13
-  - 🇸🇬 新加坡-SG-01
-  - 🇺🇸 美国-US-162
-  - 🇺🇸 美国-US-135
-  - 🇺🇸 美国-US-269
-  - 🇺🇸 美国-US-188
-  - 🇺🇸 美国-US-184
-  - 🇺🇸 美国-US-203
-  - 🇺🇸 美国-US-36
-  - 🇺🇸 美国-US-111
-  - 🇨🇦 加拿大-CA-158
-  - 🇺🇸 美国-US-175
+  - 🇺🇸 美国-US-139
+  - 🇺🇸 美国-US-127
+  - 🇺🇸 美国-US-282
+  - 🇺🇸 美国-US-136
+  - 🇺🇸 美国-US-147
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -188,17 +93,10 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇸🇬 新加坡-SG-13
-  - 🇸🇬 新加坡-SG-01
-  - 🇺🇸 美国-US-162
-  - 🇺🇸 美国-US-135
-  - 🇺🇸 美国-US-269
-  - 🇺🇸 美国-US-188
-  - 🇺🇸 美国-US-184
-  - 🇺🇸 美国-US-203
-  - 🇺🇸 美国-US-36
-  - 🇺🇸 美国-US-111
-  - 🇨🇦 加拿大-CA-158
-  - 🇺🇸 美国-US-175
+  - 🇺🇸 美国-US-139
+  - 🇺🇸 美国-US-127
+  - 🇺🇸 美国-US-282
+  - 🇺🇸 美国-US-136
+  - 🇺🇸 美国-US-147
 rules:
 - MATCH,PROXY
