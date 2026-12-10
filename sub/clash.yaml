@@ -4,7 +4,21 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国-US-83
+- name: 🇨🇦 加拿大-CA-131
+  type: vmess
+  server: 172.67.244.14
+  port: 2095
+  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: 172.67.244.14
+  network: ws
+  ws-opts:
+    path: /hgcefomn
+    headers:
+      Host: 172.67.244.14
+- name: 🇺🇸 美国-US-44
   type: vless
   server: 170.114.52.2
   port: 443
@@ -16,21 +30,35 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-54
+- name: 🇺🇸 美国-US-243
   type: vmess
-  server: 141.193.213.20
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  server: 188.114.99.29
+  port: 443
+  uuid: b3a21def-5fcc-47a8-a6a0-a34e29d5288a
   alterId: 0
   cipher: auto
   tls: true
-  servername: matrix.phonicsindia.mobi
+  servername: 188.114.99.29
   network: ws
   ws-opts:
-    path: /
+    path: /wss51068
     headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-48
+      Host: 188.114.99.29
+- name: 🇨🇦 加拿大-CA-138
+  type: vmess
+  server: 172.67.192.191
+  port: 2095
+  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: 172.67.192.191
+  network: ws
+  ws-opts:
+    path: /hgcefomn
+    headers:
+      Host: 172.67.192.191
+- name: 🇺🇸 美国-US-128
   type: vmess
   server: 141.193.213.21
   port: 8443
@@ -44,29 +72,19 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-139
-  type: vmess
-  server: news.zoom.us
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-22
+  type: vless
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  servername: 104.18.37.228
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-109
-  type: vless
-  server: 140.248.186.54
-  port: 443
-  uuid: 3d4d55e5-84c8-4a57-95eb-783a4a7b927c
-  tls: true
-  servername: shared.fastly.steamstatic.com
-  network: xhttp
-- name: 🇺🇸 美国-US-16
+      Host: free.nadun.store
+- name: 🇺🇸 美国-US-11
   type: vless
   server: 104.16.148.244
   port: 8080
@@ -78,29 +96,32 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇺🇸 美国-US-84
-  type: vless
-  server: 104.17.145.43
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+- name: 🇺🇸 美国-US-53
+  type: vmess
+  server: 141.193.213.20
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: site.check-looks.space
+  servername: matrix.phonicsindia.mobi
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: site.check-looks.space
+      Host: matrix.phonicsindia.mobi
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇺🇸 美国-US-83
-  - 🇺🇸 美国-US-54
-  - 🇺🇸 美国-US-48
-  - 🇺🇸 美国-US-139
-  - 🇺🇸 美国-US-109
-  - 🇺🇸 美国-US-16
-  - 🇺🇸 美国-US-84
+  - 🇨🇦 加拿大-CA-131
+  - 🇺🇸 美国-US-44
+  - 🇺🇸 美国-US-243
+  - 🇨🇦 加拿大-CA-138
+  - 🇺🇸 美国-US-128
+  - 🇺🇸 美国-US-22
+  - 🇺🇸 美国-US-11
+  - 🇺🇸 美国-US-53
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -115,12 +136,13 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇺🇸 美国-US-83
-  - 🇺🇸 美国-US-54
-  - 🇺🇸 美国-US-48
-  - 🇺🇸 美国-US-139
-  - 🇺🇸 美国-US-109
-  - 🇺🇸 美国-US-16
-  - 🇺🇸 美国-US-84
+  - 🇨🇦 加拿大-CA-131
+  - 🇺🇸 美国-US-44
+  - 🇺🇸 美国-US-243
+  - 🇨🇦 加拿大-CA-138
+  - 🇺🇸 美国-US-128
+  - 🇺🇸 美国-US-22
+  - 🇺🇸 美国-US-11
+  - 🇺🇸 美国-US-53
 rules:
 - MATCH,PROXY
