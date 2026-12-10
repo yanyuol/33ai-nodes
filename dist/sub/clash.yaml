@@ -4,45 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国-US-113
-  type: vless
-  server: 188.114.97.6
-  port: 443
-  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
-  tls: true
-  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-  network: ws
-  ws-opts:
-    path: /9BozNyvQ8VdRvsYX?ed=2560fp=unsafe
-    headers:
-      Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-- name: 🇺🇸 美国-US-324
-  type: vless
-  server: www.gov.se
-  port: 8080
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-  tls: false
-  servername: www.gov.se
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-- name: 🇺🇸 美国-US-116
-  type: vmess
-  server: 104.17.77.77
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 🇺🇸 美国-US-192
+- name: 🇺🇸 美国-US-197
   type: vmess
   server: news.zoom.us
   port: 8443
@@ -56,7 +18,7 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-117
+- name: 🇺🇸 美国-US-166
   type: vmess
   server: 141.193.213.21
   port: 8443
@@ -70,7 +32,7 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-121
+- name: 🇺🇸 美国-US-151
   type: vmess
   server: 141.193.213.20
   port: 8443
@@ -84,29 +46,13 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-100
-  type: vless
-  server: 104.16.66.53
-  port: 443
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  tls: true
-  servername: senflarelink-node-x0ud9q.pages.dev
-  network: ws
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: senflarelink-node-x0ud9q.pages.dev
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇺🇸 美国-US-113
-  - 🇺🇸 美国-US-324
-  - 🇺🇸 美国-US-116
-  - 🇺🇸 美国-US-192
-  - 🇺🇸 美国-US-117
-  - 🇺🇸 美国-US-121
-  - 🇺🇸 美国-US-100
+  - 🇺🇸 美国-US-197
+  - 🇺🇸 美国-US-166
+  - 🇺🇸 美国-US-151
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -121,12 +67,8 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇺🇸 美国-US-113
-  - 🇺🇸 美国-US-324
-  - 🇺🇸 美国-US-116
-  - 🇺🇸 美国-US-192
-  - 🇺🇸 美国-US-117
-  - 🇺🇸 美国-US-121
-  - 🇺🇸 美国-US-100
+  - 🇺🇸 美国-US-197
+  - 🇺🇸 美国-US-166
+  - 🇺🇸 美国-US-151
 rules:
 - MATCH,PROXY
