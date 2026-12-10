@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-10 01:59:17 UTC",
-  "total": 11334,
-  "deduped": 5484,
-  "sample": 5484,
-  "ok": 898,
+  "updated": "2026-12-10 03:59:17 UTC",
+  "total": 11339,
+  "deduped": 5510,
+  "sample": 5510,
+  "ok": 905,
   "rate": 16.4,
   "proto": {
-    "vless": 1325,
-    "vmess": 4113,
-    "trojan": 1838,
-    "ss": 4058
+    "vless": 1337,
+    "vmess": 4105,
+    "trojan": 1833,
+    "ss": 4064
   },
   "sources": {
     "free18/v2ray:v.txt": {
@@ -21,17 +21,17 @@
     },
     "Pawdroid/Free-servers:sub": {
       "ok": true,
-      "lines": 8,
-      "parsed": 8,
+      "lines": 9,
+      "parsed": 9,
       "via": "jsDelivr",
-      "bytes": 1992
+      "bytes": 2504
     },
     "ermaozi/get_subscribe:subscribe/v2ray.txt": {
       "ok": true,
-      "lines": 384,
-      "parsed": 286,
+      "lines": 388,
+      "parsed": 289,
       "via": "jsDelivr",
-      "bytes": 71426
+      "bytes": 69225
     },
     "mahdibland/V2RayAggregator:sub/sub_merge.txt": {
       "ok": true,
@@ -73,10 +73,10 @@
     },
     "peasoft/NoMoreWalls:list.yml": {
       "ok": true,
-      "lines": 9321,
-      "parsed": 89,
+      "lines": 9266,
+      "parsed": 86,
       "via": "jsDelivr",
-      "bytes": 426275,
+      "bytes": 424683,
       "format": "yaml"
     },
     "zhangkaiitugithub/passcro:speednodes.yaml": {
@@ -96,10 +96,10 @@
     },
     "ripaojiedian/freenode:clash": {
       "ok": true,
-      "lines": 3813,
-      "parsed": 11,
+      "lines": 3840,
+      "parsed": 15,
       "via": "jsDelivr",
-      "bytes": 193373,
+      "bytes": 195582,
       "format": "yaml"
     }
   },
@@ -115,13 +115,13 @@
     }
   },
   "unvalidated_fallback": false,
-  "sub_nodes": 8,
-  "real_tested": 898,
-  "real_ok": 20,
-  "real_rate": 2.2,
-  "china_tested": 20,
-  "china_ok": 8,
-  "china_rate": 40.0,
+  "sub_nodes": 7,
+  "real_tested": 905,
+  "real_ok": 19,
+  "real_rate": 2.1,
+  "china_tested": 19,
+  "china_ok": 7,
+  "china_rate": 36.8,
   "china_min_probes": 2,
   "china_probe": "ping.pe TCP check from 13 mainland China probes; TCP pass != VLESS handshake pass (see china_check.json)"
 }

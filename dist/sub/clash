@@ -4,43 +4,19 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇬 新加坡-SG-01
+- name: 🇺🇸 美国-US-113
   type: vless
-  server: 104.26.13.31
-  port: 8080
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-  tls: false
-  servername: ip.sb
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-- name: 🇺🇸 美国-US-185
-  type: vless
-  server: 104.17.160.163
-  port: 2053
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  tls: true
-  servername: jghj-4yv.pages.dev
-  network: ws
-  ws-opts:
-    path: /app/api/proxyip=ProxyIP.US.CMLiussss.netfp=chrome
-    headers:
-      Host: jghj-4yv.pages.dev
-- name: 🇺🇸 美国-US-145
-  type: vless
-  server: 104.16.66.53
+  server: 188.114.97.6
   port: 443
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
   tls: true
-  servername: senflarelink-node-x0ud9q.pages.dev
+  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
   network: ws
   ws-opts:
-    path: /fp=chrome
+    path: /9BozNyvQ8VdRvsYX?ed=2560fp=unsafe
     headers:
-      Host: senflarelink-node-x0ud9q.pages.dev
-- name: 🇺🇸 美国-US-287
+      Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+- name: 🇺🇸 美国-US-324
   type: vless
   server: www.gov.se
   port: 8080
@@ -52,35 +28,7 @@ proxies:
     path: /
     headers:
       Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-- name: 🇺🇸 美国-US-163
-  type: vmess
-  server: 141.193.213.21
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-180
-  type: vmess
-  server: 141.193.213.20
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-102
+- name: 🇺🇸 美国-US-116
   type: vmess
   server: 104.17.77.77
   port: 8443
@@ -94,30 +42,71 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: 🇺🇸 美国-US-39
-  type: vless
-  server: 104.16.148.244
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  tls: false
-  servername: 104.16.148.244
+- name: 🇺🇸 美国-US-192
+  type: vmess
+  server: news.zoom.us
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: free.nadun.store
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-117
+  type: vmess
+  server: 141.193.213.21
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-121
+  type: vmess
+  server: 141.193.213.20
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-100
+  type: vless
+  server: 104.16.66.53
+  port: 443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  servername: senflarelink-node-x0ud9q.pages.dev
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: senflarelink-node-x0ud9q.pages.dev
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇸🇬 新加坡-SG-01
-  - 🇺🇸 美国-US-185
-  - 🇺🇸 美国-US-145
-  - 🇺🇸 美国-US-287
-  - 🇺🇸 美国-US-163
-  - 🇺🇸 美国-US-180
-  - 🇺🇸 美国-US-102
-  - 🇺🇸 美国-US-39
+  - 🇺🇸 美国-US-113
+  - 🇺🇸 美国-US-324
+  - 🇺🇸 美国-US-116
+  - 🇺🇸 美国-US-192
+  - 🇺🇸 美国-US-117
+  - 🇺🇸 美国-US-121
+  - 🇺🇸 美国-US-100
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -132,13 +121,12 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇸🇬 新加坡-SG-01
-  - 🇺🇸 美国-US-185
-  - 🇺🇸 美国-US-145
-  - 🇺🇸 美国-US-287
-  - 🇺🇸 美国-US-163
-  - 🇺🇸 美国-US-180
-  - 🇺🇸 美国-US-102
-  - 🇺🇸 美国-US-39
+  - 🇺🇸 美国-US-113
+  - 🇺🇸 美国-US-324
+  - 🇺🇸 美国-US-116
+  - 🇺🇸 美国-US-192
+  - 🇺🇸 美国-US-117
+  - 🇺🇸 美国-US-121
+  - 🇺🇸 美国-US-100
 rules:
 - MATCH,PROXY
