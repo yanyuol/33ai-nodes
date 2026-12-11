@@ -4,67 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇧🇷 巴西-BR-05
-  type: vless
-  server: 188.114.97.6
-  port: 443
-  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
-  tls: true
-  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-  network: ws
-  ws-opts:
-    path: /9BozNyvQ8VdRvsYX?ed=2560fp=unsafe
-    headers:
-      Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-- name: 🇺🇸 美国-US-148
-  type: vless
-  server: 104.17.160.163
-  port: 2053
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  tls: true
-  servername: jghj-4yv.pages.dev
-  network: ws
-  ws-opts:
-    path: /app/api/proxyip=ProxyIP.US.CMLiussss.net
-    headers:
-      Host: jghj-4yv.pages.dev
-- name: 🇺🇸 美国-US-162
-  type: vless
-  server: 104.18.79.242
-  port: 443
-  uuid: bb2a729c-6185-4170-8769-6f5b9f64d5b8
-  tls: true
-  servername: cloud-sync-3d1512-gw.maziarkish.workers.dev
-  network: ws
-  ws-opts:
-    path: /11290579a72cdb4e
-    headers:
-      Host: cloud-sync-3d1512-gw.maziarkish.workers.dev
-- name: 🇺🇸 美国-US-153
-  type: vless
-  server: 104.16.244.34
-  port: 2053
-  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
-  tls: true
-  servername: cffq.pages.dev
-  network: ws
-  ws-opts:
-    path: /?ed=2560fp=chrome
-    headers:
-      Host: cffq.pages.dev
-- name: 🇺🇸 美国-US-252
-  type: vless
-  server: web-tomcat.pages.dev
-  port: 443
-  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
-  tls: true
-  servername: web-tomcat.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: web-tomcat.pages.dev
-- name: 🇺🇸 美国-US-197
+- name: 🇺🇸 美国-US-184
   type: vless
   server: www.hcaptcha.com
   port: 80
@@ -76,7 +16,7 @@ proxies:
     path: /ZSwEHuFy9lC7zgDp
     headers:
       Host: worker3.faniw6556.workers.dev
-- name: 🇺🇸 美国-US-106
+- name: 🇺🇸 美国-US-152
   type: vless
   server: 8.6.112.0
   port: 443
@@ -88,19 +28,19 @@ proxies:
     path: /
     headers:
       Host: worker3.laneje8316.workers.dev
-- name: 🇺🇸 美国-US-154
+- name: 🇺🇸 美国-US-251
   type: vless
-  server: 104.16.66.53
+  server: web-tomcat.pages.dev
   port: 443
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
   tls: true
-  servername: senflarelink-node-x0ud9q.pages.dev
+  servername: web-tomcat.pages.dev
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: senflarelink-node-x0ud9q.pages.dev
-- name: 🇧🇷 巴西-BR-07
+      Host: web-tomcat.pages.dev
+- name: 🇧🇷 巴西-BR-06
   type: vless
   server: 188.114.96.9
   port: 443
@@ -112,7 +52,19 @@ proxies:
     path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj
     headers:
       Host: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
-- name: 🇺🇸 美国-US-339
+- name: 🇺🇸 美国-US-175
+  type: vless
+  server: 104.16.244.34
+  port: 2053
+  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
+  tls: true
+  servername: cffq.pages.dev
+  network: ws
+  ws-opts:
+    path: /?ed=2560fp=chrome
+    headers:
+      Host: cffq.pages.dev
+- name: 🇺🇸 美国-US-383
   type: vless
   server: www.gov.se
   port: 8080
@@ -124,7 +76,19 @@ proxies:
     path: /
     headers:
       Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-- name: 🇺🇸 美国-US-454
+- name: 🇺🇸 美国-US-192
+  type: vless
+  server: 104.16.66.53
+  port: 443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  servername: senflarelink-node-x0ud9q.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-x0ud9q.pages.dev
+- name: 🇺🇸 美国-US-473
   type: vless
   server: kozel.cc.cd
   port: 443
@@ -136,19 +100,7 @@ proxies:
     path: /118.151.222.66=17317fp=chromefp=chrome
     headers:
       Host: kozel.cc.cd
-- name: 🇺🇸 美国-US-403
-  type: vless
-  server: panel-silence.sukot-d58c2a.workers.dev
-  port: 2087
-  uuid: 948179c8-6884-4f1d-99dc-2b6c59a083eb
-  tls: true
-  servername: panel-silence.sukot-d58c2a.workers.dev
-  network: ws
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: panel-silence.sukot-d58c2a.workers.dev
-- name: 🇺🇸 美国-US-244
+- name: 🇺🇸 美国-US-296
   type: vmess
   server: news.zoom.us
   port: 8443
@@ -162,7 +114,7 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-198
+- name: 🇺🇸 美国-US-201
   type: vmess
   server: 141.193.213.20
   port: 8443
@@ -176,19 +128,7 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-112
-  type: vless
-  server: 170.114.52.2
-  port: 443
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-105
+- name: 🇺🇸 美国-US-182
   type: vmess
   server: 141.193.213.21
   port: 8443
@@ -202,57 +142,31 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇨🇦 加拿大-CA-131
-  type: vmess
-  server: fbi.gov
-  port: 8080
-  uuid: ef8c954e-014f-4b36-8273-9b5086afab34
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: bibliographic-sword-sequence-advertisers.trycloudflare.com
-  network: ws
-  ws-opts:
-    path: ef8c954e-014f-4b36-8273-9b5086afab34-vm
-    headers:
-      Host: bibliographic-sword-sequence-advertisers.trycloudflare.com
-- name: 🇺🇸 美国-US-172
+- name: 🇺🇸 美国-US-177
   type: vless
-  server: 104.17.145.43
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  tls: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🇺🇸 美国-US-74
-  type: vless
-  server: 104.18.37.228
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  tls: false
-  servername: 104.18.37.228
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇺🇸 美国-US-114
-  type: vless
-  server: 69.46.46.117
+  server: 170.114.52.2
   port: 443
-  uuid: Default
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
   tls: true
-  servername: ezaccess1-slv-ezaccess1-c8e8.up.railway.app
+  servername: matrix.phonicsindia.mobi
   network: ws
   ws-opts:
-    path: /ws/vless/Default?ed=2048
+    path: /
     headers:
-      Host: ezaccess1-slv-ezaccess1-c8e8.up.railway.app
-- name: 🇺🇸 美国-US-33
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-226
+  type: vless
+  server: soskeynets-vpn-production-98dc.up.railway.app
+  port: 443
+  uuid: 2072d835-f8f2-c8e4-c2be-905ab3b936c3
+  tls: true
+  servername: line-vpn-production-98dc.up.railway.app
+  network: ws
+  ws-opts:
+    path: /ws/2072d835-f8f2-c8e4-c2be-905ab3b936c3
+    headers:
+      Host: line-vpn-production-98dc.up.railway.app
+- name: 🇺🇸 美国-US-90
   type: vless
   server: 104.16.148.244
   port: 8080
@@ -264,31 +178,52 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
+- name: 🇺🇸 美国-US-13
+  type: vless
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  servername: 104.18.37.228
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇨🇦 加拿大-CA-114
+  type: vmess
+  server: 172.67.128.37
+  port: 2095
+  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: 172.67.128.37
+  network: ws
+  ws-opts:
+    path: /hgcefomn
+    headers:
+      Host: 172.67.128.37
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇧🇷 巴西-BR-05
-  - 🇺🇸 美国-US-148
-  - 🇺🇸 美国-US-162
-  - 🇺🇸 美国-US-153
-  - 🇺🇸 美国-US-252
-  - 🇺🇸 美国-US-197
-  - 🇺🇸 美国-US-106
-  - 🇺🇸 美国-US-154
-  - 🇧🇷 巴西-BR-07
-  - 🇺🇸 美国-US-339
-  - 🇺🇸 美国-US-454
-  - 🇺🇸 美国-US-403
-  - 🇺🇸 美国-US-244
-  - 🇺🇸 美国-US-198
-  - 🇺🇸 美国-US-112
-  - 🇺🇸 美国-US-105
-  - 🇨🇦 加拿大-CA-131
-  - 🇺🇸 美国-US-172
-  - 🇺🇸 美国-US-74
-  - 🇺🇸 美国-US-114
-  - 🇺🇸 美国-US-33
+  - 🇺🇸 美国-US-184
+  - 🇺🇸 美国-US-152
+  - 🇺🇸 美国-US-251
+  - 🇧🇷 巴西-BR-06
+  - 🇺🇸 美国-US-175
+  - 🇺🇸 美国-US-383
+  - 🇺🇸 美国-US-192
+  - 🇺🇸 美国-US-473
+  - 🇺🇸 美国-US-296
+  - 🇺🇸 美国-US-201
+  - 🇺🇸 美国-US-182
+  - 🇺🇸 美国-US-177
+  - 🇺🇸 美国-US-226
+  - 🇺🇸 美国-US-90
+  - 🇺🇸 美国-US-13
+  - 🇨🇦 加拿大-CA-114
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -303,26 +238,21 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇧🇷 巴西-BR-05
-  - 🇺🇸 美国-US-148
-  - 🇺🇸 美国-US-162
-  - 🇺🇸 美国-US-153
-  - 🇺🇸 美国-US-252
-  - 🇺🇸 美国-US-197
-  - 🇺🇸 美国-US-106
-  - 🇺🇸 美国-US-154
-  - 🇧🇷 巴西-BR-07
-  - 🇺🇸 美国-US-339
-  - 🇺🇸 美国-US-454
-  - 🇺🇸 美国-US-403
-  - 🇺🇸 美国-US-244
-  - 🇺🇸 美国-US-198
-  - 🇺🇸 美国-US-112
-  - 🇺🇸 美国-US-105
-  - 🇨🇦 加拿大-CA-131
-  - 🇺🇸 美国-US-172
-  - 🇺🇸 美国-US-74
-  - 🇺🇸 美国-US-114
-  - 🇺🇸 美国-US-33
+  - 🇺🇸 美国-US-184
+  - 🇺🇸 美国-US-152
+  - 🇺🇸 美国-US-251
+  - 🇧🇷 巴西-BR-06
+  - 🇺🇸 美国-US-175
+  - 🇺🇸 美国-US-383
+  - 🇺🇸 美国-US-192
+  - 🇺🇸 美国-US-473
+  - 🇺🇸 美国-US-296
+  - 🇺🇸 美国-US-201
+  - 🇺🇸 美国-US-182
+  - 🇺🇸 美国-US-177
+  - 🇺🇸 美国-US-226
+  - 🇺🇸 美国-US-90
+  - 🇺🇸 美国-US-13
+  - 🇨🇦 加拿大-CA-114
 rules:
 - MATCH,PROXY
