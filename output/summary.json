@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-10 18:00:07 UTC",
-  "total": 11772,
-  "deduped": 5518,
-  "sample": 5518,
-  "ok": 1125,
+  "updated": "2026-12-11 00:00:01 UTC",
+  "total": 11777,
+  "deduped": 5519,
+  "sample": 5519,
+  "ok": 1127,
   "rate": 20.4,
   "proto": {
-    "trojan": 1822,
-    "vless": 1349,
-    "vmess": 4635,
-    "ss": 3966
+    "trojan": 1824,
+    "vless": 1326,
+    "vmess": 4657,
+    "ss": 3970
   },
   "sources": {
     "free18/v2ray:v.txt": {
@@ -50,10 +50,10 @@
     },
     "lanzm/MetaFetch:list.txt": {
       "ok": true,
-      "lines": 198,
-      "parsed": 198,
+      "lines": 206,
+      "parsed": 205,
       "via": "jsDelivr",
-      "bytes": 42291
+      "bytes": 43915
     },
     "anaer/Sub:clash.yaml": {
       "ok": true,
@@ -65,10 +65,10 @@
     },
     "chengaopan/AutoMergePublicNodes:list.yml": {
       "ok": true,
-      "lines": 9304,
-      "parsed": 88,
+      "lines": 9264,
+      "parsed": 86,
       "via": "jsDelivr",
-      "bytes": 425237,
+      "bytes": 424918,
       "format": "yaml"
     },
     "peasoft/NoMoreWalls:list.yml": {
@@ -115,13 +115,13 @@
     }
   },
   "unvalidated_fallback": false,
-  "sub_nodes": 8,
-  "real_tested": 1125,
-  "real_ok": 20,
-  "real_rate": 1.8,
-  "china_tested": 20,
-  "china_ok": 8,
-  "china_rate": 40.0,
+  "sub_nodes": 44,
+  "real_tested": 1127,
+  "real_ok": 65,
+  "real_rate": 5.8,
+  "china_tested": 65,
+  "china_ok": 44,
+  "china_rate": 67.7,
   "china_min_probes": 2,
   "china_probe": "ping.pe TCP check from 13 mainland China probes; TCP pass != VLESS handshake pass (see china_check.json)"
 }

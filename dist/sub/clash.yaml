@@ -4,21 +4,399 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇦 加拿大-CA-131
-  type: vmess
-  server: 172.67.244.14
-  port: 2095
-  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: 172.67.244.14
+- name: 🇸🇬 新加坡-SG-20
+  type: vless
+  server: 159.223.71.229
+  port: 443
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  tls: true
+  servername: tvvtvtv.pages.dev
   network: ws
   ws-opts:
-    path: /hgcefomn
+    path: /
     headers:
-      Host: 172.67.244.14
-- name: 🇺🇸 美国-US-44
+      Host: tvvtvtv.pages.dev
+- name: 🇰🇷 韩国-KR-10
+  type: vless
+  server: 140.245.65.122
+  port: 443
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  tls: true
+  servername: tvvtvtv.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: tvvtvtv.pages.dev
+- name: 🇧🇷 巴西-BR-10
+  type: vless
+  server: 188.114.97.6
+  port: 2096
+  uuid: 83a589e2-3680-4bc2-a4e6-ed8f2d2452b4
+  tls: true
+  servername: emotioNAl-haPPInEsswO85E1O13D.oNeeAt.co
+  network: grpc
+- name: 🇺🇸 美国-US-151
+  type: vless
+  server: 104.17.160.163
+  port: 2053
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  tls: true
+  servername: jghj-4yv.pages.dev
+  network: ws
+  ws-opts:
+    path: /app/api/proxyip=ProxyIP.US.CMLiussss.net
+    headers:
+      Host: jghj-4yv.pages.dev
+- name: 🇺🇸 美国-US-306
+  type: vless
+  server: web-tomcat.pages.dev
+  port: 443
+  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
+  tls: true
+  servername: web-tomcat.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: web-tomcat.pages.dev
+- name: 🇺🇸 美国-US-129
+  type: vless
+  server: 104.18.79.242
+  port: 443
+  uuid: bb2a729c-6185-4170-8769-6f5b9f64d5b8
+  tls: true
+  servername: cloud-sync-3d1512-gw.maziarkish.workers.dev
+  network: ws
+  ws-opts:
+    path: /11290579a72cdb4e
+    headers:
+      Host: cloud-sync-3d1512-gw.maziarkish.workers.dev
+- name: 🇺🇸 美国-US-148
+  type: vless
+  server: 104.16.244.34
+  port: 2053
+  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
+  tls: true
+  servername: cffq.pages.dev
+  network: ws
+  ws-opts:
+    path: /?ed=2560fp=chrome
+    headers:
+      Host: cffq.pages.dev
+- name: 🇺🇸 美国-US-102
+  type: vless
+  server: 8.6.112.0
+  port: 443
+  uuid: 369686d3-3758-42e6-af32-36fcc2f425dc
+  tls: true
+  servername: worker3.laneje8316.workers.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: worker3.laneje8316.workers.dev
+- name: 🇺🇸 美国-US-429
+  type: vless
+  server: www.gov.se
+  port: 8080
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  tls: false
+  servername: www.gov.se
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+- name: 🇺🇸 美国-US-169
+  type: vless
+  server: 104.16.66.53
+  port: 443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  servername: senflarelink-node-x0ud9q.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-x0ud9q.pages.dev
+- name: 🇺🇸 美国-US-302
+  type: vless
+  server: 107.173.80.146
+  port: 8443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  servername: senflarelink-node-4ov84o.pages.dev
+  network: ws
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+- name: 🇧🇷 巴西-BR-09
+  type: vless
+  server: 188.114.97.6
+  port: 443
+  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
+  tls: true
+  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+  network: ws
+  ws-opts:
+    path: /9BozNyvQ8VdRvsYX?ed=2560fp=unsafe
+    headers:
+      Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+- name: 🇧🇷 巴西-BR-03
+  type: vless
+  server: 188.114.96.9
+  port: 443
+  uuid: 2e305ebe-f6e6-4689-b32f-cd04ab5ff541
+  tls: true
+  servername: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
+  network: ws
+  ws-opts:
+    path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj
+    headers:
+      Host: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
+- name: 🇺🇸 美国-US-453
+  type: vless
+  server: panel-silence.sukot-d58c2a.workers.dev
+  port: 2087
+  uuid: 948179c8-6884-4f1d-99dc-2b6c59a083eb
+  tls: true
+  servername: panel-silence.sukot-d58c2a.workers.dev
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: panel-silence.sukot-d58c2a.workers.dev
+- name: 🇩🇪 德国-DE-39
+  type: vless
+  server: 94.156.122.37
+  port: 443
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  tls: true
+  servername: tvvtvtv.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: tvvtvtv.pages.dev
+- name: 🇫🇷 法国-FR-22
+  type: vless
+  server: 45.155.103.57
+  port: 8443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  servername: senflarelink-node-4ov84o.pages.dev
+  network: ws
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+- name: 🇩🇪 德国-DE-16
+  type: vless
+  server: 176.124.221.157
+  port: 443
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  tls: true
+  servername: tvvtvtv.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: tvvtvtv.pages.dev
+- name: 🇳🇱 荷兰-NL-13
+  type: vless
+  server: 194.246.82.9
+  port: 8443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  servername: senflarelink-node-4ov84o.pages.dev
+  network: ws
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+- name: 🇳🇱 荷兰-NL-20
+  type: vless
+  server: 89.110.87.114
+  port: 8443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  servername: senflarelink-node-4ov84o.pages.dev
+  network: ws
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+- name: 🇫🇷 法国-FR-29
+  type: vless
+  server: 169.58.216.193
+  port: 8443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  servername: senflarelink-node-4ov84o.pages.dev
+  network: ws
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+- name: 🇩🇪 德国-DE-35
+  type: vless
+  server: 5.39.249.167
+  port: 443
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  tls: true
+  servername: tvvtvtv.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: tvvtvtv.pages.dev
+- name: 🇳🇱 荷兰-NL-15
+  type: vless
+  server: 109.107.164.64
+  port: 8443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  servername: senflarelink-node-4ov84o.pages.dev
+  network: ws
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+- name: 🇺🇸 美国-US-341
+  type: vless
+  server: kozel.cc.cd
+  port: 443
+  uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
+  tls: true
+  servername: kozel.cc.cd
+  network: ws
+  ws-opts:
+    path: /118.151.222.66=17317fp=chromefp=chrome
+    headers:
+      Host: kozel.cc.cd
+- name: 🇫🇷 法国-FR-18
+  type: vless
+  server: 31.59.103.62
+  port: 8443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  servername: senflarelink-node-4ov84o.pages.dev
+  network: ws
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+- name: 🇨🇾 塞浦路斯-CY-39
+  type: vless
+  server: 94.156.189.144
+  port: 8443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  servername: senflarelink-node-4ov84o.pages.dev
+  network: ws
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+- name: 🇱🇻 拉脱维亚-LV-07
+  type: vless
+  server: 45.158.169.176
+  port: 8443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  servername: senflarelink-node-4ov84o.pages.dev
+  network: ws
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+- name: 🇪🇪 爱沙尼亚-EE-07
+  type: vless
+  server: 185.36.142.21
+  port: 8443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  servername: senflarelink-node-4ov84o.pages.dev
+  network: ws
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+- name: 🇱🇻 拉脱维亚-LV-04
+  type: vless
+  server: 203.18.98.163
+  port: 8443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  servername: senflarelink-node-4ov84o.pages.dev
+  network: ws
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+- name: 🇱🇻 拉脱维亚-LV-03
+  type: vless
+  server: 188.215.31.36
+  port: 8443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  servername: senflarelink-node-4ov84o.pages.dev
+  network: ws
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+- name: 🇱🇻 拉脱维亚-LV-06
+  type: vless
+  server: 188.215.31.134
+  port: 8443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  servername: senflarelink-node-4ov84o.pages.dev
+  network: ws
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+- name: 🇱🇻 拉脱维亚-LV-09
+  type: vless
+  server: 46.8.233.177
+  port: 8443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  servername: senflarelink-node-4ov84o.pages.dev
+  network: ws
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+- name: 🇲🇾 马来西亚-MY-02
+  type: vless
+  server: 56.68.92.77
+  port: 443
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  tls: true
+  servername: tvvtvtv.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: tvvtvtv.pages.dev
+- name: 🇻🇳 越南-VN-05
+  type: vless
+  server: 163.61.74.121
+  port: 443
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  tls: true
+  servername: tvvtvtv.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: tvvtvtv.pages.dev
+- name: 🇺🇸 美国-US-74
   type: vless
   server: 170.114.52.2
   port: 443
@@ -30,73 +408,7 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-243
-  type: vmess
-  server: 188.114.99.29
-  port: 443
-  uuid: b3a21def-5fcc-47a8-a6a0-a34e29d5288a
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: 188.114.99.29
-  network: ws
-  ws-opts:
-    path: /wss51068
-    headers:
-      Host: 188.114.99.29
-- name: 🇨🇦 加拿大-CA-138
-  type: vmess
-  server: 172.67.192.191
-  port: 2095
-  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: 172.67.192.191
-  network: ws
-  ws-opts:
-    path: /hgcefomn
-    headers:
-      Host: 172.67.192.191
-- name: 🇺🇸 美国-US-128
-  type: vmess
-  server: 141.193.213.21
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-22
-  type: vless
-  server: 104.18.37.228
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  tls: false
-  servername: 104.18.37.228
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇺🇸 美国-US-11
-  type: vless
-  server: 104.16.148.244
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  tls: false
-  servername: 104.16.148.244
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇺🇸 美国-US-53
+- name: 🇺🇸 美国-US-93
   type: vmess
   server: 141.193.213.20
   port: 8443
@@ -110,18 +422,170 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-149
+  type: vmess
+  server: 141.193.213.21
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-209
+  type: vmess
+  server: news.zoom.us
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-214
+  type: vmess
+  server: 47.253.60.200
+  port: 443
+  uuid: b36473e1-49c5-438e-85c4-d56796200585
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: 47.253.60.200
+  network: ws
+  ws-opts:
+    path: /swoole
+    headers:
+      Host: 47.253.60.200
+- name: 🇺🇸 美国-US-158
+  type: vless
+  server: www.hcaptcha.com
+  port: 80
+  uuid: 33ad0b97-01c5-48b0-8530-440b90e756aa
+  tls: false
+  servername: www.hcaptcha.com
+  network: ws
+  ws-opts:
+    path: /ZSwEHuFy9lC7zgDp
+    headers:
+      Host: worker3.faniw6556.workers.dev
+- name: 🇺🇸 美国-US-69
+  type: vless
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  servername: 104.18.37.228
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇨🇦 加拿大-CA-106
+  type: vmess
+  server: 172.67.197.57
+  port: 2095
+  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: 172.67.197.57
+  network: ws
+  ws-opts:
+    path: /hgcefomn
+    headers:
+      Host: 172.67.197.57
+- name: 🇺🇸 美国-US-46
+  type: vless
+  server: 104.26.13.31
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  tls: false
+  servername: ip.sb
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+- name: 🇺🇸 美国-US-111
+  type: vless
+  server: 104.19.168.19
+  port: 2096
+  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
+  tls: true
+  servername: 1-5l3.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 1-5l3.pages.dev
+- name: 🇳🇱 荷兰-NL-19
+  type: vless
+  server: 89.110.122.18
+  port: 8443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  servername: senflarelink-node-4ov84o.pages.dev
+  network: ws
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇨🇦 加拿大-CA-131
-  - 🇺🇸 美国-US-44
-  - 🇺🇸 美国-US-243
-  - 🇨🇦 加拿大-CA-138
-  - 🇺🇸 美国-US-128
-  - 🇺🇸 美国-US-22
-  - 🇺🇸 美国-US-11
-  - 🇺🇸 美国-US-53
+  - 🇸🇬 新加坡-SG-20
+  - 🇰🇷 韩国-KR-10
+  - 🇧🇷 巴西-BR-10
+  - 🇺🇸 美国-US-151
+  - 🇺🇸 美国-US-306
+  - 🇺🇸 美国-US-129
+  - 🇺🇸 美国-US-148
+  - 🇺🇸 美国-US-102
+  - 🇺🇸 美国-US-429
+  - 🇺🇸 美国-US-169
+  - 🇺🇸 美国-US-302
+  - 🇧🇷 巴西-BR-09
+  - 🇧🇷 巴西-BR-03
+  - 🇺🇸 美国-US-453
+  - 🇩🇪 德国-DE-39
+  - 🇫🇷 法国-FR-22
+  - 🇩🇪 德国-DE-16
+  - 🇳🇱 荷兰-NL-13
+  - 🇳🇱 荷兰-NL-20
+  - 🇫🇷 法国-FR-29
+  - 🇩🇪 德国-DE-35
+  - 🇳🇱 荷兰-NL-15
+  - 🇺🇸 美国-US-341
+  - 🇫🇷 法国-FR-18
+  - 🇨🇾 塞浦路斯-CY-39
+  - 🇱🇻 拉脱维亚-LV-07
+  - 🇪🇪 爱沙尼亚-EE-07
+  - 🇱🇻 拉脱维亚-LV-04
+  - 🇱🇻 拉脱维亚-LV-03
+  - 🇱🇻 拉脱维亚-LV-06
+  - 🇱🇻 拉脱维亚-LV-09
+  - 🇲🇾 马来西亚-MY-02
+  - 🇻🇳 越南-VN-05
+  - 🇺🇸 美国-US-74
+  - 🇺🇸 美国-US-93
+  - 🇺🇸 美国-US-149
+  - 🇺🇸 美国-US-209
+  - 🇺🇸 美国-US-214
+  - 🇺🇸 美国-US-158
+  - 🇺🇸 美国-US-69
+  - 🇨🇦 加拿大-CA-106
+  - 🇺🇸 美国-US-46
+  - 🇺🇸 美国-US-111
+  - 🇳🇱 荷兰-NL-19
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -136,13 +600,49 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇨🇦 加拿大-CA-131
-  - 🇺🇸 美国-US-44
-  - 🇺🇸 美国-US-243
-  - 🇨🇦 加拿大-CA-138
-  - 🇺🇸 美国-US-128
-  - 🇺🇸 美国-US-22
-  - 🇺🇸 美国-US-11
-  - 🇺🇸 美国-US-53
+  - 🇸🇬 新加坡-SG-20
+  - 🇰🇷 韩国-KR-10
+  - 🇧🇷 巴西-BR-10
+  - 🇺🇸 美国-US-151
+  - 🇺🇸 美国-US-306
+  - 🇺🇸 美国-US-129
+  - 🇺🇸 美国-US-148
+  - 🇺🇸 美国-US-102
+  - 🇺🇸 美国-US-429
+  - 🇺🇸 美国-US-169
+  - 🇺🇸 美国-US-302
+  - 🇧🇷 巴西-BR-09
+  - 🇧🇷 巴西-BR-03
+  - 🇺🇸 美国-US-453
+  - 🇩🇪 德国-DE-39
+  - 🇫🇷 法国-FR-22
+  - 🇩🇪 德国-DE-16
+  - 🇳🇱 荷兰-NL-13
+  - 🇳🇱 荷兰-NL-20
+  - 🇫🇷 法国-FR-29
+  - 🇩🇪 德国-DE-35
+  - 🇳🇱 荷兰-NL-15
+  - 🇺🇸 美国-US-341
+  - 🇫🇷 法国-FR-18
+  - 🇨🇾 塞浦路斯-CY-39
+  - 🇱🇻 拉脱维亚-LV-07
+  - 🇪🇪 爱沙尼亚-EE-07
+  - 🇱🇻 拉脱维亚-LV-04
+  - 🇱🇻 拉脱维亚-LV-03
+  - 🇱🇻 拉脱维亚-LV-06
+  - 🇱🇻 拉脱维亚-LV-09
+  - 🇲🇾 马来西亚-MY-02
+  - 🇻🇳 越南-VN-05
+  - 🇺🇸 美国-US-74
+  - 🇺🇸 美国-US-93
+  - 🇺🇸 美国-US-149
+  - 🇺🇸 美国-US-209
+  - 🇺🇸 美国-US-214
+  - 🇺🇸 美国-US-158
+  - 🇺🇸 美国-US-69
+  - 🇨🇦 加拿大-CA-106
+  - 🇺🇸 美国-US-46
+  - 🇺🇸 美国-US-111
+  - 🇳🇱 荷兰-NL-19
 rules:
 - MATCH,PROXY
