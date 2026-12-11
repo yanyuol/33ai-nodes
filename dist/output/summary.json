@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-11 01:03:29 UTC",
-  "total": 11778,
-  "deduped": 5533,
-  "sample": 5533,
-  "ok": 1128,
-  "rate": 20.4,
+  "updated": "2026-12-11 01:58:55 UTC",
+  "total": 11777,
+  "deduped": 5519,
+  "sample": 5519,
+  "ok": 1130,
+  "rate": 20.5,
   "proto": {
     "trojan": 1824,
-    "vless": 1310,
-    "vmess": 4650,
-    "ss": 3994
+    "vless": 1326,
+    "vmess": 4657,
+    "ss": 3970
   },
   "sources": {
     "free18/v2ray:v.txt": {
@@ -24,7 +24,7 @@
       "lines": 5,
       "parsed": 5,
       "via": "jsDelivr",
-      "bytes": 1128
+      "bytes": 1252
     },
     "ermaozi/get_subscribe:subscribe/v2ray.txt": {
       "ok": true,
@@ -50,10 +50,10 @@
     },
     "lanzm/MetaFetch:list.txt": {
       "ok": true,
-      "lines": 210,
-      "parsed": 209,
+      "lines": 206,
+      "parsed": 205,
       "via": "jsDelivr",
-      "bytes": 41411
+      "bytes": 43915
     },
     "anaer/Sub:clash.yaml": {
       "ok": true,
@@ -73,10 +73,10 @@
     },
     "peasoft/NoMoreWalls:list.yml": {
       "ok": true,
-      "lines": 9264,
+      "lines": 9266,
       "parsed": 86,
       "via": "jsDelivr",
-      "bytes": 424918,
+      "bytes": 424683,
       "format": "yaml"
     },
     "zhangkaiitugithub/passcro:speednodes.yaml": {
@@ -89,10 +89,10 @@
     },
     "ripaojiedian/freenode:sub": {
       "ok": true,
-      "lines": 18,
-      "parsed": 12,
+      "lines": 20,
+      "parsed": 15,
       "via": "jsDelivr",
-      "bytes": 5568
+      "bytes": 6264
     },
     "ripaojiedian/freenode:clash": {
       "ok": true,
@@ -115,13 +115,13 @@
     }
   },
   "unvalidated_fallback": false,
-  "sub_nodes": 24,
-  "real_tested": 1128,
-  "real_ok": 44,
-  "real_rate": 3.9,
-  "china_tested": 44,
-  "china_ok": 24,
-  "china_rate": 54.5,
+  "sub_nodes": 21,
+  "real_tested": 1130,
+  "real_ok": 41,
+  "real_rate": 3.6,
+  "china_tested": 41,
+  "china_ok": 21,
+  "china_rate": 51.2,
   "china_min_probes": 2,
   "china_probe": "ping.pe TCP check from 13 mainland China probes; TCP pass != VLESS handshake pass (see china_check.json)"
 }
