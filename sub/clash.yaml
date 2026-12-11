@@ -4,33 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇦 加拿大-CA-92
-  type: vmess
-  server: 104.26.0.56
-  port: 2086
-  uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: ip14.freegradely.xyz
-  network: ws
-  ws-opts:
-    path: github.com/Alvin9999
-    headers:
-      Host: ip14.freegradely.xyz
-- name: 🇺🇸 美国-US-179
-  type: vless
-  server: 170.114.52.2
-  port: 443
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-280
+- name: 🇺🇸 美国-US-209
   type: vmess
   server: news.zoom.us
   port: 8443
@@ -44,71 +18,11 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-152
-  type: vmess
-  server: 141.193.213.21
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-122
-  type: vmess
-  server: 141.193.213.20
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-91
-  type: vless
-  server: 104.16.148.244
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  tls: false
-  servername: 104.16.148.244
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇺🇸 美国-US-130
-  type: vmess
-  server: 104.17.77.77
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: 104.17.77.77
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇨🇦 加拿大-CA-92
-  - 🇺🇸 美国-US-179
-  - 🇺🇸 美国-US-280
-  - 🇺🇸 美国-US-152
-  - 🇺🇸 美国-US-122
-  - 🇺🇸 美国-US-91
-  - 🇺🇸 美国-US-130
+  - 🇺🇸 美国-US-209
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -123,12 +37,6 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇨🇦 加拿大-CA-92
-  - 🇺🇸 美国-US-179
-  - 🇺🇸 美国-US-280
-  - 🇺🇸 美国-US-152
-  - 🇺🇸 美国-US-122
-  - 🇺🇸 美国-US-91
-  - 🇺🇸 美国-US-130
+  - 🇺🇸 美国-US-209
 rules:
 - MATCH,PROXY
