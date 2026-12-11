@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-11 15:57:36 UTC",
-  "total": 11858,
-  "deduped": 5520,
-  "sample": 5520,
-  "ok": 1138,
-  "rate": 20.6,
+  "updated": "2026-12-11 17:35:59 UTC",
+  "total": 11882,
+  "deduped": 5590,
+  "sample": 5590,
+  "ok": 1143,
+  "rate": 20.4,
   "proto": {
-    "vless": 1354,
-    "vmess": 4717,
-    "trojan": 1822,
-    "ss": 3965
+    "vless": 1322,
+    "vmess": 4721,
+    "trojan": 1802,
+    "ss": 4037
   },
   "sources": {
     "free18/v2ray:v.txt": {
@@ -21,17 +21,17 @@
     },
     "Pawdroid/Free-servers:sub": {
       "ok": true,
-      "lines": 10,
-      "parsed": 10,
+      "lines": 6,
+      "parsed": 6,
       "via": "jsDelivr",
-      "bytes": 2396
+      "bytes": 1812
     },
     "ermaozi/get_subscribe:subscribe/v2ray.txt": {
       "ok": true,
-      "lines": 60,
-      "parsed": 58,
+      "lines": 57,
+      "parsed": 51,
       "via": "jsDelivr",
-      "bytes": 13400
+      "bytes": 14556
     },
     "mahdibland/V2RayAggregator:sub/sub_merge.txt": {
       "ok": true,
@@ -42,18 +42,18 @@
     },
     "mahdibland/V2RayAggregator:sub/sub_merge_yaml.yml": {
       "ok": true,
-      "lines": 4491,
-      "parsed": 4406,
+      "lines": 4475,
+      "parsed": 4391,
       "via": "jsDelivr",
-      "bytes": 1025617,
+      "bytes": 1022698,
       "format": "yaml"
     },
     "lanzm/MetaFetch:list.txt": {
       "ok": true,
-      "lines": 224,
-      "parsed": 223,
+      "lines": 276,
+      "parsed": 275,
       "via": "jsDelivr",
-      "bytes": 49846
+      "bytes": 56098
     },
     "anaer/Sub:clash.yaml": {
       "ok": true,
@@ -65,10 +65,10 @@
     },
     "chengaopan/AutoMergePublicNodes:list.yml": {
       "ok": true,
-      "lines": 9335,
-      "parsed": 91,
+      "lines": 9264,
+      "parsed": 86,
       "via": "jsDelivr",
-      "bytes": 426966,
+      "bytes": 424918,
       "format": "yaml"
     },
     "peasoft/NoMoreWalls:list.yml": {
@@ -89,10 +89,10 @@
     },
     "ripaojiedian/freenode:sub": {
       "ok": true,
-      "lines": 18,
-      "parsed": 12,
+      "lines": 20,
+      "parsed": 15,
       "via": "jsDelivr",
-      "bytes": 5568
+      "bytes": 6264
     },
     "ripaojiedian/freenode:clash": {
       "ok": true,
@@ -115,13 +115,13 @@
     }
   },
   "unvalidated_fallback": false,
-  "sub_nodes": 5,
-  "real_tested": 1138,
-  "real_ok": 13,
-  "real_rate": 1.1,
-  "china_tested": 13,
-  "china_ok": 5,
-  "china_rate": 38.5,
+  "sub_nodes": 7,
+  "real_tested": 1143,
+  "real_ok": 17,
+  "real_rate": 1.5,
+  "china_tested": 17,
+  "china_ok": 7,
+  "china_rate": 41.2,
   "china_min_probes": 2,
   "china_probe": "ping.pe TCP check from 13 mainland China probes; TCP pass != VLESS handshake pass (see china_check.json)"
 }
