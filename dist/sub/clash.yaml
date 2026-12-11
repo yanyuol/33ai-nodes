@@ -4,33 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国-US-210
-  type: vmess
-  server: news.zoom.us
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-136
-  type: vless
-  server: 170.114.52.2
-  port: 443
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-123
+- name: 🇺🇸 美国-US-167
   type: vmess
   server: 141.193.213.20
   port: 8443
@@ -44,9 +18,35 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-89
+- name: 🇺🇸 美国-US-151
   type: vmess
   server: 141.193.213.21
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-189
+  type: vless
+  server: 170.114.52.2
+  port: 443
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-261
+  type: vmess
+  server: news.zoom.us
   port: 8443
   uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
   alterId: 0
@@ -62,10 +62,10 @@ proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇺🇸 美国-US-210
-  - 🇺🇸 美国-US-136
-  - 🇺🇸 美国-US-123
-  - 🇺🇸 美国-US-89
+  - 🇺🇸 美国-US-167
+  - 🇺🇸 美国-US-151
+  - 🇺🇸 美国-US-189
+  - 🇺🇸 美国-US-261
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -80,9 +80,9 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇺🇸 美国-US-210
-  - 🇺🇸 美国-US-136
-  - 🇺🇸 美国-US-123
-  - 🇺🇸 美国-US-89
+  - 🇺🇸 美国-US-167
+  - 🇺🇸 美国-US-151
+  - 🇺🇸 美国-US-189
+  - 🇺🇸 美国-US-261
 rules:
 - MATCH,PROXY

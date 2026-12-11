@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-11 19:58:07 UTC",
+  "updated": "2026-12-11 21:57:37 UTC",
   "total": 11889,
-  "deduped": 5590,
-  "sample": 5590,
-  "ok": 1149,
+  "deduped": 5588,
+  "sample": 5588,
+  "ok": 1151,
   "rate": 20.6,
   "proto": {
-    "vless": 1327,
-    "vmess": 4718,
-    "trojan": 1808,
-    "ss": 4036
+    "vless": 1320,
+    "vmess": 4723,
+    "trojan": 1806,
+    "ss": 4040
   },
   "sources": {
     "free18/v2ray:v.txt": {
@@ -21,10 +21,10 @@
     },
     "Pawdroid/Free-servers:sub": {
       "ok": true,
-      "lines": 9,
-      "parsed": 9,
+      "lines": 6,
+      "parsed": 6,
       "via": "jsDelivr",
-      "bytes": 2608
+      "bytes": 1812
     },
     "ermaozi/get_subscribe:subscribe/v2ray.txt": {
       "ok": true,
@@ -50,10 +50,10 @@
     },
     "lanzm/MetaFetch:list.txt": {
       "ok": true,
-      "lines": 273,
-      "parsed": 272,
+      "lines": 276,
+      "parsed": 275,
       "via": "jsDelivr",
-      "bytes": 54329
+      "bytes": 56098
     },
     "anaer/Sub:clash.yaml": {
       "ok": true,
@@ -116,12 +116,12 @@
   },
   "unvalidated_fallback": false,
   "sub_nodes": 4,
-  "real_tested": 1149,
-  "real_ok": 15,
-  "real_rate": 1.3,
-  "china_tested": 15,
+  "real_tested": 1151,
+  "real_ok": 14,
+  "real_rate": 1.2,
+  "china_tested": 14,
   "china_ok": 4,
-  "china_rate": 26.7,
+  "china_rate": 28.6,
   "china_min_probes": 2,
   "china_probe": "ping.pe TCP check from 13 mainland China probes; TCP pass != VLESS handshake pass (see china_check.json)"
 }
