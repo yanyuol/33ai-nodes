@@ -4,21 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国-US-180
-  type: vmess
-  server: 141.193.213.20
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-188
+- name: 🇺🇸 美国-US-151
   type: vless
   server: 170.114.52.2
   port: 443
@@ -30,21 +16,7 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-173
-  type: vmess
-  server: 141.193.213.21
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-297
+- name: 🇺🇸 美国-US-221
   type: vmess
   server: news.zoom.us
   port: 8443
@@ -58,7 +30,21 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇦 乌克兰-UA-02
+- name: 🇺🇸 美国-US-106
+  type: vmess
+  server: 141.193.213.20
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇦 乌克兰-UA-01
   type: vless
   server: 91.196.163.185
   port: 443
@@ -70,15 +56,29 @@ proxies:
     path: /cdn-cgi/ws
     headers:
       Host: uk1.connectsuite.org
+- name: 🇺🇸 美国-US-89
+  type: vmess
+  server: 141.193.213.21
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇺🇸 美国-US-180
-  - 🇺🇸 美国-US-188
-  - 🇺🇸 美国-US-173
-  - 🇺🇸 美国-US-297
-  - 🇺🇦 乌克兰-UA-02
+  - 🇺🇸 美国-US-151
+  - 🇺🇸 美国-US-221
+  - 🇺🇸 美国-US-106
+  - 🇺🇦 乌克兰-UA-01
+  - 🇺🇸 美国-US-89
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -93,10 +93,10 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇺🇸 美国-US-180
-  - 🇺🇸 美国-US-188
-  - 🇺🇸 美国-US-173
-  - 🇺🇸 美国-US-297
-  - 🇺🇦 乌克兰-UA-02
+  - 🇺🇸 美国-US-151
+  - 🇺🇸 美国-US-221
+  - 🇺🇸 美国-US-106
+  - 🇺🇦 乌克兰-UA-01
+  - 🇺🇸 美国-US-89
 rules:
 - MATCH,PROXY
