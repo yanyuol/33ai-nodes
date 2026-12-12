@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-12 13:58:09 UTC",
-  "total": 11889,
-  "deduped": 5670,
-  "sample": 5670,
-  "ok": 1151,
-  "rate": 20.3,
+  "updated": "2026-12-12 15:57:25 UTC",
+  "total": 11948,
+  "deduped": 5728,
+  "sample": 5728,
+  "ok": 1155,
+  "rate": 20.2,
   "proto": {
-    "vless": 1340,
-    "vmess": 4639,
+    "vless": 1417,
+    "vmess": 4614,
     "trojan": 1810,
-    "ss": 4100
+    "ss": 4107
   },
   "sources": {
     "free18/v2ray:v.txt": {
       "ok": true,
-      "lines": 207,
-      "parsed": 179,
+      "lines": 306,
+      "parsed": 269,
       "via": "jsDelivr",
-      "bytes": 73265
+      "bytes": 114797
     },
     "Pawdroid/Free-servers:sub": {
       "ok": true,
-      "lines": 20,
-      "parsed": 20,
+      "lines": 6,
+      "parsed": 5,
       "via": "jsDelivr",
-      "bytes": 5624
+      "bytes": 1304
     },
     "ermaozi/get_subscribe:subscribe/v2ray.txt": {
       "ok": true,
@@ -50,10 +50,10 @@
     },
     "lanzm/MetaFetch:list.txt": {
       "ok": true,
-      "lines": 276,
-      "parsed": 275,
+      "lines": 230,
+      "parsed": 229,
       "via": "jsDelivr",
-      "bytes": 56098
+      "bytes": 46516
     },
     "anaer/Sub:clash.yaml": {
       "ok": true,
@@ -73,10 +73,10 @@
     },
     "peasoft/NoMoreWalls:list.yml": {
       "ok": true,
-      "lines": 9335,
-      "parsed": 91,
+      "lines": 9567,
+      "parsed": 121,
       "via": "jsDelivr",
-      "bytes": 426966,
+      "bytes": 433587,
       "format": "yaml"
     },
     "zhangkaiitugithub/passcro:speednodes.yaml": {
@@ -115,13 +115,13 @@
     }
   },
   "unvalidated_fallback": false,
-  "sub_nodes": 6,
-  "real_tested": 1151,
-  "real_ok": 13,
-  "real_rate": 1.1,
-  "china_tested": 13,
-  "china_ok": 6,
-  "china_rate": 46.2,
+  "sub_nodes": 5,
+  "real_tested": 1155,
+  "real_ok": 14,
+  "real_rate": 1.2,
+  "china_tested": 14,
+  "china_ok": 5,
+  "china_rate": 35.7,
   "china_min_probes": 2,
   "china_probe": "ping.pe TCP check from 13 mainland China probes; TCP pass != VLESS handshake pass (see china_check.json)"
 }
