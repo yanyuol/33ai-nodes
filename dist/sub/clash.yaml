@@ -4,7 +4,19 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国-US-151
+- name: 🇺🇦 乌克兰-UA-01
+  type: vless
+  server: 91.196.163.185
+  port: 443
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  tls: true
+  servername: uk1.connectsuite.org
+  network: ws
+  ws-opts:
+    path: /cdn-cgi/ws
+    headers:
+      Host: uk1.connectsuite.org
+- name: 🇺🇸 美国-US-137
   type: vless
   server: 170.114.52.2
   port: 443
@@ -16,9 +28,9 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-221
+- name: 🇺🇸 美国-US-110
   type: vmess
-  server: news.zoom.us
+  server: 141.193.213.21
   port: 8443
   uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
   alterId: 0
@@ -30,7 +42,7 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-106
+- name: 🇺🇸 美国-US-100
   type: vmess
   server: 141.193.213.20
   port: 8443
@@ -44,21 +56,9 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇦 乌克兰-UA-01
-  type: vless
-  server: 91.196.163.185
-  port: 443
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  tls: true
-  servername: uk1.connectsuite.org
-  network: ws
-  ws-opts:
-    path: /cdn-cgi/ws
-    headers:
-      Host: uk1.connectsuite.org
-- name: 🇺🇸 美国-US-89
+- name: 🇺🇸 美国-US-194
   type: vmess
-  server: 141.193.213.21
+  server: news.zoom.us
   port: 8443
   uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
   alterId: 0
@@ -74,11 +74,11 @@ proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇺🇸 美国-US-151
-  - 🇺🇸 美国-US-221
-  - 🇺🇸 美国-US-106
   - 🇺🇦 乌克兰-UA-01
-  - 🇺🇸 美国-US-89
+  - 🇺🇸 美国-US-137
+  - 🇺🇸 美国-US-110
+  - 🇺🇸 美国-US-100
+  - 🇺🇸 美国-US-194
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -93,10 +93,10 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇺🇸 美国-US-151
-  - 🇺🇸 美国-US-221
-  - 🇺🇸 美国-US-106
   - 🇺🇦 乌克兰-UA-01
-  - 🇺🇸 美国-US-89
+  - 🇺🇸 美国-US-137
+  - 🇺🇸 美国-US-110
+  - 🇺🇸 美国-US-100
+  - 🇺🇸 美国-US-194
 rules:
 - MATCH,PROXY
