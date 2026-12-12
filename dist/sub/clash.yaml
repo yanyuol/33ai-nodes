@@ -4,19 +4,33 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇳🇴 挪威-NO-02
-  type: vless
-  server: dgmhuqm87ko3p.cloudfront.net
-  port: 443
-  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
+- name: 🇺🇸 美国-US-259
+  type: vmess
+  server: news.zoom.us
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: dgmhuqm87ko3p.cloudfront.net
+  servername: matrix.phonicsindia.mobi
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: dgmhuqm87ko3p.cloudfront.net
-- name: 🇺🇸 美国-US-205
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-169
+  type: vless
+  server: 170.114.52.2
+  port: 443
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-143
   type: vmess
   server: 141.193.213.20
   port: 8443
@@ -30,55 +44,28 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-102
+- name: 🇺🇸 美国-US-154
   type: vmess
-  server: 141.193.213.21
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  server: 104.17.45.51
+  port: 443
+  uuid: F3E36B53-E75E-48C0-B9F1-F918F397E996
   alterId: 0
   cipher: auto
   tls: true
-  servername: matrix.phonicsindia.mobi
+  servername: 104.17.45.51
   network: ws
   ws-opts:
-    path: /
+    path: /speedtest
     headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇨🇦 加拿大-CA-103
-  type: vmess
-  server: 104.18.2.186
-  port: 80
-  uuid: 44c467a9-8f0d-41a5-f00b-86569753e5b0
-  alterId: 0
-  cipher: auto
-  tls: false
-  servername: b3.iraniancp.click
-  network: ws
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: b3.iraniancp.click
-- name: 🇺🇸 美国-US-10
-  type: vless
-  server: 104.16.148.244
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  tls: false
-  servername: 104.16.148.244
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
+      Host: 104.17.45.51
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇳🇴 挪威-NO-02
-  - 🇺🇸 美国-US-205
-  - 🇺🇸 美国-US-102
-  - 🇨🇦 加拿大-CA-103
-  - 🇺🇸 美国-US-10
+  - 🇺🇸 美国-US-259
+  - 🇺🇸 美国-US-169
+  - 🇺🇸 美国-US-143
+  - 🇺🇸 美国-US-154
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -93,10 +80,9 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇳🇴 挪威-NO-02
-  - 🇺🇸 美国-US-205
-  - 🇺🇸 美国-US-102
-  - 🇨🇦 加拿大-CA-103
-  - 🇺🇸 美国-US-10
+  - 🇺🇸 美国-US-259
+  - 🇺🇸 美国-US-169
+  - 🇺🇸 美国-US-143
+  - 🇺🇸 美国-US-154
 rules:
 - MATCH,PROXY
