@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-11 21:57:37 UTC",
-  "total": 11889,
-  "deduped": 5588,
-  "sample": 5588,
-  "ok": 1151,
+  "updated": "2026-12-12 03:56:52 UTC",
+  "total": 11923,
+  "deduped": 5628,
+  "sample": 5628,
+  "ok": 1161,
   "rate": 20.6,
   "proto": {
-    "vless": 1320,
-    "vmess": 4723,
-    "trojan": 1806,
-    "ss": 4040
+    "vless": 1335,
+    "vmess": 4718,
+    "trojan": 1805,
+    "ss": 4065
   },
   "sources": {
     "free18/v2ray:v.txt": {
@@ -21,17 +21,17 @@
     },
     "Pawdroid/Free-servers:sub": {
       "ok": true,
-      "lines": 6,
-      "parsed": 6,
+      "lines": 11,
+      "parsed": 11,
       "via": "jsDelivr",
-      "bytes": 1812
+      "bytes": 2664
     },
     "ermaozi/get_subscribe:subscribe/v2ray.txt": {
       "ok": true,
-      "lines": 57,
-      "parsed": 51,
+      "lines": 55,
+      "parsed": 53,
       "via": "jsDelivr",
-      "bytes": 14556
+      "bytes": 12147
     },
     "mahdibland/V2RayAggregator:sub/sub_merge.txt": {
       "ok": true,
@@ -50,10 +50,10 @@
     },
     "lanzm/MetaFetch:list.txt": {
       "ok": true,
-      "lines": 276,
-      "parsed": 275,
+      "lines": 273,
+      "parsed": 272,
       "via": "jsDelivr",
-      "bytes": 56098
+      "bytes": 54329
     },
     "anaer/Sub:clash.yaml": {
       "ok": true,
@@ -73,10 +73,10 @@
     },
     "peasoft/NoMoreWalls:list.yml": {
       "ok": true,
-      "lines": 9335,
-      "parsed": 91,
+      "lines": 9567,
+      "parsed": 121,
       "via": "jsDelivr",
-      "bytes": 426966,
+      "bytes": 433587,
       "format": "yaml"
     },
     "zhangkaiitugithub/passcro:speednodes.yaml": {
@@ -115,13 +115,13 @@
     }
   },
   "unvalidated_fallback": false,
-  "sub_nodes": 4,
-  "real_tested": 1151,
-  "real_ok": 14,
-  "real_rate": 1.2,
-  "china_tested": 14,
-  "china_ok": 4,
-  "china_rate": 28.6,
+  "sub_nodes": 9,
+  "real_tested": 1161,
+  "real_ok": 24,
+  "real_rate": 2.1,
+  "china_tested": 24,
+  "china_ok": 9,
+  "china_rate": 37.5,
   "china_min_probes": 2,
   "china_probe": "ping.pe TCP check from 13 mainland China probes; TCP pass != VLESS handshake pass (see china_check.json)"
 }
