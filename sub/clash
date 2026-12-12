@@ -4,7 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国-US-142
+- name: 🇺🇸 美国-US-36
   type: vless
   server: 104.26.13.31
   port: 8080
@@ -16,59 +16,19 @@ proxies:
     path: /
     headers:
       Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-- name: 🇩🇪 德国-DE-34
+- name: 🇨🇦 加拿大-CA-181
   type: vless
-  server: d2l5x8n8kpppv.cloudfront.net
+  server: d3o03cukaajh88.cloudfront.net
   port: 443
-  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
+  uuid: 2647a7d7-a909-44b4-a670-684620df1c3a
   tls: true
-  servername: d2l5x8n8kpppv.cloudfront.net
+  servername: d3o03cukaajh88.cloudfront.net
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: d2l5x8n8kpppv.cloudfront.net
-- name: 🇺🇸 美国-US-80
-  type: vmess
-  server: 141.193.213.20
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-63
-  type: vless
-  server: 170.114.52.2
-  port: 443
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-162
-  type: vmess
-  server: 141.193.213.21
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-251
+      Host: d3o03cukaajh88.cloudfront.net
+- name: 🇺🇸 美国-US-257
   type: vmess
   server: news.zoom.us
   port: 8443
@@ -82,21 +42,59 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇨🇦 加拿大-CA-165
+- name: 🇺🇸 美国-US-122
   type: vmess
-  server: 188.114.97.18
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  server: 141.193.213.21
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
   alterId: 0
   cipher: auto
   tls: true
-  servername: odelia.autos
+  servername: matrix.phonicsindia.mobi
   network: ws
   ws-opts:
-    path: linkvws
+    path: /
     headers:
-      Host: odelia.autos
-- name: 🇺🇸 美国-US-53
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-184
+  type: vmess
+  server: 141.193.213.20
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-196
+  type: vless
+  server: 170.114.52.2
+  port: 443
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-195
+  type: vless
+  server: soskeynets-vpn-production-98dc.up.railway.app
+  port: 443
+  uuid: 2072d835-f8f2-c8e4-c2be-905ab3b936c3
+  tls: true
+  servername: line-vpn-production-98dc.up.railway.app
+  network: ws
+  ws-opts:
+    path: /ws/2072d835-f8f2-c8e4-c2be-905ab3b936c3
+    headers:
+      Host: line-vpn-production-98dc.up.railway.app
+- name: 🇺🇸 美国-US-77
   type: vless
   server: 104.16.148.244
   port: 8080
@@ -108,33 +106,31 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇨🇦 加拿大-CA-164
-  type: vmess
-  server: 188.114.97.111
+- name: 🇩🇪 德国-DE-19
+  type: vless
+  server: d2l5x8n8kpppv.cloudfront.net
   port: 443
-  uuid: 9e6ceeff-2546-3690-ac00-6fcdf31dec94
-  alterId: 0
-  cipher: auto
+  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
   tls: true
-  servername: v2fly.samrt.website
+  servername: d2l5x8n8kpppv.cloudfront.net
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: 188.114.97.111
+      Host: d2l5x8n8kpppv.cloudfront.net
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇺🇸 美国-US-142
-  - 🇩🇪 德国-DE-34
-  - 🇺🇸 美国-US-80
-  - 🇺🇸 美国-US-63
-  - 🇺🇸 美国-US-162
-  - 🇺🇸 美国-US-251
-  - 🇨🇦 加拿大-CA-165
-  - 🇺🇸 美国-US-53
-  - 🇨🇦 加拿大-CA-164
+  - 🇺🇸 美国-US-36
+  - 🇨🇦 加拿大-CA-181
+  - 🇺🇸 美国-US-257
+  - 🇺🇸 美国-US-122
+  - 🇺🇸 美国-US-184
+  - 🇺🇸 美国-US-196
+  - 🇺🇸 美国-US-195
+  - 🇺🇸 美国-US-77
+  - 🇩🇪 德国-DE-19
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -149,14 +145,14 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇺🇸 美国-US-142
-  - 🇩🇪 德国-DE-34
-  - 🇺🇸 美国-US-80
-  - 🇺🇸 美国-US-63
-  - 🇺🇸 美国-US-162
-  - 🇺🇸 美国-US-251
-  - 🇨🇦 加拿大-CA-165
-  - 🇺🇸 美国-US-53
-  - 🇨🇦 加拿大-CA-164
+  - 🇺🇸 美国-US-36
+  - 🇨🇦 加拿大-CA-181
+  - 🇺🇸 美国-US-257
+  - 🇺🇸 美国-US-122
+  - 🇺🇸 美国-US-184
+  - 🇺🇸 美国-US-196
+  - 🇺🇸 美国-US-195
+  - 🇺🇸 美国-US-77
+  - 🇩🇪 德国-DE-19
 rules:
 - MATCH,PROXY
