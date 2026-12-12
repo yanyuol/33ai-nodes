@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-12 11:57:27 UTC",
+  "updated": "2026-12-12 13:58:09 UTC",
   "total": 11889,
   "deduped": 5670,
   "sample": 5670,
-  "ok": 1155,
-  "rate": 20.4,
+  "ok": 1151,
+  "rate": 20.3,
   "proto": {
     "vless": 1340,
     "vmess": 4639,
@@ -115,13 +115,13 @@
     }
   },
   "unvalidated_fallback": false,
-  "sub_nodes": 4,
-  "real_tested": 1155,
-  "real_ok": 14,
-  "real_rate": 1.2,
-  "china_tested": 14,
-  "china_ok": 4,
-  "china_rate": 28.6,
+  "sub_nodes": 6,
+  "real_tested": 1151,
+  "real_ok": 13,
+  "real_rate": 1.1,
+  "china_tested": 13,
+  "china_ok": 6,
+  "china_rate": 46.2,
   "china_min_probes": 2,
   "china_probe": "ping.pe TCP check from 13 mainland China probes; TCP pass != VLESS handshake pass (see china_check.json)"
 }

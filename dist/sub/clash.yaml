@@ -4,33 +4,7 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国-US-259
-  type: vmess
-  server: news.zoom.us
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-169
-  type: vless
-  server: 170.114.52.2
-  port: 443
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-143
+- name: 🇺🇸 美国-US-142
   type: vmess
   server: 141.193.213.20
   port: 8443
@@ -44,28 +18,82 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-154
-  type: vmess
-  server: 104.17.45.51
+- name: 🇺🇸 美国-US-117
+  type: vless
+  server: 170.114.52.2
   port: 443
-  uuid: F3E36B53-E75E-48C0-B9F1-F918F397E996
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-282
+  type: vmess
+  server: news.zoom.us
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
   alterId: 0
   cipher: auto
   tls: true
-  servername: 104.17.45.51
+  servername: matrix.phonicsindia.mobi
   network: ws
   ws-opts:
-    path: /speedtest
+    path: /
     headers:
-      Host: 104.17.45.51
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-133
+  type: vmess
+  server: 141.193.213.21
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国-US-206
+  type: vmess
+  server: get.tech
+  port: 80
+  uuid: 8763e625-929a-43da-b7bf-7e7bc2e57615
+  alterId: 0
+  cipher: auto
+  tls: false
+  servername: lv.awsbest.com
+  network: ws
+  ws-opts:
+    path: /shared
+    headers:
+      Host: lv.awsbest.com
+- name: 🇺🇸 美国-US-86
+  type: vless
+  server: 104.24.140.39
+  port: 80
+  uuid: 592bac53-90ec-44b5-811b-01f6adf28f41
+  tls: true
+  servername: wild-glade-236b-ppal03.xawego3471.workers.dev
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: wild-glade-236b-ppal03.xawego3471.workers.dev
 proxy-groups:
 - name: 自动选择
   type: url-test
   proxies: &id001
-  - 🇺🇸 美国-US-259
-  - 🇺🇸 美国-US-169
-  - 🇺🇸 美国-US-143
-  - 🇺🇸 美国-US-154
+  - 🇺🇸 美国-US-142
+  - 🇺🇸 美国-US-117
+  - 🇺🇸 美国-US-282
+  - 🇺🇸 美国-US-133
+  - 🇺🇸 美国-US-206
+  - 🇺🇸 美国-US-86
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -80,9 +108,11 @@ proxy-groups:
   - 自动选择
   - 故障转移
   - DIRECT
-  - 🇺🇸 美国-US-259
-  - 🇺🇸 美国-US-169
-  - 🇺🇸 美国-US-143
-  - 🇺🇸 美国-US-154
+  - 🇺🇸 美国-US-142
+  - 🇺🇸 美国-US-117
+  - 🇺🇸 美国-US-282
+  - 🇺🇸 美国-US-133
+  - 🇺🇸 美国-US-206
+  - 🇺🇸 美国-US-86
 rules:
 - MATCH,PROXY
