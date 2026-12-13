@@ -16,11 +16,13 @@ proxies:
     path: /cdn-cgi/ws
     headers:
       Host: uk1.connectsuite.org
-- name: 🇺🇸 美国-US-137
-  type: vless
-  server: 170.114.52.2
-  port: 443
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+- name: 🇺🇸 美国-US-188
+  type: vmess
+  server: news.zoom.us
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
   tls: true
   servername: matrix.phonicsindia.mobi
   network: ws
@@ -28,7 +30,7 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-110
+- name: 🇺🇸 美国-US-89
   type: vmess
   server: 141.193.213.21
   port: 8443
@@ -42,13 +44,11 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-100
-  type: vmess
-  server: 141.193.213.20
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
+- name: 🇺🇸 美国-US-124
+  type: vless
+  server: 170.114.52.2
+  port: 443
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
   tls: true
   servername: matrix.phonicsindia.mobi
   network: ws
@@ -56,9 +56,9 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇺🇸 美国-US-194
+- name: 🇺🇸 美国-US-112
   type: vmess
-  server: news.zoom.us
+  server: 141.193.213.20
   port: 8443
   uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
   alterId: 0
@@ -75,10 +75,10 @@ proxy-groups:
   type: url-test
   proxies: &id001
   - 🇺🇦 乌克兰-UA-01
-  - 🇺🇸 美国-US-137
-  - 🇺🇸 美国-US-110
-  - 🇺🇸 美国-US-100
-  - 🇺🇸 美国-US-194
+  - 🇺🇸 美国-US-188
+  - 🇺🇸 美国-US-89
+  - 🇺🇸 美国-US-124
+  - 🇺🇸 美国-US-112
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -94,9 +94,9 @@ proxy-groups:
   - 故障转移
   - DIRECT
   - 🇺🇦 乌克兰-UA-01
-  - 🇺🇸 美国-US-137
-  - 🇺🇸 美国-US-110
-  - 🇺🇸 美国-US-100
-  - 🇺🇸 美国-US-194
+  - 🇺🇸 美国-US-188
+  - 🇺🇸 美国-US-89
+  - 🇺🇸 美国-US-124
+  - 🇺🇸 美国-US-112
 rules:
 - MATCH,PROXY
